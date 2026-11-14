@@ -1,0 +1,856 @@
+{
+ "meta": {
+  "code": "ie",
+  "name": "Ireland",
+  "name_the": "Ireland",
+  "adjective": "Irish",
+  "nations": [],
+  "language_note": "English is the handbook language. Irish (Gaeilge) is also an official language; services answer in English.",
+  "checked": "November 2026",
+  "currency": {
+   "code": "EUR",
+   "single": "€{n}",
+   "range": "€{lo}-{hi}",
+   "thousands": ",",
+   "per_eur": 1
+  }
+ },
+ "strings": {
+  "emergency.numbers": "112 or 999",
+  "emergency.slash": "112 / 999",
+  "emergency.short": "112",
+  "emergency.icon": "112",
+  "emergency.card_sub": "Any phone, any network, free",
+  "power.op": "ESB Networks",
+  "power.op_short": "ESB",
+  "power.number": "1800 372 999",
+  "power.map": "ESB Networks PowerCheck",
+  "power.map_where": "esbnetworks.ie or app",
+  "gas.op": "Gas Networks Ireland",
+  "gas.number": "1800 20 50 50",
+  "water.op": "Uisce Éireann",
+  "water.op_long": "Uisce Éireann (Irish Water)",
+  "water.number": "1800 278 278",
+  "water.url": "water.ie",
+  "poisons.name": "Poisons Line",
+  "poisons.number": "01 809 2166",
+  "poisons.hours": "8am-10pm daily",
+  "crisis.line": "Samaritans 116 123",
+  "police.name": "Gardaí",
+  "weather.service": "Met Éireann",
+  "radio.national": "RTÉ Radio 1",
+  "local.council": "your county council",
+  "local.council_cap": "Your county council",
+  "local.council_poss": "your council's",
+  "local.other_area": "another county",
+  "local.recycling": "a civic amenity site",
+  "trades.electrician": "a registered electrician (Safe Electric)",
+  "health.gp": "GP",
+  "health.ooh_doctor": "out-of-hours doctor",
+  "health.ooh_service": "out-of-hours service",
+  "address.code": "Eircode",
+  "id.number_doc": "PPS numbers",
+  "shop.name": "Tesco",
+  "currency.few": "a few euro",
+  "currency.coin_ref": "a €2 coin",
+  "brand.ors": "Dioralyte",
+  "brand.antiseptic": "Savlon, Germolene",
+  "brand.milk_powder": "Marvel",
+  "brand.stock_cube": "Oxo / Knorr",
+  "brand.gravy": "Bisto Gravy Granules",
+  "back.numbers_note": "Numbers checked November 2026. Write in {local.council}'s number above, and your own local numbers (GP, out-of-hours doctor, pharmacy, vet, neighbours) in Volume 0.",
+  "v00.cover_risks": "Ireland's most likely emergencies, ranked",
+  "v00.season_label": "Every October",
+  "v00.season_text": "Winter-ready: heating oil or fuel stocked, gutters cleared, outdoor taps lagged, chimney swept, grit/salt in, car winter kit in the boot.",
+  "v00.three_things_warmth": "<b>Warmth and light.</b> Irish emergencies are mostly winter storms. Plan for a week without power (Vols 2, 4).",
+  "v00.likely_title": "What's actually likely in Ireland",
+  "v00.likely_text": "Prepare for the emergencies you're most likely to face, not the dramatic ones. In January 2025 Storm Éowyn cut power to hundreds of thousands of homes; in Mayo many households were still without electricity a week later, and some rural homes waited more than two weeks. Long power cuts are the single most useful thing to plan for in the west of Ireland.",
+  "v00.risk_caption": "Figure 1. A rough guide for a rural or small-town household in the west. Move the dots for your own situation (e.g. if you're on a well, a power cut also means no water).",
+  "home.fuel_shutoff": "Oil tank & valve",
+  "home.fuel_shutoff_short": "Oil tank valve",
+  "v00.warnings_intro": "{weather.service} issues <b>Yellow</b>, <b>Orange</b> and <b>Red</b> weather warnings. Treat them as triggers:",
+  "v02.intro": "Storms are the most common cause of long power cuts in Ireland. You usually get 1-3 days' warning from {weather.service}, which is enough time to do everything on this page.",
+  "v02.warning_heading": "When a Yellow or Orange warning is issued",
+  "v02.priority_register": "Ask your electricity supplier to put you on their Priority Services Register.",
+  "v02.radio_bullet": "Keep a wind-up or battery FM/DAB radio. {radio.national} and local radio give outage and road updates.",
+  "v02.high_draw": "Kettles, heaters, ovens and immersions use far too much. Use gas or stored hot drinks (flasks).",
+  "v02.solar_note": "Rough Irish yields, panel facing south and angled to the sun. Cloud cuts output a lot.",
+  "v02.generator_backfeed": "Never plug a generator into a wall socket or wire it to the fuse board. It can send power back down the lines to ESB crews. To power house circuits, have a registered electrician fit a changeover switch.",
+  "v02.gas_smell": "A smell of gas (rotten eggs) is different: leave and call {gas.op} on {gas.number} from outside.",
+  "v03.rural_title": "Why this matters more in rural Ireland",
+  "v03.rural_text": "If your house is on a private well or a group scheme with an electric pump, a power cut is also a water cut. Electric showers, pressure pumps and some boilers stop too. Store water as if your taps will fail whenever the power does.",
+  "v03.rain_butt": "Fit a water butt to a downpipe with a diverter kit (€30-60). In Ireland a 200 L butt can fill after a day or two of steady rain.",
+  "v03.still_yield": "in Irish weather expect a few hundred millilitres a day at best.",
+  "v03.cylinder_off": "Turn off the immersion and boiler first.",
+  "v03.attic_tank": "The cold water tank in the attic (treat before drinking).",
+  "v04.cover_heating": "Radiators, oil boilers, stoves and lighting a proper fire",
+  "v04.solid_fuel_rules": "Ireland's solid-fuel rules ban the sale of smoky coal and of wet wood in small quantities. Buy wood marked 'Ready to Burn' or check it with a cheap moisture meter.",
+  "v04.house_cools": "Without heating, a typical Irish house cools to about 10-12°C within a day or two in winter. That's chilly but manageable if you heat people rather than the whole house.",
+  "firstaid.course_orgs": "Red Cross, Order of Malta, St John Ambulance, or a local Community First Responder group",
+  "v05.aed_where": "Find your nearest AEDs now: pharmacies, GAA clubs, churches and shops often have one.",
+  "v05.antibiotic_creams": "Antibiotic creams (e.g. fusidic acid) are prescription-only in Ireland. For wounds that look infected, see a pharmacist or GP.",
+  "v06.doctor_today": "Your GP, out-of-hours GP service, or an injury unit. Problems that are getting worse, very painful, or in babies, the elderly and people with long-term illness.",
+  "v06.uti_help": "Burning or frequent passing of urine: pharmacist (women 16-64) or GP",
+  "v06.emergency_supply": "If you're running low in an emergency, contact any pharmacy: pharmacists in Ireland can give up to 5 days' emergency supply of most medicines you've been prescribed before.",
+  "v07.flood_warning": "Sign up for {weather.service} and council alerts. Know if you're in a flood-risk area (floodinfo.ie).",
+  "v07.snow_fuel": "Keep heating oil above a third in winter; deliveries may stop in bad weather.",
+  "v07.water_also_know": "The attic tank's outlet valve; how to drain the system",
+  "v07.water_off_card": "Close the stopcock fully. If water's coming through a ceiling, also close the valve under the attic tank.",
+  "v07.drain_down_card": "Open all cold taps and flush toilets to empty the pipes. Turn off the boiler and immersion.",
+  "v08.community_title": "Community Alert",
+  "v08.community_text": "Join your local Community Alert or Text Alert scheme.",
+  "v08.report_text": "Suspicious activity: your local Garda station. Crime in progress: {emergency.short}.",
+  "v08.keysafe_std": "Sold Secure or LPS 1175",
+  "v09.ladder_radio": "A battery or wind-up FM radio: {radio.national} and local radio carry official updates.",
+  "v09.alerts_note": "Ireland plans to introduce mobile phone emergency alerts (cell broadcast) in 2027. Until then, local radio and {radio.national} are the main way warnings reach people without internet.",
+  "v09.mesh_region": "Set the region to <b>EU_868</b> (required in Ireland).",
+  "v10.cash_notes": "Mostly €5, €10 and €20 notes plus coins: nobody can change a €50 in an emergency.",
+  "v11.store_where": "Cool, dry and dark: a press, under the stairs, a spare room. Not a damp shed or a hot attic.",
+  "v11.heating_fuel": "Oil tank above a quarter, a few bags of smokeless fuel or seasoned logs",
+  "v12.sun_by_day": "By day in Ireland: the sun rises roughly east, is due south around 12.30 pm in winter (1.30 pm in summer time), and sets roughly west.",
+  "maps.paper_long": "Tailte Éireann (Ordnance Survey Ireland) Discovery Series 1:50,000",
+  "maps.paper_short": "Tailte Éireann Discovery Series 1:50,000",
+  "v12.foraging": "Only eat a wild plant or mushroom if you're completely sure what it is. Several poisonous plants grow in Ireland and look like edible ones (e.g. hemlock water dropwort, lords-and-ladies). Easy, well-known options are blackberries (late summer) and young nettle tops (cooked like spinach, picked with gloves). Leave wild mushrooms to experts.",
+  "v12.shellfish_check": "Before gathering, check the Marine Institute's shellfish toxin map (webapps.marine.ie/habs) and any Sea-Fisheries Protection Authority warning for that bay.",
+  "v12.game_risk": "Tularaemia ('rabbit fever'), a risk from hares and rabbits in parts of Europe, has not been reported in Ireland, but wild rabbits and hares here can still carry other infections, fleas and worms.",
+  "v13.kids_cards": "Card games (snap, Go Fish, rummy, 25)",
+  "v13.adult_cards": "Card games: 25, 45, rummy, poker for matchsticks.",
+  "v14.maps_backup": "Your county, Ireland, and anywhere you might travel (Section 3)",
+  "v14.maps_download": "Download all of Ireland (well under 1 GB in Organic Maps), plus anywhere you travel.",
+  "v15.cover_nuclear": "A radiation incident abroad, and what Ireland's plan says",
+  "v15.intro": "Most emergencies in Ireland are storms, floods and power cuts (Volumes 2-4). This volume covers the less likely ones calmly and briefly, so you know where to look and what official advice to expect.",
+  "v15.heat_intro": "Irish homes are built to keep heat in, so they can get uncomfortably hot in a heatwave. Older people, babies and people with heart or lung conditions feel it most.",
+  "v15.fuel_check": "Fuel: oil tank above a quarter, logs or briquettes, gas cartridges",
+  "v15.cut_off_help": "If someone needs medical help and roads are closed, call {emergency.short}: the emergency services, Civil Defence and the Defence Forces have vehicles for these conditions.",
+  "v01.potatoes": "Rooster Potatoes",
+  "ref.language": "English (Irish/Gaeilge also official)",
+  "ref.address_system": "Eircode (7 characters, e.g. F23 XXXX) identifies every address; give it with the address when calling 112. Advanced Mobile Location (AML) sends a mobile caller's position automatically.",
+  "ref.emergency_numbers": "112 and 999 (identical, free, any phone). Ask for ambulance, Garda, fire, coast guard; mountain and cave rescue via 112/999 Garda.",
+  "ref.emergency_text": "112 SMS for deaf, hard of hearing and speech-impaired users (register first by texting REGISTER to 112).",
+  "ref.health_line": "HSELive 1800 700 700 (information); out-of-hours GP co-ops for urgent care.",
+  "ref.poisons": "Public Poisons Line 01 809 2166, 8am-10pm daily, for the public.",
+  "ref.crisis_lines": "Samaritans 116 123 (24/7); Text About It: text HELLO to 50808 (24/7); Pieta 1800 247 247 or text HELP to 51444.",
+  "ref.child_line": "Childline 1800 66 66 66 (24/7).",
+  "ref.power": "ESB Networks 1800 372 999 (24/7), PowerCheck at esbnetworks.ie and app.",
+  "ref.gas": "Gas Networks Ireland 1800 20 50 50 (24/7).",
+  "ref.water": "Uisce Éireann 1800 278 278, water.ie (boil water notices).",
+  "ref.weather": "Met Éireann (met.ie, app): Yellow, Orange and Red warnings.",
+  "ref.public_alerts": "No cell broadcast yet; planned for 2027. Warnings via RTÉ, local radio, gov.ie.",
+  "ref.broadcaster": "RTÉ (RTÉ Radio 1 on FM) and local radio stations.",
+  "ref.booklet_title": "Be Emergency Ready",
+  "ref.booklet_url": "https://www.gov.ie/en/campaigns/be-emergency-ready/",
+  "ref.booklet_pdf": "",
+  "ref.civil_protection": "Office of Emergency Planning; local authorities; Civil Defence volunteers.",
+  "ref.firstaid_orgs": "Irish Red Cross, Order of Malta, St John Ambulance, Irish Heart Foundation, Community First Responders.",
+  "ref.aed_apps": "Community First Responder groups; no single national AED app recorded.",
+  "ref.pharmacy_rules": "Pharmacists can give up to 5 days' emergency supply of most previously prescribed medicines. Antibiotic creams are prescription-only.",
+  "ref.fuel_storage_law": "Dangerous Substances (Retail and Private Petroleum Stores) Regulations 1979 (S.I. 311/1979): up to 100 L petrol without licence or notice; notify the fire authority for 100-273 L or containers over 23 L.",
+  "ref.generator_rules": "Never back-feed the house wiring; a registered electrician (Safe Electric) fits a changeover switch.",
+  "ref.radio_rules": "PMR446 licence-free (type-approved, fixed aerial, 0.5 W). Amateur bands need a ComReg licence; Baofeng-type radios are not legal on PMR446.",
+  "ref.knife_law": "UNVERIFIED in this pack: carrying knives in public without good reason is an offence (Firearms and Offensive Weapons Act 1990); pepper spray is a prohibited firearm.",
+  "ref.outdoor_rules": "Burning vegetation is illegal 1 March to 31 August. Never light fires on peat or bogland.",
+  "ref.fishing_law": "State Salmon and Sea Trout licence (with gill tags and logbook) needed for salmon and sea trout; none for brown trout, coarse fish, pike or sea angling, but most waters need the owner's or club's permit and IFI bye-laws set seasons and limits. Bass: 2 per day, closed 15 May-15 June (S.I. 826/2007).",
+  "ref.shellfish": "Marine Institute, SFPA and FSAI run the biotoxin monitoring; public advised not to gather bivalves where a bay is closed (webapps.marine.ie/habs). DSP/PSP toxins are not destroyed by cooking.",
+  "ref.trapping_law": "Wildlife Act 1976 s.34 bans traps, snares and nets unless approved. S.I. 620/2003 approves stop snares for foxes (stop at 33 cm) and rabbits (16.5 cm) with a swivel, tied to a fixed object; self-locking snares, gin and glue traps are not approved. UNVERIFIED: no statutory daily-check rule found; fox and rabbit assumed unprotected species.",
+  "ref.nuclear_policy": "No nuclear plants. National Plan for Nuclear and Radiological Emergency Exposures (July 2026): iodine tablets not expected to be needed; monitoring by the EPA.",
+  "ref.hazards": "Storms and long power cuts; flooding; snow and ice; boil-water notices; house fires.",
+  "ref.mapping": "Tailte Éireann (formerly Ordnance Survey Ireland): Discovery Series 1:50,000.",
+  "ref.heating": "Oil (kerosene) boilers common in rural homes; gas in towns; solid fuel stoves and open fires; growing heat pumps.",
+  "ref.community": "Community Alert and Text Alert schemes (with An Garda Síochána).",
+  "v16.official_local": "Ireland's <i>Be Emergency Ready</i> booklet (2026) asks households to keep enough food and water to see them through an emergency, with 2-3 litres of drinking water per person a day.",
+  "v16.latitude": "about 51-55°N",
+  "v16.rain_source": "{weather.service} station averages, 1981-2010. Hills and the far west get more; the midlands and east get less.",
+  "v16.rain_example_place": "a house near Claremorris, Co. Mayo",
+  "v16.rain_example_mm": "1174",
+  "v16.dry_spells": "Rain falls all year, but spring and early summer can bring two or three weeks with little useful rain. Size the tank to carry you through that, not through an average week.",
+  "v16.well_testing": "The EPA advises testing a private well at least once a year for germs and about every three years for chemicals. The best time is after heavy rain, and straight away if the taste, smell or colour changes. The EPA and {local.council} can point you to an accredited lab.",
+  "v16.main_heating": "Many rural homes heat with an oil boiler. A full tank lasts many weeks, but the boiler needs electricity to fire (Volume 2), so a long power cut needs a plan for both oil and power.",
+  "v16.lpg_cyl": "11 kg",
+  "v16.lpg_rules": "There is no simple household limit on gas cylinders in Ireland. The industry code says: upright with the valve on top, outdoors or in a ventilated store, and never below ground (cellar, basement or pit). Two or three cylinders is a sensible ceiling for a home.",
+  "v16.petrol_limit": "100",
+  "v16.petrol_law": "Irish rules let a household keep up to 100 litres of petrol in approved cans (Volume 2, section 5)",
+  "v16.solar_jun": "4.5",
+  "v16.solar_dec": "0.6",
+  "v16.solar_winter": "At Irish latitudes ({v16.latitude}) a south-facing panel makes roughly a fifth or less of its June output in December, and a run of grey days can bring it close to nothing.",
+  "v16.rx_rules": "Since 2024 Irish prescriptions can be written for up to 12 months, but repeat medicines are usually handed out a month at a time.",
+  "v16.vitamin_d": "The Department of Health advises a daily 15 µg (micrograms) vitamin D supplement for everyone aged 65 and over, and a supplement for other adults and children from October to March.",
+  "v16.grow_intro": "Ireland's mild, wet climate suits potatoes, kale, cabbage, leeks, peas, beans, onions and salad leaves. Frost can come into May, and slugs are the main pest.",
+  "v16.seed_orgs": "GIY (Grow It Yourself) and the Irish Seed Savers Association sell seed suited to Irish conditions and run courses.",
+  "v16.septic": "Many rural homes have a septic tank. A gravity-fed tank keeps working in a power cut; one with a pump or a treatment unit needs electricity. Find out which you have.",
+  "v16.waste_burning": "Burning household rubbish is illegal in Ireland and gives off toxic smoke. Never burn plastic, packaging or nappies.",
+  "v16.money_help": "If income stops, contact your lender or landlord early, and MABS (Money Advice and Budgeting Service, free and confidential, 0818 07 2000). A Community Welfare Officer can assess an Additional Needs Payment for an essential cost you can't meet, even if you're working.",
+  "v16.community_groups": "GAA clubs, parishes, Tidy Towns groups, Men's Sheds and Community Alert already link neighbours together. A long emergency is when that matters most.",
+  "v16.ref_official": "Be Emergency Ready booklet (2026, all households): 'enough food and water to see you through an emergency', 2-3 L drinking water per person per day; no number of days given.",
+  "v16.ref_rainfall": "Met Éireann 1981-2010 station annual totals (Dublin 758 mm ... Valentia 1,557 mm); national 1991-2020 average 1,288 mm.",
+  "v16.ref_lpg": "UNVERIFIED: no household cylinder limit found. Flogas/industry code (I.S. 3213): upright, outdoors or ventilated, never below ground; code applies to premises over 70 kg.",
+  "v16.ref_rx": "Prescriptions valid up to 12 months from March 2024 (S.I. 73/2024); pharmacists can extend eligible 6-month prescriptions to 12. Emergency supply: up to 5 days (ref.pharmacy_rules).",
+  "v16.ref_grid": "ESB Networks NC6 'inform and fit': up to 25 A single-phase (about 6 kVA) or 16 A three-phase (about 11 kVA); registered electrical contractor; inverter to I.S. EN 50549-1; changeover switch for standby use.",
+  "v16.ref_well": "EPA: test private wells for microbiological contamination at least yearly, chemicals about every 3 years, ideally after heavy rain.",
+  "v16.ref_vitd": "Department of Health: 15 µg vitamin D daily for adults 65+; winter supplement advice for adults and children (October-March).",
+  "v16.ref_money": "MABS 0818 07 2000 (Mon-Fri 9am-8pm). Additional Needs Payment (Supplementary Welfare Allowance) via Community Welfare Service; available to people in work on low incomes."
+ },
+ "rows": {
+  "emergency_rows": [
+   [
+    "Service",
+    "Number",
+    "Use it for"
+   ],
+   [
+    "<b>Emergency services</b>",
+    "<b>{emergency.numbers}</b>",
+    "Ambulance, Garda, fire, coast guard. Works from any phone, any network."
+   ],
+   [
+    "{power.op}",
+    "{power.number}",
+    "Power cuts, fallen or damaged lines (24/7)"
+   ],
+   [
+    "{gas.op}",
+    "{gas.number}",
+    "Smell of gas (24/7). Call from outside the house."
+   ],
+   [
+    "{water.op_long}",
+    "{water.number}",
+    "Water outages, burst mains, boil-water notices"
+   ],
+   [
+    "HSELive",
+    "1800 700 700",
+    "Health service information"
+   ],
+   [
+    "Public Poisons Line",
+    "01 809 2166",
+    "Advice if someone has swallowed or touched something harmful (8am-10pm daily)"
+   ],
+   [
+    "Samaritans",
+    "116 123",
+    "Anyone struggling to cope (24/7)"
+   ],
+   [
+    "Text About It",
+    "Text HELLO to 50808",
+    "Free text support (24/7)"
+   ],
+   [
+    "Childline",
+    "1800 66 66 66",
+    "Children and young people up to 18 (24/7)"
+   ],
+   [
+    "{local.council_cap}",
+    "",
+    "Roads, flooding, local emergency centres"
+   ],
+   [
+    "{weather.service}",
+    "met.ie / {weather.service} app",
+    "Weather warnings"
+   ]
+  ],
+  "household_card": [
+   [
+    "Service",
+    "Number"
+   ],
+   [
+    "{power.op}",
+    "{power.number}"
+   ],
+   [
+    "{gas.op}",
+    "{gas.number}"
+   ],
+   [
+    "{water.op_long}",
+    "{water.number}"
+   ],
+   [
+    "HSELive",
+    "1800 700 700"
+   ],
+   [
+    "Public Poisons Line",
+    "01 809 2166"
+   ],
+   [
+    "{local.council_cap}",
+    ""
+   ]
+  ],
+  "risk_matrix": [
+   [
+    "House fire",
+    0,
+    2
+   ],
+   [
+    "Flooding (low-lying)",
+    0,
+    2
+   ],
+   [
+    "Long outage 1-2 weeks",
+    1,
+    2
+   ],
+   [
+    "Serious injury at home",
+    1,
+    2
+   ],
+   [
+    "Snow & ice, cut off",
+    1,
+    1
+   ],
+   [
+    "Storm & power cut 1-3 days",
+    2,
+    1
+   ],
+   [
+    "Boil-water notice",
+    1,
+    0
+   ],
+   [
+    "Flu / tummy bug at home",
+    2,
+    0
+   ]
+  ],
+  "warning_levels": [
+   [
+    "YELLOW",
+    "#D9A441",
+    "Be aware. Check the forecast, charge everything, fill water containers, bring in loose garden items."
+   ],
+   [
+    "ORANGE",
+    "#E07B39",
+    "Be prepared. Fill the bath, move the car away from trees, check on neighbours, plan to stay in, get cash, top up fuel."
+   ],
+   [
+    "RED",
+    "#B3261E",
+    "Take action. Stay indoors. Don't travel unless your life depends on it. Follow instructions from Gardaí and the council."
+   ]
+  ],
+  "shutoff_heating_rows": [
+   [
+    "Oil heating",
+    "Fire valve on the pipe from the tank",
+    "Check level before winter; theft risk"
+   ]
+  ],
+  "info_sources": [
+   [
+    "Source",
+    "What you get",
+    "How"
+   ],
+   [
+    "{radio.national} (FM)",
+    "National news, warnings, travel",
+    "Battery, wind-up or car radio"
+   ],
+   [
+    "Local radio (e.g. Midwest Radio in Mayo)",
+    "Local roads, power, water, closures, community help",
+    "FM"
+   ],
+   [
+    "{weather.service}",
+    "Weather warnings",
+    "met.ie, app, radio bulletins"
+   ],
+   [
+    "{power.map}",
+    "Outage areas and restoration times",
+    "{power.map_where}"
+   ],
+   [
+    "{water.op}",
+    "Water outages and notices",
+    "{water.url}, {water.number}"
+   ],
+   [
+    "{local.council_cap}",
+    "Flooding, roads, emergency rest centres",
+    "Website, social media, local radio"
+   ]
+  ],
+  "support_lines": [
+   [
+    "Service",
+    "Contact",
+    "For"
+   ],
+   [
+    "Samaritans",
+    "116 123 (24/7)",
+    "Anyone struggling to cope"
+   ],
+   [
+    "Text About It",
+    "Text HELLO to 50808 (24/7)",
+    "Text support for any issue"
+   ],
+   [
+    "Pieta",
+    "1800 247 247 or text HELP to 51444",
+    "Free crisis support, 24/7"
+   ],
+   [
+    "Childline",
+    "1800 66 66 66 (24/7)",
+    "Children and young people under 18"
+   ],
+   [
+    "HSE Your Mental Health line",
+    "1800 111 888 (24/7)",
+    "Information on mental health services"
+   ],
+   [
+    "Emergency",
+    "{emergency.numbers}",
+    "If someone is in immediate danger"
+   ]
+  ],
+  "official_sources": [
+   [
+    "Source",
+    "For"
+   ],
+   [
+    "{radio.national} and local radio",
+    "Live updates in any national or local emergency"
+   ],
+   [
+    "gov.ie (Be Emergency Ready)",
+    "Government emergency advice, and the Be Emergency Ready booklet posted to every home in 2026"
+   ],
+   [
+    "{weather.service} (met.ie)",
+    "Weather warnings"
+   ],
+   [
+    "EPA (epa.ie)",
+    "Radiation monitoring, air quality, water"
+   ],
+   [
+    "HSE (hse.ie)",
+    "Health advice and outbreaks"
+   ],
+   [
+    "{local.council_cap}",
+    "Roads, flooding, local emergency centres"
+   ],
+   [
+    "Mobile phone alerts",
+    "Ireland plans to begin emergency text alerts (cell broadcast) in 2027"
+   ]
+  ],
+  "v16.rainfall": [
+   [
+    "Weather station",
+    "Rain a year (mm)"
+   ],
+   [
+    "Dublin (east coast)",
+    "758"
+   ],
+   [
+    "Birr (midlands)",
+    "846"
+   ],
+   [
+    "Shannon (mid-west)",
+    "978"
+   ],
+   [
+    "Malin Head (north)",
+    "1076"
+   ],
+   [
+    "Claremorris (Mayo)",
+    "1174"
+   ],
+   [
+    "Cork",
+    "1228"
+   ],
+   [
+    "Belmullet (Mayo coast)",
+    "1245"
+   ],
+   [
+    "Valentia (Kerry)",
+    "1557"
+   ]
+  ],
+  "v16.grow_calendar": [
+   [
+    "Crop",
+    "Sow or plant",
+    "Harvest"
+   ],
+   [
+    "Salad leaves",
+    "3-9",
+    "4-10"
+   ],
+   [
+    "Radishes",
+    "3-9",
+    "4-10"
+   ],
+   [
+    "Peas",
+    "3-6",
+    "6-9"
+   ],
+   [
+    "Early potatoes",
+    "3-4",
+    "6-9"
+   ],
+   [
+    "Maincrop potatoes",
+    "4-4",
+    "9-10"
+   ],
+   [
+    "Onions (sets)",
+    "3-4",
+    "7-8"
+   ],
+   [
+    "Carrots",
+    "4-7",
+    "7-11"
+   ],
+   [
+    "Chard",
+    "4-7",
+    "7-2"
+   ],
+   [
+    "Kale",
+    "3-6",
+    "8-4"
+   ],
+   [
+    "Leeks",
+    "3-4",
+    "9-3"
+   ],
+   [
+    "Parsley, chives",
+    "3-6",
+    "5-11"
+   ]
+  ]
+ },
+ "blocks": {
+  "v00.training": [
+   [
+    "callout",
+    "Training worth doing",
+    [
+     "A first-aid course (Irish Red Cross, Order of Malta, St John Ambulance, or your workplace).",
+     "A CPR/defibrillator session (Irish Heart Foundation runs free community sessions).",
+     "Find out if your area has a Community First Responder group, or join one."
+    ],
+    "info"
+   ]
+  ],
+  "v02.fuel_storage": [
+   [
+    "h2",
+    "Storing fuel legally and safely"
+   ],
+   [
+    "table",
+    [
+     [
+      "Fuel",
+      "What the rules allow at home",
+      "How to keep it"
+     ],
+     [
+      "Petrol for engines (generator, mower, car)",
+      "Up to 100 litres without a licence or notification. Tell your local fire authority if you keep 100-273 litres, or use a container bigger than 23 litres.",
+      "Approved petrol cans (UN-marked metal or plastic), in a shed or detached garage away from the house and anything that sparks. Add fuel stabiliser; untreated petrol goes stale in about 6 months."
+     ],
+     [
+      "Diesel",
+      "Less strict (harder to ignite), but use sensible amounts.",
+      "Approved diesel cans, cool and dry. Keeps about a year."
+     ],
+     [
+      "Kerosene (home heating oil)",
+      "Your oil tank.",
+      "Keep the tank above a quarter full in winter (Volume 4)."
+     ],
+     [
+      "Gas cylinders and cartridges",
+      "No household limit, but keep it modest.",
+      "Upright, outdoors or in a ventilated shed, out of the sun. Never in a cellar."
+     ]
+    ],
+    [
+     0.2,
+     0.38,
+     0.42
+    ]
+   ],
+   [
+    "small",
+    "Petrol rules: Dangerous Substances (Retail and Private Petroleum Stores) Regulations 1979, as summarised by the Health and Safety Authority. 20-50 litres in proper cans is well within the limit for home use."
+   ]
+  ],
+  "v03.water_notices": [
+   [
+    "h2",
+    "Water notices from {water.op}"
+   ],
+   [
+    "table",
+    [
+     [
+      "Notice",
+      "What it means",
+      "What to do"
+     ],
+     [
+      "<b>Boil Water Notice</b>",
+      "Water may contain germs",
+      "Boil before drinking, brushing teeth, making ice or preparing food. Fine for washing and flushing."
+     ],
+     [
+      "<b>Do Not Drink</b>",
+      "Not safe to drink even if boiled",
+      "Use bottled water for drinking and food. Usually fine for washing and flushing."
+     ],
+     [
+      "<b>Do Not Consume</b>",
+      "Not safe to drink, cook with or wash food",
+      "Bottled water only for anything you eat or drink. Follow the notice's advice on washing."
+     ]
+    ],
+    [
+     0.22,
+     0.3,
+     0.48
+    ]
+   ],
+   [
+    "small",
+    "Check {water.url} or call {water.number} for notices in your area."
+   ]
+  ],
+  "v04.heating_system": [
+   [
+    "h2",
+    "Oil (kerosene) boilers"
+   ],
+   [
+    "side",
+    "ht-oilboiler",
+    [
+     [
+      "h3",
+      "Boiler stopped and a red light is on (lockout)"
+     ],
+     [
+      "steps",
+      [
+       "Check the obvious: is the timer on, the thermostat turned up, and is there oil in the tank?",
+       "Press the reset button <b>once</b>. The burner should try to start within a minute.",
+       "If it locks out again, wait 15 minutes and try <b>one</b> more time.",
+       "If it still won't run, stop. Repeated resets pump unburnt oil into the boiler, which can be dangerous when it finally lights. Call an OFTEC-registered technician."
+      ]
+     ]
+    ],
+    0.32
+   ],
+   [
+    "side",
+    "ht-oiltank",
+    [
+     [
+      "h3",
+      "If you've run out of oil"
+     ],
+     [
+      "steps",
+      [
+       "Check the tank gauge or dip it with a clean stick.",
+       "After a delivery, wait about an hour before restarting. This lets any sludge stirred up from the bottom of the tank settle.",
+       "Make sure the valve at the tank outlet is open and the filter bowl isn't clogged.",
+       "Many burners need the air bled from the fuel line after running dry. Some models do this themselves after a reset or two; others have a bleed screw on the burner pump.",
+       "If your manual shows how, and you're comfortable: fit a clear tube to the bleed screw into a jar, open the screw, press reset, and close it once oil flows with no bubbles. Otherwise ask your service engineer to show you at the next service."
+      ]
+     ]
+    ],
+    0.32
+   ],
+   [
+    "callout",
+    "Avoid running out",
+    [
+     "Never let the tank fall below a quarter. Order before a cold spell; delivery waits can stretch to a week or two in winter.",
+     "Fit a lock to the tank cap and consider a remote gauge.",
+     "Have the boiler serviced every year."
+    ],
+    "tip"
+   ]
+  ],
+  "v09.radio_rules": [
+   [
+    "callout",
+    "Baofeng-type radios: what the rules actually say",
+    [
+     "Radios like the Baofeng UV-5R or UV-16 are amateur (ham) radios. They can tune 433 and 446 MHz, but that doesn't make them licence-free.",
+     "PMR446 is licence-free only for radios type-approved for it: a fixed aerial and no more than 0.5 W. A Baofeng has a removable aerial and up to 5-10 W, so transmitting on PMR446 with it isn't legal in Ireland.",
+     "The 433 MHz band is licence-free only for very low-power (10 mW) approved devices, not handheld radios.",
+     "Transmitting on amateur bands needs a ComReg amateur licence (an exam, then a small yearly fee). It's a rewarding hobby and local radio clubs help you get started.",
+     "Listening is fine. Use your Baofeng to monitor PMR446, marine and amateur channels."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fire_law": [
+   [
+    "callout",
+    "Fire safety & the law",
+    [
+     "Only light fires where it's allowed and safe: a fire pit in your own garden, or a proper fireplace or stove. Never on peat or bogland: it can burn underground and flare up later.",
+     "Clear a 2 m circle, keep water nearby, never leave it, and put it out completely: drown, stir, drown again.",
+     "Burning vegetation (gorse, scrub) is illegal from 1 March to 31 August."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fish_law": [
+   [
+    "callout",
+    "Licences and rules in Ireland",
+    [
+     "<b>Salmon and sea trout</b>: you need a State Salmon and Sea Trout licence from Inland Fisheries Ireland (IFI), must gill-tag every fish you keep and fill in the logbook. Many rivers are catch-and-release only or closed, and the licence alone doesn't give you the right to fish a water.",
+     "<b>Brown trout, pike and coarse fish</b>: no State licence, but most waters belong to someone and you need the owner's or angling club's permission or day permit. Bye-laws set close seasons (trout roughly October to February), size and bag limits, and catch-and-release rules on some waters.",
+     "<b>Sea angling from the shore</b> is free and needs no licence. Bass have a limit of two per day and a closed season from 15 May to 15 June.",
+     "Check fisheriesireland.ie for the current bye-laws before you fish. Selling rod-caught fish is illegal."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.trap_law": [
+   [
+    "callout",
+    "Traps and snares: the law in Ireland",
+    [
+     "Under the Wildlife Acts it is an offence to trap or snare a wild animal with anything the Minister hasn't approved. The only snares approved are <b>stop snares for foxes and rabbits</b>: a stop that keeps the noose from closing below 33 cm (fox) or 16.5 cm (rabbit), a swivel, and the snare tied securely to a fixed object. Self-locking snares, gin (leg-hold) traps, glue traps and home-made deadfalls are illegal, and dangerous to pets and children.",
+     "Set one only on land you own or have the owner's permission for: hunting on someone else's land without permission is an offence in itself.",
+     "Animal welfare law still applies: an animal left to suffer in a snare can bring a prosecution. Check every snare at least once a day, at first light, and never leave one set when you can't check it.",
+     "Dispatch a caught rabbit at once and humanely (a firm blow behind the ears, or neck dislocation if you've been shown how). Release anything else unharmed: badgers, otters, hares and deer are protected."
+    ],
+    "warn"
+   ],
+   [
+    "side",
+    "of-snare",
+    [
+     [
+      "h3",
+      "Rabbit snares: the basics, where legal"
+     ],
+     [
+      "bullets",
+      [
+       "Set only on a well-used rabbit run between the burrow and feeding ground, never near a path, a garden or where dogs and cats roam.",
+       "Noose about a fist (10 cm) across, its bottom edge four fingers (8 cm) above the ground, held by a small peg; the snare anchored to a solid stake. Wear gloves and rub the wire with earth.",
+       "Check at dawn. Keep count of what you set, take every snare up when you stop, and take down the lot if you catch anything you didn't mean to: a forgotten snare keeps killing."
+      ]
+     ]
+    ],
+    0.3
+   ]
+  ],
+  "v15.nuclear": [
+   [
+    "h1",
+    "1. A nuclear or radiological incident abroad"
+   ],
+   [
+    "side",
+    "hz-radio",
+    [
+     [
+      "p",
+      "Ireland has no nuclear power stations. The concern is an accident at a plant in another country, with radioactive material carried here by the wind."
+     ],
+     [
+      "p",
+      "The Government's updated <i>National Plan for Nuclear and Radiological Emergency Exposures</i> (July 2026) states that no scenario is expected in which the public in Ireland would need to evacuate or shelter indoors, and that iodine tablets would not be necessary. The main protection is monitoring: the EPA and other agencies would test air, water, soil and food and, if needed, restrict certain foods."
+     ]
+    ],
+    0.3
+   ],
+   [
+    "table",
+    [
+     [
+      "What to do",
+      "Why"
+     ],
+     [
+      "Follow {radio.national}, local radio, gov.ie and epa.ie",
+      "Official advice will tell you if any food or water precautions apply where you live"
+     ],
+     [
+      "Don't buy or take iodine tablets from online sellers",
+      "They aren't advised under the plan and can cause side effects, particularly with thyroid conditions"
+     ],
+     [
+      "Carry on with normal life unless told otherwise",
+      "The plan expects any effects in Ireland to be managed through food and water controls"
+     ],
+     [
+      "Keep your usual stored food and water (Volumes 3 and 11)",
+      "Useful if any fresh produce is temporarily restricted"
+     ]
+    ],
+    [
+     0.45,
+     0.55
+    ]
+   ]
+  ],
+  "v16.grid_rules": [
+   [
+    "callout",
+    "Connecting to the house wiring",
+    [
+     "A plug-in power station with its own panels needs no permission or electrician. Anything wired into the house does.",
+     "Panels and batteries wired into the house must be fitted by {trades.electrician}, with an inverter certified to Irish grid settings. Tell {power.op} using the NC6 form before you connect (free for most homes: up to about 6 kVA single-phase, 11 kVA three-phase).",
+     "Most grid-tied solar systems switch off in a power cut to protect line crews. Backup during a cut needs a system designed for it, with a changeover switch that cuts the house off from the network.",
+     "Ask for the battery's certificate and the installer's sign-off, and give a copy to your insurer."
+    ],
+    "warn"
+   ]
+  ]
+ },
+ "extras": {
+  "back.after_numbers": [],
+  "v00.after_risks": [],
+  "v10.after_adult": [],
+  "v12.after_foraging": []
+ }
+}

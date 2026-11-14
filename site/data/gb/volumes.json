@@ -1,0 +1,220 @@
+[
+ {
+  "num": 0,
+  "title": "Start Here",
+  "sub": "Household plan & emergency numbers",
+  "color": "#3A3F44",
+  "cover": [
+   "How the series works and where to start",
+   "The UK's most likely emergencies, ranked",
+   "Your household plan, numbers and yearly check-up"
+  ],
+  "pdf": "RAH-00-Start-Here.pdf",
+  "thumb": "/img/ht-warmroom.jpg"
+ },
+ {
+  "num": 1,
+  "title": "Just Add Water",
+  "sub": "Home-dehydrated emergency meals",
+  "color": "#2F5D46",
+  "pdfOnly": true,
+  "pdf": "RAH-01-Just-Add-Water.pdf",
+  "thumb": "/img/fd-dehydrator.jpg"
+ },
+ {
+  "num": 2,
+  "title": "Power Cuts & Storms",
+  "sub": "Getting through long outages",
+  "color": "#1F4E79",
+  "cover": [
+   "Before, during and after a big storm",
+   "Keeping food cold, lights on and phones charged",
+   "Power stations, generators and carbon monoxide safety"
+  ],
+  "pdf": "RAH-02-Power-Cuts-and-Storms.pdf",
+  "thumb": "/img/pw-station.jpg"
+ },
+ {
+  "num": 3,
+  "title": "Water & Sanitation",
+  "sub": "Storing, treating, toilets",
+  "color": "#1C7C8C",
+  "cover": [
+   "How much water to store, and how to keep it fresh",
+   "Filtering, boiling and disinfecting water you're unsure of",
+   "Toilets and hygiene when the taps stop"
+  ],
+  "pdf": "RAH-03-Water-and-Sanitation.pdf",
+  "thumb": "/img/wt-barrels.jpg"
+ },
+ {
+  "num": 4,
+  "title": "Cooking & Warmth",
+  "sub": "Without mains power",
+  "color": "#A8462F",
+  "cover": [
+   "Radiators, boilers, stoves and lighting a proper fire",
+   "Cooking on camping stoves and the BBQ; haybox cooking",
+   "Draughts, layers, one warm room, safe homemade light"
+  ],
+  "pdf": "RAH-04-Cooking-and-Warmth.pdf",
+  "thumb": "/img/ht-stove.jpg"
+ },
+ {
+  "num": 5,
+  "title": "First Aid",
+  "sub": "Step-by-step emergency care",
+  "color": "#B3261E",
+  "cover": [
+   "What to look for, and what to do, step by step",
+   "CPR, the recovery position, choking, bleeding, burns",
+   "A pharmacy first-aid kit for about £25"
+  ],
+  "pdf": "RAH-05-First-Aid.pdf",
+  "thumb": "/img/fa-kit.jpg"
+ },
+ {
+  "num": 6,
+  "title": "Symptoms & Home Care",
+  "sub": "Red flags, minor illness, medicines",
+  "color": "#7B3A6B",
+  "cover": [
+   "Red flags: when to call 999 straight away",
+   "A-Z of common problems you can care for at home",
+   "Medicine cabinet, rehydration drink, fever guide"
+  ],
+  "pdf": "RAH-06-Symptoms-and-Home-Care.pdf",
+  "thumb": "/img/sy-thermo.jpg"
+ },
+ {
+  "num": 7,
+  "title": "Home Systems & Repairs",
+  "sub": "Shut-offs, leaks, storm damage, floods",
+  "color": "#4D5A63",
+  "cover": [
+   "Find and use your water, gas and electricity shut-offs",
+   "Burst and frozen pipes, storm damage, broken windows",
+   "Flooding: before, during and after"
+  ],
+  "pdf": "RAH-07-Home-Systems-and-Repairs.pdf",
+  "thumb": "/img/hs-stopcock.jpg"
+ },
+ {
+  "num": 8,
+  "title": "Fire Safety & Security",
+  "sub": "Alarms, escape plans, extinguishers",
+  "color": "#C0561C",
+  "cover": [
+   "Smoke, heat and carbon monoxide alarms: where and how many",
+   "A family escape plan you've actually practised",
+   "Extinguishers, chip pan fires, batteries and home security"
+  ],
+  "pdf": "RAH-08-Fire-Safety-and-Security.pdf",
+  "thumb": "/img/fs-extinguisher.jpg"
+ },
+ {
+  "num": 9,
+  "title": "Communications",
+  "sub": "Family plan, radios, signals",
+  "color": "#3D5A80",
+  "cover": [
+   "A family plan that works when phones don't",
+   "Radios to listen to, walkie-talkies and Meshtastic",
+   "Signalling for help: whistles, torches, window cards"
+  ],
+  "pdf": "RAH-09-Communications.pdf",
+  "thumb": "/img/cm-radio.jpg"
+ },
+ {
+  "num": 10,
+  "title": "Grab Bags & Kits",
+  "sub": "72-hour, car, child & pet kits",
+  "color": "#6E7A1E",
+  "cover": [
+   "A 72-hour grab bag for every person",
+   "A low-key car bag, plus baby, child and pet kits",
+   "Emergency cash, packing, and keeping it all in date"
+  ],
+  "pdf": "RAH-10-Grab-Bags-and-Kits.pdf",
+  "thumb": "/img/gb-gymbag.jpg"
+ },
+ {
+  "num": 11,
+  "title": "Pantry & Stockpile",
+  "sub": "A 30-day food store you rotate",
+  "color": "#8A6A2F",
+  "cover": [
+   "A 30-day food store, built in 8 weeks for £15-15 a week",
+   "Batteries, electronics and household items worth stocking",
+   "Rotating, preserving and 6 store-cupboard recipes"
+  ],
+  "pdf": "RAH-11-Pantry-and-Stockpile.pdf",
+  "thumb": "/img/st-shelf.jpg"
+ },
+ {
+  "num": 12,
+  "title": "Outdoor Skills",
+  "sub": "Fire, shelter, knots, navigation",
+  "color": "#3F6B47",
+  "cover": [
+   "Lighting fires: ferro rods, char cloth, a five-part fire kit",
+   "Cutting wood safely, tarp shelters and eight useful knots",
+   "Finding your way without a phone",
+   "Fishing for the pot, cleaning a fish, and what the law says about traps"
+  ],
+  "pdf": "RAH-12-Outdoor-Skills.pdf",
+  "thumb": "/img/of-firekit.jpg"
+ },
+ {
+  "num": 13,
+  "title": "Kids, Morale & Wellbeing",
+  "sub": "Keeping people okay",
+  "color": "#A3456F",
+  "cover": [
+   "Talking to children about emergencies",
+   "A daily routine, games for kids and fun for adults",
+   "Ten-minute exercises, stretches and calming practices"
+  ],
+  "pdf": "RAH-13-Kids-Morale-and-Wellbeing.pdf",
+  "thumb": "/img/kd-fort.jpg"
+ },
+ {
+  "num": 14,
+  "title": "Offline Knowledge & Media",
+  "sub": "Libraries, maps & media without internet",
+  "color": "#365C72",
+  "cover": [
+   "Wikipedia, medical libraries and maps that work with no internet",
+   "Project NOMAD, Kiwix, offline maps and local AI",
+   "What to download now, and how to keep it powered"
+  ],
+  "pdf": "RAH-14-Offline-Knowledge-and-Media.pdf",
+  "thumb": "/img/ok-server.jpg"
+ },
+ {
+  "num": 15,
+  "title": "Other Emergencies",
+  "sub": "Radiation, chemicals, heat, illness, cut off",
+  "color": "#5E4B7A",
+  "cover": [
+   "A radiation incident, and what UK advice says",
+   "Chemical smoke and fumes nearby, heatwaves, cut off by snow or flood",
+   "Caring for someone with an infectious illness at home"
+  ],
+  "pdf": "RAH-15-Other-Emergencies.pdf",
+  "thumb": "/img/hz-radio.jpg"
+ },
+ {
+  "num": 16,
+  "title": "The Long Haul",
+  "sub": "3 months and beyond (optional Level 4)",
+  "color": "#5C2E3E",
+  "cover": [
+   "Optional Level 4: for households that want to go further",
+   "Water, food, fuel and power that last a season",
+   "Health, sanitation, growing and a 12-month build-up plan"
+  ],
+  "pdf": "RAH-16-The-Long-Haul.pdf",
+  "thumb": "/img/wt-rainbutt.jpg"
+ }
+]

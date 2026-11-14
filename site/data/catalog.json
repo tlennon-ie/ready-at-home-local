@@ -1,0 +1,2872 @@
+{
+ "updated": "November 2026",
+ "note": "Everything here is free unless marked. Sizes are approximate and change with each release. Download on Wi-Fi, ideally on a laptop, then copy big files to an SD card or USB drive. Links go to the official source; nothing is downloaded from Ready at Home.",
+ "categories": [
+  {
+   "id": "medical",
+   "title": "Medical & first aid",
+   "icon": "cross",
+   "intro": "First-aid apps and medical reference libraries for when you can't look things up online. They support, never replace, 112 or 999, your GP and your pharmacist.",
+   "items": [
+    {
+     "id": "ifrc-first-aid",
+     "name": "First Aid (IFRC / Red Cross)",
+     "what": "Free Red Cross first-aid app with step-by-step guides, videos and quizzes stored on the phone. Choose Ireland when it asks for your location.",
+     "format": "App",
+     "licence": "Free (no ads)",
+     "size": "About 25-150 MB",
+     "sizeMB": [
+      25,
+      150
+     ],
+     "sizeNote": "Content for your country downloads when you first open the app.",
+     "requirements": {
+      "storage": "About 150 MB",
+      "ram": "Any",
+      "devices": "Android; iPhone/iPad iOS 18+",
+      "needs": "Internet once, to install and load content"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=com.cube.gdpc.fa",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/first-aid-ifrc/id1312876691",
+       "platform": "ios"
+      }
+     ],
+     "install": [
+      "Install 'First Aid - IFRC' from Google Play or the App Store.",
+      "Open it once on Wi-Fi and pick Ireland so the right guidance downloads.",
+      "Browse the main topics (bleeding, CPR, choking, burns) so you know where they are.",
+      "Turn on airplane mode and open a topic to check it works offline.",
+      "Put it on your home screen next to the Ready at Home app."
+     ],
+     "tips": "Older iPhones that can't run iOS 18 can use the British Red Cross app below.",
+     "image": "fa-kit"
+    },
+    {
+     "id": "brc-first-aid",
+     "name": "First aid by British Red Cross",
+     "what": "Simple, free first-aid app covering over 20 everyday emergencies, with advice that works without internet. Same first-aid approach used in Ireland.",
+     "format": "App",
+     "licence": "Free",
+     "size": "About 150 MB",
+     "sizeMB": [
+      100,
+      150
+     ],
+     "requirements": {
+      "storage": "About 150 MB",
+      "ram": "Any",
+      "devices": "Android; iPhone iOS 17+",
+      "needs": "Nothing once installed"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=com.cube.rca",
+       "platform": "android"
+      },
+      {
+       "label": "App Store (UK)",
+       "url": "https://apps.apple.com/gb/app/first-aid-by-british-red-cross/id483408666",
+       "platform": "ios"
+      },
+      {
+       "label": "Website",
+       "url": "https://www.redcross.org.uk/first-aid/first-aid-apps",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install 'First aid by British Red Cross' from Google Play or the App Store.",
+      "Open it once on Wi-Fi.",
+      "Turn on airplane mode and open 'Bleeding heavily' to check it works.",
+      "Show everyone in the house where it is."
+     ],
+     "tips": "On iPhone this app may only appear in the UK App Store; if you can't get it, use the IFRC app above.",
+     "image": "fa-pressure"
+    },
+    {
+     "id": "brc-baby-child",
+     "name": "Baby and child first aid (British Red Cross)",
+     "what": "Free first-aid app for parents, grandparents and childminders: 17 skills for babies and children, all stored on the phone.",
+     "format": "App",
+     "licence": "Free",
+     "size": "About 55 MB",
+     "sizeMB": [
+      40,
+      60
+     ],
+     "requirements": {
+      "storage": "About 60 MB",
+      "ram": "Any",
+      "devices": "Android; iPhone iOS 17+",
+      "needs": "Nothing once installed"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=com.cube.rca.bcfa",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/baby-and-child-first-aid/id646471621",
+       "platform": "ios"
+      }
+     ],
+     "install": [
+      "Install 'Baby and child first aid' from Google Play or the App Store.",
+      "Open it once and look at choking and high temperature.",
+      "Turn on airplane mode and check the guides still open.",
+      "Install it on the phones of anyone who minds your children."
+     ],
+     "image": "fa-baby"
+    },
+    {
+     "id": "mdwiki",
+     "name": "MDWiki (formerly WikiMed)",
+     "what": "A medical encyclopedia written for the public: diseases, symptoms, medicines and anatomy, from the WikiProjectMed team.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "2.3-10.8 GB",
+     "sizeMB": [
+      2303,
+      10752
+     ],
+     "requirements": {
+      "storage": "2.3-10.8 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download maxi, text and images (about 2.3 GB)",
+       "url": "https://download.kiwix.org/zim/mdwiki_en_all_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download full, with videos (about 10.8 GB)",
+       "url": "https://download.kiwix.org/zim/mdwiki_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=mdwiki",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'mdwiki' and pick 'mdwiki_en_all_maxi' (2.3 GB). The 10.8 GB version adds videos.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "sy-remedies",
+     "tips": "For a phone, the 2.3 GB version is plenty."
+    },
+    {
+     "id": "wikipedia-medicine",
+     "name": "Wikipedia: Medicine",
+     "what": "Every Wikipedia article about health and medicine, without the rest of Wikipedia. A good smaller alternative to MDWiki.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "1.0-1.9 GB",
+     "sizeMB": [
+      1048,
+      1864
+     ],
+     "requirements": {
+      "storage": "1.0-1.9 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download nopic, text only (about 1.0 GB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_medicine_nopic.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download maxi, with images (about 1.9 GB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_medicine_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=wikimed",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'wikipedia medicine' and choose 'nopic' (1.0 GB, text only) or 'maxi' (1.9 GB, with images).",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "sy-thermo"
+    },
+    {
+     "id": "medlineplus",
+     "name": "MedlinePlus",
+     "what": "The US National Library of Medicine's plain-language health topics, medicine guides and medical encyclopedia.",
+     "format": "Kiwix ZIM",
+     "licence": "Public domain (US Government)",
+     "size": "1.9 GB",
+     "sizeMB": [
+      1945,
+      1945
+     ],
+     "requirements": {
+      "storage": "1.9 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 1.9 GB)",
+       "url": "https://download.kiwix.org/zim/medlineplus.gov_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=medlineplus",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'medlineplus' and download the English version.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "sy-remedies",
+     "tips": "US drug brand names differ from Irish ones; check the generic name."
+    },
+    {
+     "id": "nhs-medicines",
+     "name": "NHS Medicines A to Z",
+     "what": "Plain-English guide to common medicines: what they're for, how to take them, side effects and what not to mix.",
+     "format": "Kiwix ZIM",
+     "licence": "Open Government Licence",
+     "size": "About 15-17 MB",
+     "sizeMB": [
+      15,
+      17
+     ],
+     "requirements": {
+      "storage": "about 15-17 MB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 17 MB)",
+       "url": "https://download.kiwix.org/zim/nhs.uk_en_medicines.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=nhs",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'nhs' and download 'nhs.uk medicines'. It's tiny, so put it on every phone.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "sy-remedies"
+    },
+    {
+     "id": "zimgit-medicine",
+     "name": "Medical Library (zimgit)",
+     "what": "A small bundle of field-medicine and first-aid manuals, packaged for offline use.",
+     "format": "Kiwix ZIM",
+     "licence": "Mixed open licences",
+     "size": "70 MB",
+     "sizeMB": [
+      70,
+      70
+     ],
+     "requirements": {
+      "storage": "70 MB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 70 MB)",
+       "url": "https://download.kiwix.org/zim/zimgit-medicine_en.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=medical%20library",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'zimgit medicine' and download it.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "fa-kit"
+    },
+    {
+     "id": "military-medicine",
+     "name": "Military Medicine",
+     "what": "US military field medical manuals (from irp.fas.org): first aid, trauma care and medicine away from a hospital.",
+     "format": "Kiwix ZIM",
+     "licence": "Public domain (US Government)",
+     "size": "65 MB",
+     "sizeMB": [
+      65,
+      65
+     ],
+     "requirements": {
+      "storage": "65 MB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 65 MB)",
+       "url": "https://download.kiwix.org/zim/irp.fas.org_en_military-medicine.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=military%20medicine",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'military medicine' and download it.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "fa-tourniquet",
+     "tips": "Written for trained medics; use the Red Cross apps for everyday first aid."
+    },
+    {
+     "id": "where-there-is-no-doctor",
+     "name": "Where There Is No Doctor (Hesperian)",
+     "what": "The classic community health handbook, updated in 2025. Free to download chapter by chapter as PDFs, including the 'green pages' medicine guide.",
+     "format": "PDF",
+     "licence": "Free to download for personal use (Hesperian asks you to link to its page, not copy files)",
+     "size": "About 30-60 MB for the whole book",
+     "sizeMB": [
+      30,
+      60
+     ],
+     "sizeNote": "All chapters of the 2025 edition.",
+     "requirements": {
+      "storage": "About 60 MB",
+      "ram": "Any",
+      "devices": "Any phone, tablet or computer",
+      "needs": "A PDF reader (built into phones and browsers)"
+     },
+     "links": [
+      {
+       "label": "Download page",
+       "url": "https://languages.hesperian.org/pages/en/pdf.html",
+       "platform": "any"
+      },
+      {
+       "label": "Buy the book",
+       "url": "https://store.hesperian.org/products/where-there-is-no-doctor",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open the download page on a laptop and find 'Where There Is No Doctor (2025)'.",
+      "Download each chapter PDF, plus the Green Pages and the Index.",
+      "Put them in one folder called 'Where There Is No Doctor'.",
+      "Copy the folder to your phone and a USB drive.",
+      "Open one in airplane mode to check it works."
+     ],
+     "tips": "Hesperian also offers 'Where There Is No Dentist' and 'A Book for Midwives' on the same page. Consider a donation.",
+     "image": "fa-kit"
+    },
+    {
+     "id": "libretexts-medicine",
+     "name": "LibreTexts Medicine",
+     "what": "Open university textbooks on anatomy, nursing, pharmacology and more.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-NC-SA and others",
+     "size": "1.2 GB",
+     "sizeMB": [
+      1193,
+      1193
+     ],
+     "requirements": {
+      "storage": "1.2 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 1.2 GB)",
+       "url": "https://download.kiwix.org/zim/libretexts.org_en_med.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=medicine%20libretexts",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'libretexts' and pick 'libretexts.org_en_med'.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": null
+    },
+    {
+     "id": "wikivet",
+     "name": "WikiVet",
+     "what": "Veterinary reference for pets, horses and farm animals.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "57 MB",
+     "sizeMB": [
+      57,
+      57
+     ],
+     "requirements": {
+      "storage": "57 MB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 57 MB)",
+       "url": "https://download.kiwix.org/zim/other/wikivet.net_en_all_maxi_2026-07a.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=wikivet",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'wikivet' and download it.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "ex-catcow"
+    }
+   ]
+  },
+  {
+   "id": "survival",
+   "title": "Emergencies, survival & repair",
+   "icon": "shield",
+   "intro": "Official guidance, practical know-how, and how to fix things when you can't call someone out.",
+   "items": [
+    {
+     "id": "ready-at-home",
+     "name": "Ready at Home handbook",
+     "what": "All volumes of this series, readable in this app and as PDFs you can save and print.",
+     "format": "PDF / in app",
+     "licence": "Free",
+     "size": "About 100 MB for all PDFs",
+     "sizeMB": [
+      10,
+      100
+     ],
+     "sizeNote": "The app itself is small; the full PDF set is about 100 MB.",
+     "requirements": {
+      "storage": "Up to 100 MB",
+      "ram": "Any",
+      "devices": "Any phone, tablet or computer",
+      "needs": "A web browser"
+     },
+     "links": [
+      {
+       "label": "Open in app",
+       "url": "/app/#/pdf",
+       "platform": "any"
+      },
+      {
+       "label": "Website",
+       "url": "https://readyathome.info/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open readyathome.info/app on your phone.",
+      "Use your browser's 'Add to Home screen' or 'Install app' option.",
+      "Open the PDFs page and save Volume 0 and the First Aid volume to your phone.",
+      "Turn on airplane mode and open the app to check it still works.",
+      "Print Volume 0 and keep it with your grab bag."
+     ],
+     "image": "ok-phone"
+    },
+    {
+     "id": "be-emergency-ready",
+     "name": "Be Emergency Ready booklet (Government of Ireland)",
+     "what": "The Government's household emergency booklet, posted to every home in September 2026: making a plan, what to do, and knowing the risks. Also available as audio and in Irish Sign Language.",
+     "format": "PDF / MP3",
+     "licence": "Irish Government (free to read and share)",
+     "size": "Under 20 MB",
+     "sizeMB": [
+      2,
+      20
+     ],
+     "sizeNote": "Booklet, checklist and contacts sheet; the audio version is larger.",
+     "requirements": {
+      "storage": "Under 20 MB (more for the audio)",
+      "ram": "Any",
+      "devices": "Any phone, tablet or computer",
+      "needs": "A PDF reader"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://www.gov.ie/en/office-of-emergency-planning/campaigns/be-emergency-ready/",
+       "platform": "any"
+      },
+      {
+       "label": "Booklet PDF (English, accessible)",
+       "url": "https://assets.gov.ie/static/documents/749e8ee7/JAV16262_OEP_Preparedness_Campaign_Accessible_EN_V4_Web.pdf",
+       "platform": "any"
+      },
+      {
+       "label": "Checklist PDF",
+       "url": "https://assets.gov.ie/static/documents/cbe65d91/JAV16262_OEP_Preparedness_Campaign_Checklist_EN.pdf",
+       "platform": "any"
+      },
+      {
+       "label": "Important contacts PDF",
+       "url": "https://assets.gov.ie/static/documents/65370a9b/JAV16262_OEP_Preparedness_Campaign_Numbers_EN.pdf",
+       "platform": "any"
+      },
+      {
+       "label": "Booklet PDF (Irish, accessible)",
+       "url": "https://www.sdcc.ie/en/services/environment/be-emergency-ready/irish-accessible-booklet.pdf",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open the gov.ie page and download the booklet, checklist and contacts sheet.",
+      "Save them on your phone (Files or Downloads) and on a USB drive.",
+      "Fill in the contacts sheet and print a copy for the fridge.",
+      "Keep the paper booklet that came in the post with your grab bag."
+     ],
+     "tips": "The old Be Winter Ready site now redirects here. Braille copies are available from Vision Ireland Library.",
+     "image": "cm-radio"
+    },
+    {
+     "id": "ifixit",
+     "name": "iFixit repair guides",
+     "what": "Step-by-step repair guides with photos for phones, laptops, appliances, cars and tools.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-NC-SA",
+     "size": "3.6 GB",
+     "sizeMB": [
+      3571,
+      3571
+     ],
+     "requirements": {
+      "storage": "3.6 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 3.6 GB)",
+       "url": "https://download.kiwix.org/zim/ifixit_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=ifixit",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'ifixit' and download the English version.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "hs-board"
+    },
+    {
+     "id": "diy-stackexchange",
+     "name": "Home Improvement Q&A",
+     "what": "Hundreds of thousands of answered questions on plumbing, electrics, heating and building (diy.stackexchange.com).",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "2.1 GB",
+     "sizeMB": [
+      2086,
+      2086
+     ],
+     "requirements": {
+      "storage": "2.1 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 2.1 GB)",
+       "url": "https://download.kiwix.org/zim/diy.stackexchange.com_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=home%20improvement",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'diy' and pick 'diy.stackexchange.com'.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "hs-fuseboard",
+     "tips": "Mostly US and UK advice; Irish wiring rules (ET 101) differ, so use a registered electrician for electrics."
+    },
+    {
+     "id": "zimgit-practical",
+     "name": "Practical guides: water, food, knots, post-disaster",
+     "what": "Small zimgit bundles of public-domain manuals: making water safe, food preparation and storage, knots, and a larger post-disaster library.",
+     "format": "Kiwix ZIM",
+     "licence": "Mixed open licences",
+     "size": "20-650 MB each",
+     "sizeMB": [
+      147,
+      792
+     ],
+     "requirements": {
+      "storage": "20-650 MB each free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download water (about 21 MB)",
+       "url": "https://download.kiwix.org/zim/zimgit-water_en.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download food preparation (about 98 MB)",
+       "url": "https://download.kiwix.org/zim/zimgit-food-preparation_en.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download knots (about 28 MB)",
+       "url": "https://download.kiwix.org/zim/zimgit-knots_en.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download post-disaster (about 645 MB)",
+       "url": "https://download.kiwix.org/zim/zimgit-post-disaster_en.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=preppers",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'zimgit' and pick: water (21 MB), food-preparation (98 MB), knots (28 MB), post-disaster (645 MB).",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "wt-filter",
+     "sizeNote": "Low end: water + food + knots; high end adds post-disaster."
+    },
+    {
+     "id": "appropedia",
+     "name": "Appropedia",
+     "what": "Wiki of sustainable, low-cost solutions: solar, water, cooking, building and low-tech fixes.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "582 MB",
+     "sizeMB": [
+      582,
+      582
+     ],
+     "requirements": {
+      "storage": "582 MB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 582 MB)",
+       "url": "https://download.kiwix.org/zim/appropedia_en_all_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=appropedia",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'appropedia' and download it.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "st-power"
+    },
+    {
+     "id": "lrnselfreliance",
+     "name": "Learning Self-Reliance",
+     "what": "Video library on gardening, food preserving, building and self-sufficiency.",
+     "format": "Kiwix ZIM",
+     "licence": "Creator-permitted",
+     "size": "4.0 GB",
+     "sizeMB": [
+      3974,
+      3974
+     ],
+     "requirements": {
+      "storage": "4.0 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 4.0 GB)",
+       "url": "https://download.kiwix.org/zim/lrnselfreliance_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=self-reliance",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'lrnselfreliance' and download it.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "st-canning",
+     "tips": "Video files are big; best on a laptop or home server."
+    },
+    {
+     "id": "canadian-prepper",
+     "name": "Canadian Prepper video collections",
+     "what": "Preparedness videos packaged by topic: winter prepping, prepping food, bug-out gear.",
+     "format": "Kiwix ZIM",
+     "licence": "Creator-permitted",
+     "size": "0.9-2.9 GB each",
+     "sizeMB": [
+      879,
+      7302
+     ],
+     "requirements": {
+      "storage": "0.9-2.9 GB each free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download winter prepping (about 1.3 GB)",
+       "url": "https://download.kiwix.org/zim/canadian-prepper_en_winterprepping.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download prepping food (about 2.2 GB)",
+       "url": "https://download.kiwix.org/zim/canadian-prepper_en_preppingfood.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download bug-out roll (about 879 MB)",
+       "url": "https://download.kiwix.org/zim/canadian-prepper_en_bugoutroll.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download bug-out concepts (about 2.9 GB)",
+       "url": "https://download.kiwix.org/zim/canadian-prepper_en_bugoutconcepts.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=canadian%20prepper",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'canadian prepper' and pick a topic, e.g. 'winterprepping' (1.3 GB) or 'preppingfood' (2.2 GB).",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "gb-gymbag",
+     "sizeNote": "Low end: one collection; high end: all four."
+    },
+    {
+     "id": "gardening-cooking-qa",
+     "name": "Gardening, Cooking & Outdoors Q&A",
+     "what": "Stack Exchange archives answering questions on growing food, cooking and the outdoors.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "0.1-0.9 GB each",
+     "sizeMB": [
+      380,
+      1313
+     ],
+     "requirements": {
+      "storage": "0.1-0.9 GB each free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download gardening (about 933 MB)",
+       "url": "https://download.kiwix.org/zim/gardening.stackexchange.com_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download cooking (about 238 MB)",
+       "url": "https://download.kiwix.org/zim/cooking.stackexchange.com_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download outdoors (about 142 MB)",
+       "url": "https://download.kiwix.org/zim/outdoors.stackexchange.com_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=gardening",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search for 'gardening' (933 MB), 'cooking' (238 MB) and 'outdoors' (142 MB) stack exchange.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "fd-dehydrator",
+     "sizeNote": "Low end: cooking + outdoors; high end: all three."
+    },
+    {
+     "id": "fema-are-you-ready",
+     "name": "FEMA 'Are You Ready?' guide",
+     "what": "The US government's in-depth citizen preparedness guide. Useful background, though contact details and some hazards are American.",
+     "format": "PDF",
+     "licence": "Public domain (US Government)",
+     "size": "About 10 MB",
+     "sizeMB": [
+      5,
+      15
+     ],
+     "requirements": {
+      "storage": "About 15 MB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "A PDF reader"
+     },
+     "links": [
+      {
+       "label": "Download page",
+       "url": "https://www.ready.gov/publications",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open the Ready.gov publications page.",
+      "Find 'Are You Ready?' and download the PDF.",
+      "Save it to your phone and USB drive."
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "title": "Education & reference",
+   "icon": "book",
+   "intro": "Keep learning going for children and adults, without a connection.",
+   "items": [
+    {
+     "id": "wikipedia-top",
+     "name": "Wikipedia: top articles",
+     "what": "The most-read Wikipedia articles in one small file. The best way to fit Wikipedia on a phone.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "0.3-7.0 GB",
+     "sizeMB": [
+      297,
+      6991
+     ],
+     "requirements": {
+      "storage": "0.3-7.0 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download mini, article intros (about 297 MB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_top_mini.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download nopic, full text (about 2.7 GB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_top_nopic.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download maxi, with images (about 7.0 GB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_top_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=best%20of%20wikipedia",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'wikipedia top' and choose 'mini' (297 MB, article intros), 'nopic' (2.7 GB, full text) or 'maxi' (7.0 GB, with images).",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "ok-phone"
+    },
+    {
+     "id": "wikipedia-full",
+     "name": "Wikipedia (all of English)",
+     "what": "All of English Wikipedia: over 6 million articles. Choose 'mini' (introduction of each article), 'nopic' (full text) or 'maxi' (with images).",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "About 14-127 GB",
+     "sizeMB": [
+      14387,
+      127418
+     ],
+     "requirements": {
+      "storage": "about 14-127 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download nopic, full text (about 53 GB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_all_nopic.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download maxi, with images (about 127 GB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_all_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download mini, article intros (about 14.4 GB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_all_mini.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=&category=wikipedia",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'wikipedia_en_all' and choose mini (about 14 GB), nopic (about 53 GB) or maxi (about 127 GB; the Kiwix app shows this as 119 GiB).",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "ok-server",
+     "tips": "Use a laptop and a USB drive or large SD card; a phone download this size often fails. Most SD cards come formatted FAT32, which can't hold files over 4 GB; reformat as exFAT."
+    },
+    {
+     "id": "khan-kolibri",
+     "name": "Khan Academy & other courses (Kolibri)",
+     "what": "Lessons, videos and exercises from primary school to university, with progress tracking. Kolibri lets you pick just the subjects and age groups you need.",
+     "format": "Kolibri channel",
+     "licence": "CC BY-NC-SA (Khan Academy); others vary",
+     "size": "1-170 GB, depending on what you pick",
+     "sizeMB": [
+      1000,
+      170000
+     ],
+     "sizeNote": "Low end: a few topics; high end: all of Khan Academy English.",
+     "requirements": {
+      "storage": "1-170 GB",
+      "ram": "2 GB+",
+      "devices": "Android 8+, Windows, Mac, Linux, Raspberry Pi",
+      "needs": "Kolibri app"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=org.learningequality.Kolibri",
+       "platform": "android"
+      },
+      {
+       "label": "Windows installer",
+       "url": "https://learningequality.org/r/kolibri-windows-setup-latest",
+       "platform": "windows"
+      },
+      {
+       "label": "Mac installer",
+       "url": "https://learningequality.org/r/kolibri-mac-latest",
+       "platform": "mac"
+      },
+      {
+       "label": "Linux (Debian/Ubuntu)",
+       "url": "https://kolibri.readthedocs.io/en/latest/install/ubuntu-debian.html",
+       "platform": "linux"
+      },
+      {
+       "label": "Kolibri download page",
+       "url": "https://learningequality.org/kolibri/download/",
+       "platform": "any"
+      },
+      {
+       "label": "Download whole Khan Academy for Kiwix (about 180 GB)",
+       "url": "https://download.kiwix.org/zim/khanacademy_en_all.zim",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install Kolibri (see Apps and servers).",
+      "Open it, choose 'On my own', and create an account for each child.",
+      "Go to Device > Channels > Import and choose 'Kolibri Studio' while online.",
+      "Pick a channel such as Khan Academy (English), then tick only the topics you need.",
+      "Let it download overnight on Wi-Fi.",
+      "Test it in airplane mode."
+     ],
+     "tips": "Kiwix also has a full Khan Academy ZIM (khanacademy_en_all, about 180 GB), but Kolibri lets you take just part of it.",
+     "image": "kd-cards"
+    },
+    {
+     "id": "phet",
+     "name": "PhET simulations",
+     "what": "Interactive maths and science simulations from the University of Colorado. Great for curious children.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY",
+     "size": "109 MB",
+     "sizeMB": [
+      109,
+      109
+     ],
+     "requirements": {
+      "storage": "109 MB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 109 MB)",
+       "url": "https://download.kiwix.org/zim/phet_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=phet",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'phet' and download the English version.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "kd-fort"
+    },
+    {
+     "id": "crashcourse",
+     "name": "Crash Course videos",
+     "what": "Short, lively video courses on history, science, literature and more for teenagers and adults.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-NC-ND",
+     "size": "23 GB",
+     "sizeMB": [
+      23035,
+      23035
+     ],
+     "requirements": {
+      "storage": "23 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 23 GB)",
+       "url": "https://download.kiwix.org/zim/crashcourse_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=crashcourse",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'crashcourse' and download it.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": null,
+     "tips": "Laptop or home server only."
+    },
+    {
+     "id": "wikibooks",
+     "name": "Wikibooks",
+     "what": "Open textbooks and cookbooks.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "3.5-4.7 GB",
+     "sizeMB": [
+      3545,
+      4740
+     ],
+     "requirements": {
+      "storage": "3.5-4.7 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download nopic, text only (about 3.5 GB)",
+       "url": "https://download.kiwix.org/zim/wikibooks_en_all_nopic.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download maxi, with images (about 4.7 GB)",
+       "url": "https://download.kiwix.org/zim/wikibooks_en_all_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=wikibooks",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'wikibooks' and choose nopic (3.5 GB) or maxi (4.7 GB).",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": null
+    },
+    {
+     "id": "wiktionary",
+     "name": "Wiktionary",
+     "what": "English dictionary and thesaurus with definitions, pronunciations and translations.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "9.2 GB",
+     "sizeMB": [
+      9156,
+      9156
+     ],
+     "requirements": {
+      "storage": "9.2 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download nopic (about 9.2 GB)",
+       "url": "https://download.kiwix.org/zim/wiktionary_en_all_nopic.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=wiktionary",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'wiktionary' and download 'wiktionary_en_all_nopic'.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": null
+    },
+    {
+     "id": "wikivoyage",
+     "name": "Wikivoyage",
+     "what": "Travel guide for the whole world; the Europe-only version is much smaller.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-SA",
+     "size": "84 MB-1.1 GB",
+     "sizeMB": [
+      84,
+      1071
+     ],
+     "requirements": {
+      "storage": "84 MB-1.1 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download Europe nopic (about 84 MB)",
+       "url": "https://download.kiwix.org/zim/wikivoyage_en_europe_nopic.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download Europe maxi (about 385 MB)",
+       "url": "https://download.kiwix.org/zim/wikivoyage_en_europe_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download whole world nopic (about 272 MB)",
+       "url": "https://download.kiwix.org/zim/wikivoyage_en_all_nopic.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download whole world maxi (about 1.1 GB)",
+       "url": "https://download.kiwix.org/zim/wikivoyage_en_all_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=wikivoyage",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'wikivoyage' and pick Europe nopic (84 MB), all nopic (272 MB) or all maxi (1.1 GB).",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": "of-compass"
+    },
+    {
+     "id": "world-factbook",
+     "name": "The World Factbook",
+     "what": "Country-by-country facts: population, geography, government, economy and maps.",
+     "format": "Kiwix ZIM",
+     "licence": "Public domain (US Government)",
+     "size": "407 MB",
+     "sizeMB": [
+      407,
+      407
+     ],
+     "requirements": {
+      "storage": "407 MB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download (about 407 MB)",
+       "url": "https://download.kiwix.org/zim/theworldfactbook_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=factbook",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'factbook' and download it.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": null
+    },
+    {
+     "id": "ted",
+     "name": "TED talks",
+     "what": "Talks on science, technology and ideas, packaged by topic so you can take just the ones you like.",
+     "format": "Kiwix ZIM",
+     "licence": "CC BY-NC-ND",
+     "size": "40 MB-91 GB",
+     "sizeMB": [
+      40,
+      91176
+     ],
+     "requirements": {
+      "storage": "40 MB-91 GB free (phone, SD card or USB drive)",
+      "ram": "Any",
+      "devices": "Android, iPhone, iPad, Windows, Mac, Linux",
+      "needs": "Kiwix app"
+     },
+     "links": [
+      {
+       "label": "Download TED kids collection (about 4.0 GB)",
+       "url": "https://download.kiwix.org/zim/ted_mul_kids.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download TED-Ed collection (about 6.4 GB)",
+       "url": "https://download.kiwix.org/zim/ted_mul_ted-ed.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Download all TED talks (about 91 GB)",
+       "url": "https://download.kiwix.org/zim/ted_mul_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=ted",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install the Kiwix app (see 'Kiwix' under Apps and servers).",
+      "On Wi-Fi, open Kiwix and go to the online library (the download icon), or use the download link here (or 'Browse in Kiwix library').",
+      "Search 'ted' and choose a topic collection; the complete set is about 91 GB.",
+      "Big files: download on a laptop and copy the .zim file to an SD card or USB drive, then open it in Kiwix.",
+      "Test it: switch on airplane mode and look something up."
+     ],
+     "image": null
+    },
+    {
+     "id": "openstax",
+     "name": "OpenStax textbooks",
+     "what": "Peer-reviewed university and secondary-level textbooks: maths, science, economics, psychology.",
+     "format": "PDF",
+     "licence": "CC BY",
+     "size": "20-100 MB each",
+     "sizeMB": [
+      100,
+      500
+     ],
+     "sizeNote": "Starter set of about 5 books.",
+     "requirements": {
+      "storage": "Up to 500 MB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "A PDF reader"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://openstax.org/subjects",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open openstax.org/subjects and choose a subject.",
+      "Open a book and choose 'Download a PDF'.",
+      "Save the PDFs in a 'Textbooks' folder and copy it to your USB drive."
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "title": "Books & audiobooks",
+   "icon": "headphones",
+   "intro": "Out-of-copyright classics and free audiobooks for long evenings without power or signal.",
+   "items": [
+    {
+     "id": "gutenberg",
+     "name": "Project Gutenberg",
+     "what": "Over 75,000 free ebooks whose copyright has expired. Download single books as EPUB to read on any phone.",
+     "format": "EPUB",
+     "licence": "Public domain in the US; check for Ireland/EU (life + 70 years)",
+     "size": "Under 1 MB per book",
+     "sizeMB": [
+      10,
+      40
+     ],
+     "sizeNote": "Starter set of about 20-40 books.",
+     "requirements": {
+      "storage": "Under 50 MB",
+      "ram": "Any",
+      "devices": "Any phone, tablet, e-reader or computer",
+      "needs": "An ebook reader (Apple Books, Google Play Books, or any EPUB app)"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://www.gutenberg.org/",
+       "platform": "any"
+      },
+      {
+       "label": "Download whole library for Kiwix (about 221 GB)",
+       "url": "https://download.kiwix.org/zim/gutenberg_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=gutenberg",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open gutenberg.org and search for a title, or browse 'Top 100'.",
+      "Choose 'EPUB3 (E-readers incl. Send-to-Kindle)' and download.",
+      "Open the file in Apple Books or Google Play Books, or copy it to an e-reader.",
+      "Download a mix: stories for the children, a few long novels, a cookbook.",
+      "Check they open in airplane mode."
+     ],
+     "tips": "Kiwix also has the whole Gutenberg library as one ZIM, but it is very large; individual EPUBs are easier.",
+     "image": null
+    },
+    {
+     "id": "standard-ebooks",
+     "name": "Standard Ebooks",
+     "what": "Carefully proofread, beautifully formatted public-domain classics. The nicest-looking free ebooks.",
+     "format": "EPUB / Kindle",
+     "licence": "CC0 (public domain)",
+     "size": "Under 2 MB per book",
+     "sizeMB": [
+      20,
+      60
+     ],
+     "sizeNote": "Starter set of about 20-30 books.",
+     "requirements": {
+      "storage": "Under 60 MB",
+      "ram": "Any",
+      "devices": "Any phone, tablet, e-reader or computer",
+      "needs": "An ebook reader app"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://standardebooks.org/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open standardebooks.org and browse the ebooks.",
+      "Choose 'Compatible epub' for most phones, or the Kindle file for Kindles.",
+      "Open the download in your reading app.",
+      "Check it opens in airplane mode."
+     ],
+     "image": null
+    },
+    {
+     "id": "librivox",
+     "name": "LibriVox audiobooks",
+     "what": "Free audiobooks of public-domain books, read by volunteers. There's no official app: download MP3s from the website and play them in VLC or your music app.",
+     "format": "MP3",
+     "licence": "Public domain",
+     "size": "50-500 MB per book",
+     "sizeMB": [
+      250,
+      2500
+     ],
+     "sizeNote": "Starter set of about 5 audiobooks.",
+     "requirements": {
+      "storage": "250 MB-2.5 GB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "A music or audio player such as VLC"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://librivox.org/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open librivox.org on a laptop and search for a book.",
+      "Click 'Download' to get the whole book as a zip file of MP3s.",
+      "Unzip it into a 'Audiobooks' folder.",
+      "Copy the folder to your phone or a USB stick (car stereos often play USB MP3s).",
+      "Play it in VLC with airplane mode on to check."
+     ],
+     "tips": "Choose 64 kbps versions to halve the size; children's books and short stories are a good start.",
+     "image": "cm-radio"
+    },
+    {
+     "id": "internet-archive",
+     "name": "Internet Archive",
+     "what": "Millions of books, films and recordings. Filter by 'public domain' or Creative Commons to find things you may keep.",
+     "format": "Many",
+     "licence": "Check each item",
+     "size": "Varies",
+     "sizeMB": [
+      0,
+      1000
+     ],
+     "sizeNote": "Depends entirely on what you choose.",
+     "requirements": {
+      "storage": "Varies",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "Depends on file type (VLC plays most)"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://archive.org/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Search archive.org.",
+      "Check the licence on the item page.",
+      "Use 'Download options' on the right to pick a format.",
+      "Copy downloads to your USB drive."
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "title": "Faith & sacred texts",
+   "icon": "candle",
+   "intro": "Freely licensed scriptures and prayer resources. Older translations are public domain; modern ones often aren't, so check the licence before you share copies.",
+   "items": [
+    {
+     "id": "bible-web",
+     "name": "World English Bible",
+     "what": "A modern-English Bible translation in the public domain, as EPUB and PDF from eBible.org.",
+     "format": "EPUB / PDF",
+     "licence": "Public domain ('World English Bible' is a trademark: don't use the name for altered text)",
+     "size": "5-20 MB",
+     "sizeMB": [
+      5,
+      20
+     ],
+     "requirements": {
+      "storage": "Under 20 MB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "An ebook or PDF reader"
+     },
+     "links": [
+      {
+       "label": "Download page",
+       "url": "https://ebible.org/find/details.php?id=eng-web",
+       "platform": "any"
+      },
+      {
+       "label": "EPUB",
+       "url": "https://eBible.org/epub/eng-web.epub",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open the eBible.org page.",
+      "Tap the EPUB link (or PDF).",
+      "Open it in Apple Books or Google Play Books.",
+      "Check it opens in airplane mode."
+     ],
+     "image": "ht-candles"
+    },
+    {
+     "id": "bible-kjv",
+     "name": "King James Version",
+     "what": "The 1611 Authorised Version, as EPUB and PDF.",
+     "format": "EPUB / PDF",
+     "licence": "Public domain in Ireland (Crown copyright applies only in the UK)",
+     "size": "5-20 MB",
+     "sizeMB": [
+      5,
+      20
+     ],
+     "requirements": {
+      "storage": "Under 20 MB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "An ebook or PDF reader"
+     },
+     "links": [
+      {
+       "label": "Download page",
+       "url": "https://ebible.org/find/details.php?id=eng-kjv2006",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open the eBible.org page.",
+      "Download the EPUB or PDF.",
+      "Open it in your reading app and check it in airplane mode."
+     ],
+     "image": "ht-candles"
+    },
+    {
+     "id": "bible-douay-rheims",
+     "name": "Douay-Rheims Bible",
+     "what": "Traditional Catholic English translation (Challoner revision), as EPUB and PDF.",
+     "format": "EPUB / PDF",
+     "licence": "Public domain",
+     "size": "5-20 MB",
+     "sizeMB": [
+      5,
+      20
+     ],
+     "requirements": {
+      "storage": "Under 20 MB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "An ebook or PDF reader"
+     },
+     "links": [
+      {
+       "label": "Download page",
+       "url": "https://ebible.org/find/details.php?id=engDRA",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open the eBible.org page.",
+      "Download the EPUB or PDF.",
+      "Open it in your reading app and check it in airplane mode."
+     ],
+     "tips": "Modern Catholic translations used at Mass in Ireland are copyrighted; buy those as paper or in a licensed app.",
+     "image": "ht-candles"
+    },
+    {
+     "id": "bibles-other-languages",
+     "name": "Bibles in other languages",
+     "what": "eBible.org hosts over 1,000 freely licensed translations, including Irish, Polish, Romanian, Ukrainian and Portuguese.",
+     "format": "EPUB / PDF",
+     "licence": "Varies, mostly open",
+     "size": "5-20 MB each",
+     "sizeMB": [
+      5,
+      40
+     ],
+     "sizeNote": "One or two translations.",
+     "requirements": {
+      "storage": "Under 40 MB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "An ebook or PDF reader"
+     },
+     "links": [
+      {
+       "label": "Download page",
+       "url": "https://ebible.org/download.php",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open the eBible.org download page and find your language.",
+      "Open the translation and download the EPUB or PDF.",
+      "Check its licence on the details page before sharing copies."
+     ],
+     "image": "ht-candles"
+    },
+    {
+     "id": "youversion",
+     "name": "YouVersion Bible App",
+     "what": "Free Bible app with hundreds of translations. Selected versions can be downloaded to read offline (audio Bibles need internet).",
+     "format": "App",
+     "licence": "Free app; each translation has its own licence",
+     "size": "About 180 MB plus versions",
+     "sizeMB": [
+      150,
+      250
+     ],
+     "requirements": {
+      "storage": "About 250 MB",
+      "ram": "Any",
+      "devices": "Android; iPhone iOS 18+",
+      "needs": "Internet to download versions"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=com.sirma.mobile.bible.android",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/bible/id282935706",
+       "platform": "ios"
+      }
+     ],
+     "install": [
+      "Install 'Bible' by YouVersion (Life.Church).",
+      "Open a version you like, tap the version name and look for the download icon.",
+      "Download one or two versions.",
+      "Turn on airplane mode and check the downloaded version opens."
+     ],
+     "tips": "Not every translation can be downloaded; downloadable ones show a download icon.",
+     "image": "ht-candles"
+    },
+    {
+     "id": "quran-tanzil",
+     "name": "The Quran (Tanzil)",
+     "what": "Verified Arabic text of the Quran, free to copy unchanged, plus a selection of translations.",
+     "format": "Text / XML",
+     "licence": "Text may be copied verbatim with credit to Tanzil (no changes); translations vary",
+     "size": "Under 5 MB",
+     "sizeMB": [
+      1,
+      5
+     ],
+     "requirements": {
+      "storage": "Under 5 MB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "A text viewer"
+     },
+     "links": [
+      {
+       "label": "Download page",
+       "url": "https://tanzil.net/download/",
+       "platform": "any"
+      },
+      {
+       "label": "Translations",
+       "url": "https://tanzil.net/trans/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open the Tanzil download page and agree to the terms.",
+      "Choose a text type (e.g. Uthmani) and plain text format.",
+      "Download one or two translations from the Translations page.",
+      "Save the files to your phone and USB drive."
+     ],
+     "image": "ht-candles"
+    },
+    {
+     "id": "quran-com",
+     "name": "Quran.com app",
+     "what": "Quran with recitations and translations from the Quran Foundation. Download pages, translations and recitations for offline reading and listening.",
+     "format": "App",
+     "licence": "Free",
+     "size": "About 190 MB plus downloads",
+     "sizeMB": [
+      190,
+      1000
+     ],
+     "sizeNote": "Upper figure includes some downloaded recitations.",
+     "requirements": {
+      "storage": "200 MB-1 GB",
+      "ram": "Any",
+      "devices": "Android; iPhone iOS 15.4+",
+      "needs": "Internet to download content"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=com.quran.labs.androidquran",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/quran-by-quran-com-%D9%82%D8%B1%D8%A2%D9%86/id1118663303",
+       "platform": "ios"
+      },
+      {
+       "label": "Website",
+       "url": "https://quran.com/apps",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install 'Quran for Android' or 'Quran - by Quran.com' on iPhone.",
+      "Open it on Wi-Fi and let it download the page images.",
+      "Download a translation and your preferred reciter.",
+      "Check it works in airplane mode."
+     ],
+     "image": "ht-candles"
+    },
+    {
+     "id": "sefaria",
+     "name": "Sefaria",
+     "what": "Jewish texts (Torah, Talmud, prayer books) in Hebrew and English. The app can download the whole library (about 500 MB) for offline study.",
+     "format": "App",
+     "licence": "Mostly CC / public domain",
+     "size": "About 540 MB with full library",
+     "sizeMB": [
+      40,
+      540
+     ],
+     "requirements": {
+      "storage": "About 550 MB",
+      "ram": "Any",
+      "devices": "Android; iPhone iOS 15.5+",
+      "needs": "Internet to download texts"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=org.sefaria.sefaria",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/sefaria-jewish-texts-library/id1163273965",
+       "platform": "ios"
+      },
+      {
+       "label": "Website",
+       "url": "https://www.sefaria.org/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install Sefaria.",
+      "Tap Account, then Settings.",
+      "Under 'Offline access', tick the sections you want or 'Complete library'.",
+      "Wait for the download on Wi-Fi, then test in airplane mode."
+     ],
+     "image": "ht-candles"
+    },
+    {
+     "id": "world-scriptures",
+     "name": "Bhagavad Gita, Dhammapada, Tao Te Ching & more",
+     "what": "Public-domain translations of Hindu, Buddhist, Taoist and other texts on Project Gutenberg.",
+     "format": "EPUB",
+     "licence": "Public domain (older translations)",
+     "size": "Under 1 MB each",
+     "sizeMB": [
+      1,
+      5
+     ],
+     "requirements": {
+      "storage": "Under 5 MB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "An ebook reader"
+     },
+     "links": [
+      {
+       "label": "Gutenberg search",
+       "url": "https://www.gutenberg.org/ebooks/search/?query=bhagavad+gita",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Search Project Gutenberg by title (e.g. Dhammapada).",
+      "Download the EPUB.",
+      "Open it in your reading app."
+     ],
+     "image": "ht-candles"
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "title": "Free music & audio",
+   "icon": "music",
+   "intro": "Music you're allowed to download and keep. Put some on a USB stick for the car too, and add the music you already own.",
+   "items": [
+    {
+     "id": "musopen",
+     "name": "Musopen",
+     "what": "Classical recordings and sheet music, public domain or free to use.",
+     "format": "MP3 / FLAC",
+     "licence": "Public domain / CC",
+     "size": "5-15 MB per track",
+     "sizeMB": [
+      250,
+      750
+     ],
+     "sizeNote": "About 50 tracks.",
+     "requirements": {
+      "storage": "Under 1 GB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "A music player (VLC)"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://musopen.org/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Create a free account at musopen.org.",
+      "Browse recordings and download MP3s (free accounts have a daily limit).",
+      "Copy them to a 'Music' folder on your phone or USB stick."
+     ],
+     "image": null
+    },
+    {
+     "id": "free-music-archive",
+     "name": "Free Music Archive",
+     "what": "Thousands of artists sharing under Creative Commons: folk, rock, ambient, children's.",
+     "format": "MP3",
+     "licence": "Creative Commons (check each track)",
+     "size": "5-10 MB per track",
+     "sizeMB": [
+      250,
+      500
+     ],
+     "sizeNote": "About 50 tracks.",
+     "requirements": {
+      "storage": "Under 500 MB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "A music player"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://freemusicarchive.org/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Browse freemusicarchive.org by genre.",
+      "Download tracks you like (some need a free account).",
+      "Copy them to your phone or USB stick."
+     ],
+     "image": null
+    },
+    {
+     "id": "incompetech",
+     "name": "Incompetech",
+     "what": "Kevin MacLeod's royalty-free music library: calm, cheerful and cinematic.",
+     "format": "MP3",
+     "licence": "CC BY",
+     "size": "3-8 MB per track",
+     "sizeMB": [
+      100,
+      300
+     ],
+     "sizeNote": "About 30 tracks.",
+     "requirements": {
+      "storage": "Under 300 MB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "A music player"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://incompetech.com/music/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Open the music page and search by mood (e.g. 'calming').",
+      "Download the MP3s.",
+      "Copy them to your phone or USB stick."
+     ],
+     "image": null
+    },
+    {
+     "id": "live-music-archive",
+     "name": "Live Music Archive",
+     "what": "Concert recordings from bands that allow taping and sharing.",
+     "format": "MP3 / FLAC",
+     "licence": "Band-permitted (non-commercial)",
+     "size": "50-500 MB per concert",
+     "sizeMB": [
+      100,
+      1000
+     ],
+     "sizeNote": "A few concerts.",
+     "requirements": {
+      "storage": "Under 1 GB",
+      "ram": "Any",
+      "devices": "Any",
+      "needs": "A music player"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://archive.org/details/etree",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Search for a band.",
+      "Open a show and use 'Download options' to get the MP3 set.",
+      "Copy the folder to your USB stick."
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "maps",
+   "title": "Offline maps",
+   "icon": "map",
+   "intro": "Your phone's GPS works without signal; what you lose offline is the map. Download maps in advance and you can still see where you are and get directions.",
+   "items": [
+    {
+     "id": "organic-maps",
+     "name": "Organic Maps",
+     "what": "The simplest offline maps: free, no ads, no account, built on OpenStreetMap. Download all of Ireland and get walking, cycling and driving directions with no signal.",
+     "format": "App",
+     "licence": "Open source (Apache 2.0)",
+     "size": "App about 140 MB; Ireland a few hundred MB",
+     "sizeMB": [
+      300,
+      600
+     ],
+     "sizeNote": "App plus the map of Ireland (approximate).",
+     "requirements": {
+      "storage": "About 600 MB for app and Ireland",
+      "ram": "Any",
+      "devices": "Android 5+; iPhone iOS 15+",
+      "needs": "Nothing once maps are downloaded"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=app.organicmaps",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/organic-maps-offline-map-gps/id1567437057",
+       "platform": "ios"
+      },
+      {
+       "label": "F-Droid",
+       "url": "https://f-droid.org/packages/app.organicmaps/",
+       "platform": "android"
+      },
+      {
+       "label": "Website",
+       "url": "https://organicmaps.app/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install Organic Maps.",
+      "Open the menu and choose 'Download maps'.",
+      "Search 'Ireland' and download it (Northern Ireland is under the UK).",
+      "Add anywhere you travel or have family.",
+      "Bookmark family homes, meeting points, hospitals and pharmacies.",
+      "Turn on airplane mode and check you can search an address and get directions."
+     ],
+     "tips": "Update maps every few months from the same menu.",
+     "image": "ok-phone"
+    },
+    {
+     "id": "osmand",
+     "name": "OsmAnd",
+     "what": "Detailed offline maps for hill-walking and cycling, with trails, more settings and optional contour lines. The free version allows a limited number of map downloads.",
+     "format": "App",
+     "licence": "Open source (GPL); paid extras",
+     "size": "App about 300 MB; maps extra",
+     "sizeMB": [
+      400,
+      900
+     ],
+     "sizeNote": "App plus Ireland; contour lines add more.",
+     "requirements": {
+      "storage": "About 1 GB",
+      "ram": "2 GB+",
+      "devices": "Android; iPhone iOS 15+",
+      "needs": "Nothing once maps are downloaded"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=net.osmand",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/osmand-maps-travel-navigate/id934850257",
+       "platform": "ios"
+      },
+      {
+       "label": "Web map (browser)",
+       "url": "https://osmand.net/map/",
+       "platform": "any"
+      },
+      {
+       "label": "Website",
+       "url": "https://osmand.net/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install OsmAnd.",
+      "Open Menu > Maps & Resources.",
+      "Download Ireland (watch the free-download counter; updates use it up too).",
+      "Turn on airplane mode and test navigation."
+     ],
+     "tips": "Contour lines and unlimited updates are paid extras. Organic Maps is simpler for most people.",
+     "image": "of-compass"
+    },
+    {
+     "id": "google-maps-offline",
+     "name": "Google Maps offline areas",
+     "what": "Save an area of Google Maps to your phone. Handy if you already use Google Maps, but offline areas must be updated before they expire and walking directions aren't available offline.",
+     "format": "App feature",
+     "licence": "Free (Google terms)",
+     "size": "Up to about 1.5 GB per area",
+     "sizeMB": [
+      100,
+      1500
+     ],
+     "requirements": {
+      "storage": "100 MB-1.5 GB",
+      "ram": "Any",
+      "devices": "Android, iPhone",
+      "needs": "Google Maps app and a Google account"
+     },
+     "links": [
+      {
+       "label": "Help page (Android)",
+       "url": "https://support.google.com/maps/answer/6291838?hl=en&co=GENIE.Platform%3DAndroid",
+       "platform": "android"
+      },
+      {
+       "label": "Help page (iPhone and iPad)",
+       "url": "https://support.google.com/maps/answer/6291838?hl=en&co=GENIE.Platform%3DiOS",
+       "platform": "ios"
+      }
+     ],
+     "install": [
+      "Open Google Maps and tap your profile picture.",
+      "Tap 'Offline maps', then 'Select your own map'.",
+      "Drag the box over your county or region and tap 'Download'.",
+      "Turn on 'Auto-update offline maps' in Offline maps settings.",
+      "Test driving directions in airplane mode."
+     ],
+     "tips": "Offline navigation only works if the whole route is inside the saved area.",
+     "image": "ok-phone"
+    },
+    {
+     "id": "paper-maps",
+     "name": "Paper maps: Tailte Éireann Discovery Series",
+     "what": "Ordnance Survey 1:50,000 maps covering all of Ireland (formerly OSi). They never run out of battery. Keep your county's sheet in the grab bag.",
+     "format": "Paper",
+     "licence": "Copyright Tailte Éireann (buy)",
+     "size": "No download",
+     "sizeMB": [
+      0,
+      0
+     ],
+     "requirements": {
+      "storage": "None",
+      "ram": "None",
+      "devices": "None",
+      "needs": "A compass helps"
+     },
+     "links": [
+      {
+       "label": "Shop",
+       "url": "https://store.tailte.ie/paper-products/discovery-and-discoverer.html",
+       "platform": "any"
+      },
+      {
+       "label": "Website",
+       "url": "https://tailte.ie/map-shop/tourist-leisure-maps/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Find your sheet number on the Tailte Éireann shop (sheets are about €8-9).",
+      "Buy your sheet and any neighbouring ones.",
+      "Mark your home, meeting points and nearest hospital in pencil.",
+      "Keep it in a zip bag in the grab bag."
+     ],
+     "tips": "Northern Ireland is covered by OSNI Discoverer sheets.",
+     "image": "of-compass"
+    },
+    {
+     "id": "osm-raw-data",
+     "name": "OpenStreetMap data: Geofabrik & Protomaps (advanced)",
+     "what": "Raw OpenStreetMap extracts by country or region, for home servers such as Project NOMAD or for map tinkerers.",
+     "format": "OSM PBF / PMTiles",
+     "licence": "ODbL (OpenStreetMap)",
+     "size": "Ireland about 330 MB",
+     "sizeMB": [
+      333,
+      2100
+     ],
+     "sizeNote": "Ireland & Northern Ireland (333 MB) up to Britain & Ireland (2.1 GB).",
+     "requirements": {
+      "storage": "0.3-2 GB",
+      "ram": "4 GB+",
+      "devices": "Laptop or home server",
+      "needs": "Map software (e.g. Project NOMAD, OsmAnd Map Creator)"
+     },
+     "links": [
+      {
+       "label": "Geofabrik",
+       "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland.html",
+       "platform": "any"
+      },
+      {
+       "label": "Protomaps",
+       "url": "https://maps.protomaps.com/builds/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Only needed for a home server; phone users should use Organic Maps.",
+      "Download the Ireland .osm.pbf from Geofabrik, or use Project NOMAD's built-in map downloader.",
+      "Load it into your map server software.",
+      "Re-download every few months for updates."
+     ],
+     "image": "ok-server"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "Local AI",
+   "icon": "chip",
+   "intro": "Small AI models now run entirely on a phone or laptop with no connection. Useful for explaining things and homework help, but they can be confidently wrong.",
+   "items": [
+    {
+     "id": "pocketpal",
+     "name": "PocketPal AI",
+     "what": "The easiest way to run an AI chat assistant on your own phone, completely offline. Free, open source, Android and iPhone. Pick a small model inside the app and download it once.",
+     "format": "App",
+     "licence": "Open source (MIT); optional paid extras",
+     "size": "App 140 MB + model 0.5-3 GB",
+     "sizeMB": [
+      700,
+      3200
+     ],
+     "sizeNote": "App plus one model (Qwen 3.5 0.8B up to Gemma 4 E2B).",
+     "requirements": {
+      "storage": "1-4 GB free",
+      "ram": "4 GB minimum; 8 GB+ for 2-4B models",
+      "devices": "Android phones from the last few years; iPhone iOS 15.1+",
+      "needs": "Wi-Fi once, to download a model"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=com.pocketpalai",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/pocketpal-ai/id6502579498",
+       "platform": "ios"
+      },
+      {
+       "label": "Website",
+       "url": "https://github.com/a-ghorbani/pocketpal-ai",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install PocketPal AI from Google Play or the App Store.",
+      "Open it and tap 'Models'.",
+      "On Wi-Fi, download a small model: Gemma 3 1B or Qwen 3.5 0.8B for older phones; Qwen 3.5 2B-4B or Gemma 4 E2B if your phone has 8 GB of memory.",
+      "Tap 'Load', then start a chat.",
+      "Turn on airplane mode and ask it something to check it works."
+     ],
+     "tips": "If the app closes or is very slow, choose a smaller model.",
+     "image": "ok-phone"
+    },
+    {
+     "id": "ai-edge-gallery",
+     "name": "Google AI Edge Gallery",
+     "what": "Google's free app for running Gemma and other open models on your phone, offline. Can also describe photos and transcribe audio on newer phones.",
+     "format": "App",
+     "licence": "Open source (Apache 2.0)",
+     "size": "App about 130 MB + model 0.6-3.7 GB",
+     "sizeMB": [
+      700,
+      3800
+     ],
+     "sizeNote": "App plus one model (Gemma 4 E2B is about 2.6 GB).",
+     "requirements": {
+      "storage": "1-4 GB free",
+      "ram": "6-8 GB+ recommended",
+      "devices": "Android 12+; iPhone iOS 17+",
+      "needs": "Wi-Fi once, to download a model"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/google-ai-edge-gallery/id6749645337",
+       "platform": "ios"
+      },
+      {
+       "label": "APK (no Play Store)",
+       "url": "https://github.com/google-ai-edge/gallery/releases/latest/",
+       "platform": "android"
+      }
+     ],
+     "install": [
+      "Install Google AI Edge Gallery.",
+      "Open 'AI Chat' and pick a model such as Gemma 4 E2B.",
+      "Download it on Wi-Fi (some models ask you to accept a licence).",
+      "Turn on airplane mode and test a question."
+     ],
+     "tips": "Labelled as experimental; PocketPal is simpler for everyday use.",
+     "image": "ok-phone"
+    },
+    {
+     "id": "ollama",
+     "name": "Ollama",
+     "what": "Free app that runs AI models on a Windows, Mac or Linux computer. Download a model once and chat with it offline.",
+     "format": "Desktop app",
+     "licence": "Open source (MIT)",
+     "size": "App about 1-4 GB + model 1-10 GB",
+     "sizeMB": [
+      3000,
+      14000
+     ],
+     "sizeNote": "App plus one 4-9B model.",
+     "requirements": {
+      "storage": "10-15 GB free",
+      "ram": "8 GB minimum, 16 GB better",
+      "devices": "Windows 10 22H2+, macOS 14+, Linux",
+      "needs": "Wi-Fi once, to download a model"
+     },
+     "links": [
+      {
+       "label": "Windows",
+       "url": "https://ollama.com/download/windows",
+       "platform": "windows"
+      },
+      {
+       "label": "Mac",
+       "url": "https://ollama.com/download/mac",
+       "platform": "mac"
+      },
+      {
+       "label": "Linux",
+       "url": "https://ollama.com/download/linux",
+       "platform": "linux"
+      },
+      {
+       "label": "Model library",
+       "url": "https://ollama.com/library",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Download and install Ollama from ollama.com/download.",
+      "Open the Ollama app.",
+      "Choose a model from the list (e.g. gemma4:e4b or qwen3.5:4b) and send a first message to download it.",
+      "Wait for the download on Wi-Fi.",
+      "Disconnect from Wi-Fi and test a question."
+     ],
+     "image": "ok-server"
+    },
+    {
+     "id": "lm-studio",
+     "name": "LM Studio",
+     "what": "Free desktop app with a friendly interface for finding, downloading and chatting with AI models on your computer.",
+     "format": "Desktop app",
+     "licence": "Free (closed source)",
+     "size": "App about 0.5 GB + model 1-10 GB",
+     "sizeMB": [
+      2000,
+      11000
+     ],
+     "sizeNote": "App plus one 4-9B model.",
+     "requirements": {
+      "storage": "10-15 GB free",
+      "ram": "16 GB recommended (8 GB works with small models)",
+      "devices": "Windows (x64 with AVX2, or ARM), Mac with Apple Silicon (macOS 14+), Linux",
+      "needs": "Wi-Fi once, to download a model"
+     },
+     "links": [
+      {
+       "label": "Windows (about 630 MB)",
+       "url": "https://lmstudio.ai/download/latest/win32/x64",
+       "platform": "windows"
+      },
+      {
+       "label": "Mac, Apple Silicon (about 570 MB)",
+       "url": "https://lmstudio.ai/download/latest/darwin/arm64",
+       "platform": "mac"
+      },
+      {
+       "label": "Linux AppImage (about 1 GB)",
+       "url": "https://lmstudio.ai/download/latest/linux/x64",
+       "platform": "linux"
+      },
+      {
+       "label": "Download page",
+       "url": "https://lmstudio.ai/download",
+       "platform": "any"
+      },
+      {
+       "label": "System requirements",
+       "url": "https://lmstudio.ai/docs/app/system-requirements",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Download and install LM Studio.",
+      "Open it and go to the Discover (search) tab.",
+      "Pick a model it marks as fitting your computer, e.g. Qwen 3.5 4B or Gemma 4 E4B (Q4_K_M).",
+      "Download it, then load it in the Chat tab.",
+      "Disconnect from Wi-Fi and test a question."
+     ],
+     "tips": "Intel Macs are not supported; use Ollama instead.",
+     "image": "ok-server"
+    }
+   ]
+  },
+  {
+   "id": "apps",
+   "title": "Apps & servers",
+   "icon": "phone",
+   "intro": "Free readers and servers that make everything above work offline.",
+   "items": [
+    {
+     "id": "kiwix",
+     "name": "Kiwix",
+     "what": "Free reader for ZIM files: whole websites like Wikipedia packed into one file. Needed for most of the libraries on this page.",
+     "format": "App",
+     "licence": "Open source (GPL)",
+     "size": "About 20-45 MB",
+     "sizeMB": [
+      20,
+      45
+     ],
+     "requirements": {
+      "storage": "Under 50 MB plus your libraries",
+      "ram": "Any",
+      "devices": "Android 7.1+; iPhone/iPad iOS 17.6+; Mac (macOS 14.6+); Windows; Linux",
+      "needs": "Nothing once installed"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=org.kiwix.kiwixmobile",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/kiwix/id997079563",
+       "platform": "ios"
+      },
+      {
+       "label": "Android APK (no Play Store, about 236 MB)",
+       "url": "https://download.kiwix.org/release/kiwix-android/org.kiwix.kiwixmobile.standalone.apk",
+       "platform": "android"
+      },
+      {
+       "label": "Windows (zip, about 157 MB)",
+       "url": "https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_windows_x64.zip",
+       "platform": "windows"
+      },
+      {
+       "label": "Mac (from Apple's store)",
+       "url": "https://apps.apple.com/ie/app/kiwix/id997079563?platform=mac",
+       "platform": "mac"
+      },
+      {
+       "label": "Linux (Flathub)",
+       "url": "https://flathub.org/apps/org.kiwix.desktop",
+       "platform": "linux"
+      },
+      {
+       "label": "Mac (.dmg download)",
+       "url": "https://download.kiwix.org/release/kiwix-macos/kiwix-macos.dmg",
+       "platform": "mac"
+      },
+      {
+       "label": "Linux (AppImage)",
+       "url": "https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_x86_64.appimage",
+       "platform": "linux"
+      },
+      {
+       "label": "All download options",
+       "url": "https://get.kiwix.org/en/solutions/applications/download-options/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install Kiwix from your app store, or the desktop version from the download page.",
+      "Open it and go to the online library.",
+      "Download the small NHS Medicines file (15 MB) first to try it.",
+      "Add bigger libraries later, on Wi-Fi.",
+      "Switch on airplane mode and look something up."
+     ],
+     "tips": "On Android, Google Play's version can only read files it downloaded itself or in its own folder; the APK version can open files anywhere on an SD card.",
+     "image": "ok-phone"
+    },
+    {
+     "id": "kiwix-serve",
+     "name": "Kiwix-serve",
+     "what": "Shares your Kiwix library from one laptop or mini PC to every phone and tablet on your home Wi-Fi, through their web browsers.",
+     "format": "Server",
+     "licence": "Open source (GPL)",
+     "size": "About 10-30 MB",
+     "sizeMB": [
+      10,
+      30
+     ],
+     "requirements": {
+      "storage": "Under 50 MB plus libraries",
+      "ram": "1 GB+",
+      "devices": "Windows, Mac, Linux, Raspberry Pi",
+      "needs": "A router (works with no internet); some command-line comfort"
+     },
+     "links": [
+      {
+       "label": "Windows (zip)",
+       "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_win-i686.zip",
+       "platform": "windows"
+      },
+      {
+       "label": "Mac (Apple Silicon)",
+       "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_macos-arm64.tar.gz",
+       "platform": "mac"
+      },
+      {
+       "label": "Linux (64-bit PC)",
+       "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_linux-x86_64.tar.gz",
+       "platform": "linux"
+      },
+      {
+       "label": "Raspberry Pi / Linux ARM 64-bit",
+       "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_linux-aarch64.tar.gz",
+       "platform": "linux"
+      },
+      {
+       "label": "Mac (Intel)",
+       "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_macos-x86_64.tar.gz",
+       "platform": "mac"
+      },
+      {
+       "label": "All versions",
+       "url": "https://download.kiwix.org/release/kiwix-tools/",
+       "platform": "any"
+      },
+      {
+       "label": "Website",
+       "url": "https://get.kiwix.org/en/solutions/applications/kiwix-server/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Download kiwix-tools for your computer and unzip it.",
+      "Put your .zim files in one folder.",
+      "Run: kiwix-serve --port=8080 followed by your .zim files.",
+      "On a phone on the same Wi-Fi, open http://<computer's IP address>:8080.",
+      "Test with the router's internet cable unplugged."
+     ],
+     "tips": "Kiwix desktop can do this too: Menu > Local Kiwix Server. Project NOMAD sets it up for you.",
+     "image": "ok-server"
+    },
+    {
+     "id": "vlc",
+     "name": "VLC",
+     "what": "Plays almost any audio or video file with no internet: audiobooks, music, films.",
+     "format": "App",
+     "licence": "Open source (GPL)",
+     "size": "About 50-70 MB",
+     "sizeMB": [
+      45,
+      70
+     ],
+     "requirements": {
+      "storage": "Under 100 MB",
+      "ram": "Any",
+      "devices": "Android 4.2+; iPhone iOS 13+; Windows, Mac, Linux",
+      "needs": "Nothing"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=org.videolan.vlc",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/vlc-media-player/id650377962",
+       "platform": "ios"
+      },
+      {
+       "label": "Windows",
+       "url": "https://www.videolan.org/vlc/download-windows.html",
+       "platform": "windows"
+      },
+      {
+       "label": "Mac",
+       "url": "https://www.videolan.org/vlc/download-macosx.html",
+       "platform": "mac"
+      },
+      {
+       "label": "Linux (Flathub)",
+       "url": "https://flathub.org/apps/org.videolan.VLC",
+       "platform": "linux"
+      },
+      {
+       "label": "Download page",
+       "url": "https://www.videolan.org/vlc/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install VLC.",
+      "Copy music, audiobooks or films into a folder on the device.",
+      "Open VLC and browse to that folder.",
+      "Play something in airplane mode."
+     ],
+     "image": null
+    },
+    {
+     "id": "kolibri",
+     "name": "Kolibri",
+     "what": "Offline learning platform from Learning Equality: runs Khan Academy and other courses on an Android tablet, laptop or home server, with progress tracking for each child.",
+     "format": "App / Server",
+     "licence": "Open source (MIT)",
+     "size": "About 200 MB plus courses",
+     "sizeMB": [
+      200,
+      200
+     ],
+     "requirements": {
+      "storage": "200 MB plus courses",
+      "ram": "2 GB+",
+      "devices": "Android 8+; Windows; Mac; Ubuntu/Debian; Raspberry Pi",
+      "needs": "Courses downloaded in advance"
+     },
+     "links": [
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=org.learningequality.Kolibri",
+       "platform": "android"
+      },
+      {
+       "label": "Windows installer",
+       "url": "https://learningequality.org/r/kolibri-windows-setup-latest",
+       "platform": "windows"
+      },
+      {
+       "label": "Mac installer",
+       "url": "https://learningequality.org/r/kolibri-mac-latest",
+       "platform": "mac"
+      },
+      {
+       "label": "Linux (Debian/Ubuntu)",
+       "url": "https://kolibri.readthedocs.io/en/latest/install/ubuntu-debian.html",
+       "platform": "linux"
+      },
+      {
+       "label": "Raspberry Pi",
+       "url": "https://kolibri.readthedocs.io/en/latest/install/raspberry_pi.html",
+       "platform": "linux"
+      },
+      {
+       "label": "Download page",
+       "url": "https://learningequality.org/kolibri/download/",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install Kolibri on a tablet or computer.",
+      "First launch can take a few minutes.",
+      "Choose 'On my own' to set it up for your family.",
+      "Import courses (see 'Khan Academy & other courses').",
+      "Test in airplane mode."
+     ],
+     "tips": "There's no iPhone app; iPads can use a Kolibri server on your Wi-Fi through the browser.",
+     "image": "kd-cards"
+    },
+    {
+     "id": "project-nomad",
+     "name": "Project NOMAD",
+     "what": "Turns a mini PC or old laptop into an offline knowledge server with one install: Kiwix, Kolibri, offline maps, local AI and more, all reachable from any device on your Wi-Fi.",
+     "format": "Server",
+     "licence": "Open source (Apache 2.0)",
+     "size": "About 10 GB, plus libraries",
+     "sizeMB": [
+      10000,
+      25000
+     ],
+     "sizeNote": "Base install about 10 GB; about 25 GB with the AI assistant. Libraries extra.",
+     "requirements": {
+      "storage": "10 GB minimum; 250 GB+ SSD recommended",
+      "ram": "4 GB minimum; 32 GB for AI",
+      "devices": "Mini PC or laptop running Ubuntu/Debian",
+      "needs": "Comfort with installing Linux"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://github.com/crosstalk-solutions/project-nomad",
+       "platform": "linux"
+      }
+     ],
+     "install": [
+      "Install Ubuntu on a spare mini PC or laptop.",
+      "Follow the quick-install commands in the Project NOMAD readme.",
+      "Open http://localhost:8080 (or the computer's IP from another device).",
+      "Use the Command Center to download Wikipedia, maps and courses.",
+      "Test from a phone with the internet unplugged."
+     ],
+     "image": "ok-server"
+    },
+    {
+     "id": "internet-in-a-box",
+     "name": "Internet-in-a-Box",
+     "what": "A similar offline library server that runs on a Raspberry Pi, creating its own Wi-Fi hotspot for phones to connect to.",
+     "format": "Server",
+     "licence": "Open source",
+     "size": "Varies with content",
+     "sizeMB": [
+      2000,
+      10000
+     ],
+     "sizeNote": "Base system and a starter library.",
+     "requirements": {
+      "storage": "32 GB+ microSD (larger for big libraries)",
+      "ram": "Raspberry Pi 4 or 5 recommended",
+      "devices": "Raspberry Pi or Linux PC",
+      "needs": "Some technical confidence"
+     },
+     "links": [
+      {
+       "label": "Website",
+       "url": "https://internet-in-a-box.org/",
+       "platform": "any"
+      },
+      {
+       "label": "Raspberry Pi images",
+       "url": "https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary#iiab-images-for-raspberry-pi",
+       "platform": "linux"
+      }
+     ],
+     "install": [
+      "Download a ready-made Internet-in-a-Box image for Raspberry Pi.",
+      "Write it to a microSD card with Raspberry Pi Imager.",
+      "Boot the Pi and connect a phone to its Wi-Fi.",
+      "Use the admin page to add Kiwix libraries, maps and Kolibri."
+     ],
+     "image": "ok-server"
+    },
+    {
+     "id": "jellyfin",
+     "name": "Jellyfin",
+     "what": "Free media server for your own films, music and photos. Run it on a home server and watch on phones, tablets and smart TVs, no internet needed.",
+     "format": "Server + apps",
+     "licence": "Open source (GPL)",
+     "size": "Server under 500 MB; apps 10-50 MB",
+     "sizeMB": [
+      300,
+      600
+     ],
+     "requirements": {
+      "storage": "Under 1 GB plus your media",
+      "ram": "2 GB+ on the server",
+      "devices": "Server: Windows, Mac, Linux, Docker. Apps: Android, iPhone iOS 12.4+, Android TV, LG, Samsung, Roku",
+      "needs": "A home server and Wi-Fi router"
+     },
+     "links": [
+      {
+       "label": "Server for Windows",
+       "url": "https://jellyfin.org/downloads/windows",
+       "platform": "windows"
+      },
+      {
+       "label": "Server for Mac",
+       "url": "https://jellyfin.org/downloads/macos",
+       "platform": "mac"
+      },
+      {
+       "label": "Server for Linux",
+       "url": "https://jellyfin.org/downloads/linux",
+       "platform": "linux"
+      },
+      {
+       "label": "Google Play",
+       "url": "https://play.google.com/store/apps/details?id=org.jellyfin.mobile",
+       "platform": "android"
+      },
+      {
+       "label": "App Store",
+       "url": "https://apps.apple.com/ie/app/jellyfin-mobile/id1480192618",
+       "platform": "ios"
+      },
+      {
+       "label": "Server download page",
+       "url": "https://jellyfin.org/downloads/server",
+       "platform": "any"
+      },
+      {
+       "label": "Apps for TVs and other devices",
+       "url": "https://jellyfin.org/downloads/clients",
+       "platform": "any"
+      }
+     ],
+     "install": [
+      "Install Jellyfin Server on your laptop or home server.",
+      "Open it in a browser and add your Films, Music and Photos folders.",
+      "Install the Jellyfin app on phones and the TV.",
+      "Connect to the server's address on your Wi-Fi.",
+      "Test with the router's internet unplugged."
+     ],
+     "tips": "Download films to a phone in the app before a trip to watch with no Wi-Fi.",
+     "image": "ok-server"
+    }
+   ]
+  }
+ ]
+}

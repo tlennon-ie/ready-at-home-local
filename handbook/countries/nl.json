@@ -1,0 +1,837 @@
+{
+ "meta": {
+  "code": "nl",
+  "name": "Netherlands",
+  "name_the": "the Netherlands",
+  "adjective": "Dutch",
+  "nations": [],
+  "language_note": "English is the handbook language. Dutch is the official language; much government material is also in English, but phone services may answer in Dutch.",
+  "checked": "November 2026",
+  "currency": {
+   "code": "EUR",
+   "single": "€{n}",
+   "range": "€{lo}-{hi}",
+   "thousands": ",",
+   "per_eur": 1
+  }
+ },
+ "strings": {
+  "emergency.numbers": "112",
+  "emergency.slash": "112",
+  "emergency.short": "112",
+  "emergency.icon": "112",
+  "emergency.card_sub": "Any phone, any network, free",
+  "power.op": "your grid operator",
+  "power.op_short": "grid operator",
+  "power.number": "0800-9009",
+  "power.map": "your operator's outage map",
+  "power.map_where": "your operator's website",
+  "gas.op": "your grid operator",
+  "gas.number": "0800-9009",
+  "water.op": "your water company",
+  "water.op_long": "Your water company",
+  "water.number": "",
+  "water.url": "your company's website",
+  "poisons.name": "GP or huisartsenpost",
+  "poisons.number": "straight away",
+  "poisons.hours": "day or night",
+  "crisis.line": "Suicide Prevention 113",
+  "police.name": "the police",
+  "weather.service": "KNMI",
+  "radio.national": "regional radio",
+  "local.council": "your municipality",
+  "local.council_cap": "Your municipality",
+  "local.council_poss": "your municipality's",
+  "local.other_area": "another province",
+  "local.recycling": "a municipal recycling site",
+  "trades.electrician": "a qualified electrician",
+  "health.gp": "GP",
+  "health.ooh_doctor": "out-of-hours GP post",
+  "health.ooh_service": "out-of-hours GP post",
+  "address.code": "Postcode",
+  "id.number_doc": "BSN numbers",
+  "shop.name": "Albert Heijn",
+  "currency.few": "a few euro",
+  "currency.coin_ref": "a €2 coin",
+  "brand.ors": "Normolytoral",
+  "brand.antiseptic": "Betadine, Sudocrem",
+  "brand.milk_powder": "Campina",
+  "brand.stock_cube": "Knorr / Maggi",
+  "brand.gravy": "instant gravy powder",
+  "back.numbers_note": "Numbers checked November 2026. Write in the blank numbers above, and your own local numbers (GP, pharmacy, vet, neighbours) in Volume 0.",
+  "v00.cover_risks": "The most likely Dutch emergencies, ranked",
+  "v00.season_label": "Every October",
+  "v00.season_text": "Winter-ready: kit checked and dated, power banks charged, outdoor taps drained, gutters cleared, car winter kit in the boot, warm blankets to hand.",
+  "v00.three_things_warmth": "<b>Heat and light.</b> Most gas boilers and heat pumps need mains power, so a power cut usually means no heating too (Vols 2, 4).",
+  "v00.likely_title": "What's likely in the Netherlands",
+  "v00.likely_text": "Prepare for the emergencies you're most likely to face, not the dramatic ones. The government's Denk vooruit campaign asks every household to be ready for the first 72 hours without power, water and internet. Its 2026 risk barometer found that over half of Dutch people worry about outages of vital services. Long power cuts and flooding are the most useful to plan for.",
+  "v00.risk_caption": "Figure 1. A rough guide for a typical Dutch household. Move the dots for your own situation (e.g. if you live in a low-lying area, flooding matters more).",
+  "home.fuel_shutoff": "Heating shut-off",
+  "home.fuel_shutoff_short": "Heating shut-off",
+  "v00.warnings_intro": "{weather.service} issues <b>Yellow</b>, <b>Orange</b> and <b>Red</b> weather warnings (code geel, oranje, rood). Treat them as triggers:",
+  "v02.intro": "Storms can cause power cuts in the Netherlands. {weather.service} warns up to 48 hours ahead, which is enough time to do everything on this page.",
+  "v02.warning_heading": "When a Yellow or Orange warning is issued",
+  "v02.priority_register": "Ask your care team for a power-cut plan, and ask your grid operator if it keeps a priority list.",
+  "v02.radio_bullet": "Keep a battery, wind-up or car radio. Write your regional station's FM frequency on it for official messages.",
+  "v02.high_draw": "Kettles, heaters, ovens and electric water heaters use far too much. Use stored hot drinks (flasks).",
+  "v02.solar_note": "Rough Dutch yields, panel facing south and angled to the sun. Cloud cuts output a lot.",
+  "v02.generator_backfeed": "Never plug a generator into a wall socket or wire it to the fuse board. It can send power back down the lines to grid crews. To power house circuits, ask a qualified electrician about a changeover switch.",
+  "v02.gas_smell": "A smell of gas is different: leave, then call {gas.op} on {gas.number} from outside (112 if strong).",
+  "v03.rural_title": "Why this matters even with mains water",
+  "v03.rural_text": "Tap water usually keeps flowing, but a burst main, a boil advice or a long outage can stop it. Emergency water may only start after a day or more, at a collection point set by your municipality, so keep your own supply and containers.",
+  "v03.rain_butt": "Fit a water butt to a downpipe with a diverter kit (about €30-60). A 200 L butt can fill after a day or two of steady rain.",
+  "v03.still_yield": "in Dutch weather expect a few hundred millilitres a day at best.",
+  "v03.cylinder_off": "Turn off the boiler and water heater first.",
+  "v03.attic_tank": "Water in a hot-water tank, if you have one (treat first).",
+  "v04.cover_heating": "Gas boilers, heat pumps, stoves and heating one room",
+  "v04.solid_fuel_rules": "Burning rules for wood and coal vary by municipality, so ask yours what applies. Buy dry, seasoned wood or check it with a cheap moisture meter.",
+  "v04.house_cools": "Without heating, a house cools slowly, but after a day or two in winter it will feel chilly. That's manageable if you heat people rather than the whole house.",
+  "firstaid.course_orgs": "Red Cross (Rode Kruis) courses, some in English, or another approved first-aid provider",
+  "v05.aed_where": "Find your nearest AEDs now. HartslagNu alerts trained volunteers and tracks AEDs.",
+  "v05.antibiotic_creams": "Ask a pharmacist before using antibiotic creams. For wounds that look infected, see a pharmacist or GP.",
+  "v06.doctor_today": "Your GP, or the huisartsenpost out of hours: phone first. Problems that are getting worse, very painful, or in babies, the elderly and people with long-term illness.",
+  "v06.uti_help": "Burning or frequent passing of urine: GP or huisartsenpost",
+  "v06.emergency_supply": "Running low? Ask your pharmacy early, and phone the huisartsenpost out of hours: it can issue a prescription. Don't count on a pharmacist handing out an emergency supply.",
+  "v07.flood_warning": "Keep NL-Alert on, use the {weather.service} app, and check your flood risk (overstroomik.nl).",
+  "v07.snow_fuel": "Stock food, water and any heating fuel for a few days; deliveries may stop.",
+  "v07.water_also_know": "Valves under sinks and by the boiler; how to drain down",
+  "v07.water_off_card": "Close the stopcock fully. If water's coming through a ceiling, switch that area's power off at the fuse board.",
+  "v07.drain_down_card": "Open all cold taps and flush toilets to empty the pipes. Turn off the boiler and any water heater.",
+  "v08.community_title": "Talk to neighbours",
+  "v08.community_text": "Make your plan with neighbours and agree who checks on whom.",
+  "v08.report_text": "Suspicious activity: police non-emergency 0900-8844. Crime in progress: {emergency.short}.",
+  "v08.keysafe_std": "a tested security rating",
+  "v09.ladder_radio": "A battery or wind-up FM radio: your regional broadcaster carries official updates.",
+  "v09.alerts_note": "NL-Alert (cell broadcast) sends free alerts to every phone in the affected area, with no sign-up. Tests: first Monday of June and December, around noon. Keep a radio too.",
+  "v09.mesh_region": "Set the region to <b>EU_868</b> (the European setting).",
+  "v10.cash_notes": "Small notes and coins: the government suggests €70 per adult and €30 per child.",
+  "v11.store_where": "Cool, dry and dark: a cupboard, under the stairs, a spare room. Not a damp shed or a hot attic.",
+  "v11.heating_fuel": "Spare gas cartridges; warm blankets and sleeping bags",
+  "v12.sun_by_day": "By day in the Netherlands: the sun rises roughly east, is due south around 12.40 pm in winter (1.40 pm in summer time), and sets roughly west.",
+  "maps.paper_long": "Kadaster topographic maps, 1:25,000 and 1:50,000",
+  "maps.paper_short": "Kadaster maps 1:25,000 / 1:50,000",
+  "v12.foraging": "Only eat a wild plant or mushroom if you're completely sure what it is. Several poisonous plants here look like edible ones (e.g. hemlock, and lily of the valley mistaken for wild garlic). Easy options are blackberries (late summer) and young nettle tops (cooked like spinach, picked with gloves). Leave wild mushrooms to experts.",
+  "v12.shellfish_check": "Before gathering, ask the food safety authority (NVWA) or your local authority whether that stretch of coast has any shellfish closure.",
+  "v12.game_risk": "Tularaemia ('rabbit fever') occurs in hares and rabbits in parts of Europe, including the Netherlands. Wild game can also carry other infections, fleas and worms.",
+  "v13.kids_cards": "Card games (snap, Go Fish, pesten, rummy)",
+  "v13.adult_cards": "Card games: klaverjassen, rummy, poker for matchsticks.",
+  "v14.maps_backup": "Your province, the Netherlands, and anywhere you travel (Section 3)",
+  "v14.maps_download": "Download the Netherlands (check the size first in Organic Maps), plus anywhere you travel.",
+  "v15.cover_nuclear": "A nuclear incident nearby or abroad, and the plan",
+  "v15.intro": "The Denk vooruit campaign lists 17 risks. Power cuts, floods and storms are in Volumes 2-4; this volume covers other emergencies calmly and briefly, so you know where to look and what to expect.",
+  "v15.heat_intro": "Homes built to keep heat in can get hot in a heatwave. Older people, babies and people with heart or lung conditions feel it most. A national heat plan covers long heat spells.",
+  "v15.fuel_check": "Fuel: gas cartridges, charged power banks, any camping stove fuel",
+  "v15.cut_off_help": "If someone needs medical help and roads are closed, call {emergency.short}: the emergency services and your safety region (veiligheidsregio) decide how to reach you.",
+  "v01.potatoes": "Bintje Potatoes",
+  "ref.language": "Dutch (Frisian co-official in Fryslân: UNVERIFIED). Government preparedness material is also in English and other languages.",
+  "ref.address_system": "Postcode (4 digits + 2 letters, e.g. 1234 AB). Give street, house number and town to 112; the control room checks the location. Advanced Mobile Location (AML) sends a mobile caller's position automatically (since 2019).",
+  "ref.emergency_numbers": "112 (police, fire, ambulance; free, any phone). Police non-emergency 0900-8844 (paid; 2019 tariff may have changed). UNVERIFIED: coastguard 0900-0111, VHF 16, 112 (non-official sources only).",
+  "ref.emergency_text": "Tolkcontact app (text 24 h; sign-language video 07:00-20:00 daily), 112NL chat app, e-SMS (text 'aanmelden' to 112, then 'aanmelden akkoord').",
+  "ref.health_line": "Huisartsenpost (out-of-hours GP): regional numbers, phone first; no national number. Public Information Service 1400 (Mon-Fri 08:00-20:00). UNVERIFIED: example regional numbers come from a non-official sheet.",
+  "ref.poisons": "NVIC 088-755 8000 is for professional care providers only; the public cannot call it. Pack says GP or huisartsenpost, 112 if unwell. UNVERIFIED: no public-facing official wording found.",
+  "ref.crisis_lines": "113 Zelfmoordpreventie: 113 or 0800-0113 (free); UNVERIFIED: 24/7. Veilig Thuis 0800-2000 (24 h). Hulplijn Seksueel Misbruik 0900-9999 001 (weekdays 09:00-17:00).",
+  "ref.child_line": "De Kindertelefoon 0800-0432, daily 11:00-21:00 (up to 18). UNVERIFIED: free of charge (non-official source).",
+  "ref.power": "0800-9009 Nationaal Storingsnummer Gas en Stroom (free, 24 h) routes to the regional grid operator (Liander, Enexis, Stedin...). Not 112. UNVERIFIED: outage-map URLs; operator area table.",
+  "ref.gas": "0800-9009 (same national fault number), 112 if strong smell, hissing or people unwell. Call from outside.",
+  "ref.water": "Ten regional water companies, no national number (write-in). Kookadvies: boil 3 minutes (RIVM). UNVERIFIED: full company list; whether the 24 h nooddrinkwater trigger is national.",
+  "ref.weather": "KNMI (knmi.nl, KNMI app): code geel, oranje, rood (weeralarm), up to 48 h ahead. Map shows exact areas instead of provinces from November 2026.",
+  "ref.public_alerts": "NL-Alert cell broadcast (free, no sign-up). Test first Monday of June and December around noon (next 7 Dec 2026). Sirens: first Monday of month 12:00. UNVERIFIED: monthly tests until at least 2028.",
+  "ref.broadcaster": "Regional public broadcaster as calamiteitenzender (Mediawet 2008 art. 6.26). UNVERIFIED: NOS/NPO has no formal calamity role; FM table incomplete (RTV Drenthe missing).",
+  "ref.booklet_title": "Information booklet: prepare for an emergency situation (Dutch: Bereid je voor op een noodsituatie)",
+  "ref.booklet_url": "https://english.denkvooruit.nl/information-booklet",
+  "ref.booklet_pdf": "https://english.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/25/information-booklet-prepare-for-an-emergency-situation/information-booklet-prepare-for-an-emergency-situation.pdf",
+  "ref.civil_protection": "25 veiligheidsregio's (mayors; fire service, GHOR); NCTV coordinates Denk vooruit; NIPV; Rode Kruis Ready2Help. UNVERIFIED: Reddingsbrigade and volunteer fire service roles.",
+  "ref.firstaid_orgs": "Rode Kruis (courses in English); Het Oranje Kruis (diploma body). No St John equivalent.",
+  "ref.aed_apps": "HartslagNu (citizen-responder alerts via the 112 control room). UNVERIFIED: responder and AED counts; minimum age.",
+  "ref.pharmacy_rules": "No general pharmacist emergency-supply power found; the huisartsenpost can issue a prescription. UNVERIFIED: any statutory exception; antibiotic creams prescription-only.",
+  "ref.fuel_storage_law": "Petrol: up to 25 L in, on or near a building (Besluit brandveilig gebruik en basishulpverlening overige plaatsen art. 5.6, IPLO March 2026); above that PGS 15 measures. UNVERIFIED: diesel and LPG limits.",
+  "ref.generator_rules": "UNVERIFIED: no official Dutch household generator page found. Pack gives generic safety advice (outdoors only, never back-feed, qualified electrician and changeover switch).",
+  "ref.radio_rules": "PMR446 licence-free on standard frequencies (RDI). Amateur: F and N registration by exam via RDI, no minimum age since June 2021. UNVERIFIED: PMR446/CB technical limits; N-class power; any RDI statement on Baofeng.",
+  "ref.knife_law": "Pocket knives and multitools legal to own and carry; butterfly, switchblade and folding knives over 28 cm banned; pepper spray illegal. UNVERIFIED: national carry law; city bans change, check the APV.",
+  "ref.outdoor_rules": "Wild camping and open fires in nature not allowed except designated spots and fire pits (ANWB, non-official). UNVERIFIED: fines and legal basis; foraging, rainwater and garden fire rules.",
+  "ref.fishing_law": "UNVERIFIED: not researched in nl.md. Pack says a VISpas (or small VISpas) and the owner's permission are normally needed for fresh water, sea angling believed free. Check sportvisserijnederland.nl.",
+  "ref.shellfish": "UNVERIFIED: no Dutch shellfish toxin source researched. Pack points readers to the NVWA and their local authority for closures.",
+  "ref.trapping_law": "UNVERIFIED: snaring assumed unlawful for households under nature-protection law (Wet natuurbescherming); not researched. Pack uses the 'snaring banned' template with no how-to.",
+  "ref.nuclear_policy": "Borssele only power reactor (legal end 31 Dec 2033; bill 36847 passed Eerste Kamer 22 Sep 2026). Iodine pre-distributed: up to 40 and pregnant 0-20 km; to 18 and pregnant 20-100 km. Take only when told.",
+  "ref.hazards": "Power, water and internet outages; flooding; extreme weather and heat; drought and wildfire; Groningen induced quakes (declining). UNVERIFIED: formal national risk ranking.",
+  "ref.mapping": "Kadaster BRT (TOP10NL to TOP1000), open data via PDOK. UNVERIFIED: commercial paper 1:25,000 sheets; no official offline app.",
+  "ref.heating": "Natural gas boilers (about 85% of homes, derived from CBS 2024); heat pumps and district heating growing; nearly all need mains electricity. UNVERIFIED: wood-burning rules.",
+  "ref.community": "Ready2Help (Rode Kruis, 18+); HartslagNu; Denk vooruit asks households to plan with neighbours. UNVERIFIED: formal neighbour-check schemes.",
+  "v16.official_local": "The government's <i>Information booklet: prepare for an emergency situation</i> (2025) asks households to be ready for the first 72 hours, with 3 litres of drinking water per person a day.",
+  "v16.latitude": "about 51-53.5°N",
+  "v16.rain_source": "KNMI averages, 1991-2020 (De Bilt checked; others rounded estimates). Check knmi.nl for your town.",
+  "v16.rain_example_place": "a house near De Bilt, Utrecht",
+  "v16.rain_example_mm": "855",
+  "v16.dry_spells": "Rain falls all year, but spring and summer can bring dry spells of weeks, and drought is one of the official Dutch risks. Size the tank to carry you through that, not through an average week.",
+  "v16.well_testing": "Nearly all Dutch homes use mains water. If you have a private well, have it tested by an accredited lab at least once a year for germs, after flooding, and straight away if the taste, smell or colour changes. {local.council} or your GGD can point you to a lab.",
+  "v16.main_heating": "Most Dutch homes still heat with a gas boiler, and nearly all gas boilers and heat pumps need mains electricity (Volume 2). A long power cut usually means no heating: plan to heat one small room and the people in it.",
+  "v16.lpg_cyl": "10.5 kg",
+  "v16.lpg_rules": "No household limit on gas cylinders was confirmed for the Netherlands, so check with your insurer and fire service. General rule: upright with the valve on top, outdoors or in a ventilated store, never below ground (cellar or pit). Two or three cylinders is a sensible ceiling.",
+  "v16.petrol_limit": "25",
+  "v16.petrol_law": "Dutch rules let a household keep up to 25 litres of petrol without extra requirements (Volume 2, section 5)",
+  "v16.solar_jun": "4.5",
+  "v16.solar_dec": "0.5",
+  "v16.solar_winter": "At Dutch latitudes ({v16.latitude}) a south-facing panel makes roughly a tenth to a fifth of its June output in December, and a run of grey days can bring it close to nothing.",
+  "v16.rx_rules": "Ask your GP and pharmacy how long a repeat prescription lasts and whether a longer supply is possible; repeats are usually handed out for a limited period.",
+  "v16.vitamin_d": "The Dutch Health Council (Gezondheidsraad) advises vitamin D supplements for some groups, such as young children, older people and people who get little sun. Ask a pharmacist or your GP what applies to you.",
+  "v16.grow_intro": "The Dutch maritime climate suits potatoes, kale, cabbage, leeks, peas, beans, onions and salad leaves. Frost can still come in April and early May, and slugs are a common pest.",
+  "v16.seed_orgs": "Garden centres, allotment societies and local seed-swap groups sell and swap seed suited to Dutch conditions.",
+  "v16.septic": "Nearly all Dutch homes are connected to a sewer, but pumping stations need electricity, so ask {local.council} what happens in a long outage. A remote home with a septic tank or treatment unit may need power for a pump.",
+  "v16.waste_burning": "Don't burn household rubbish: it gives off toxic smoke, and open fires in nature are banned. Never burn plastic, packaging or nappies.",
+  "v16.money_help": "If income stops, contact your lender or landlord early. Ask {local.council} about free debt advice (schuldhulpverlening) and help with essential costs. The government information line 1400 (Mon-Fri 8am-8pm) can point you to the right office.",
+  "v16.community_groups": "Sports clubs, churches, neighbourhood associations and street WhatsApp groups already link neighbours together. A long emergency is when that matters most.",
+  "v16.ref_official": "Information booklet (Nov 2025, 8.5 million households): 72 hours without power, water and internet; 3 L water per person per day; cash EUR 70 adult / 30 child; check the kit every six months.",
+  "v16.ref_rainfall": "KNMI 1991-2020: De Bilt 854.7 mm (checked on knmi.nl). UNVERIFIED: other stations are rounded estimates from memory and must be replaced with KNMI normals.",
+  "v16.ref_lpg": "UNVERIFIED: no Dutch household cylinder limit found (PGS 15 applies to commercial storage); 10.5 kg cylinder size not confirmed. General rule: upright, outdoors or ventilated, never below ground.",
+  "v16.ref_rx": "UNVERIFIED: Dutch prescription validity and repeat-dispensing rules not researched; KNMP guidance speaks of bridging to the next periodic delivery. Pack text is generic.",
+  "v16.ref_grid": "UNVERIFIED: Dutch rules for connecting solar or batteries (installer qualification, inverter standard, registering with the grid operator, size limits, standby changeover) not researched. Pack text is generic.",
+  "v16.ref_well": "UNVERIFIED: no Dutch private-well testing advice researched; pack gives generic advice (yearly germ test, after flooding, on change of taste or smell).",
+  "v16.ref_vitd": "UNVERIFIED: Gezondheidsraad vitamin D advice (groups and doses) not read from the primary source; pack text is generic.",
+  "v16.ref_money": "UNVERIFIED: municipal schuldhulpverlening and essential-costs help not researched; Public Information Service 1400 (Mon-Fri 08:00-20:00) is from the Denk vooruit booklet."
+ },
+ "rows": {
+  "emergency_rows": [
+   [
+    "Service",
+    "Number",
+    "Use it for"
+   ],
+   [
+    "<b>Emergency services</b>",
+    "<b>{emergency.numbers}</b>",
+    "Ambulance, police, fire. Any phone, free."
+   ],
+   [
+    "Power cut: {power.op}",
+    "{power.number}",
+    "Power cuts, fallen lines (24 h). Not 112."
+   ],
+   [
+    "Gas leak: {gas.op}",
+    "{gas.number}",
+    "Smell of gas (24 h). Call from outside."
+   ],
+   [
+    "{water.op_long}",
+    "{water.number}",
+    "Water outages, boil advice. See your bill."
+   ],
+   [
+    "Huisartsenpost",
+    "",
+    "Out-of-hours GP. Phone first. Regional number."
+   ],
+   [
+    "Poisoning",
+    "GP post, or 112 if unwell",
+    "Swallowed something harmful: ring the GP post"
+   ],
+   [
+    "Police (non-emergency)",
+    "0900-8844",
+    "Crime not happening now (paid number)"
+   ],
+   [
+    "113 Suicide Prevention",
+    "113 or 0800-0113",
+    "Struggling to cope, or thoughts of suicide"
+   ],
+   [
+    "De Kindertelefoon",
+    "0800-0432",
+    "Children up to 18 (daily 11am-9pm)"
+   ],
+   [
+    "{local.council_cap}",
+    "",
+    "Roads, flooding, local emergency centres"
+   ],
+   [
+    "{weather.service}",
+    "knmi.nl / {weather.service} app",
+    "Weather warnings"
+   ]
+  ],
+  "household_card": [
+   [
+    "Service",
+    "Number"
+   ],
+   [
+    "Power cut: {power.op}",
+    "{power.number}"
+   ],
+   [
+    "Gas leak: {gas.op}",
+    "{gas.number}"
+   ],
+   [
+    "{water.op_long}",
+    "{water.number}"
+   ],
+   [
+    "Huisartsenpost",
+    ""
+   ],
+   [
+    "Police (non-emergency)",
+    "0900-8844"
+   ],
+   [
+    "{local.council_cap}",
+    ""
+   ]
+  ],
+  "risk_matrix": [
+   [
+    "House fire",
+    0,
+    2
+   ],
+   [
+    "Flooding (low-lying)",
+    0,
+    2
+   ],
+   [
+    "Long outage 1-2 weeks",
+    1,
+    2
+   ],
+   [
+    "Serious injury at home",
+    1,
+    2
+   ],
+   [
+    "Heatwave or drought",
+    1,
+    1
+   ],
+   [
+    "Storm & power cut 1-3 days",
+    2,
+    1
+   ],
+   [
+    "Boil-water notice",
+    1,
+    0
+   ],
+   [
+    "Flu / tummy bug at home",
+    2,
+    0
+   ]
+  ],
+  "warning_levels": [
+   [
+    "YELLOW",
+    "#D9A441",
+    "Be aware. Check the forecast, charge everything, fill water containers, bring in loose garden items."
+   ],
+   [
+    "ORANGE",
+    "#E07B39",
+    "Be prepared. Fill the bath, move the car away from trees, check on neighbours, plan to stay in, get cash, top up fuel."
+   ],
+   [
+    "RED",
+    "#B3261E",
+    "Take action. Stay indoors. Don't travel unless your life depends on it. Follow instructions from the emergency services."
+   ]
+  ],
+  "shutoff_heating_rows": [
+   [
+    "Heat pump (if you have one)",
+    "Isolator at the unit or fuse board",
+    "Needs mains power; ask your installer"
+   ]
+  ],
+  "info_sources": [
+   [
+    "Source",
+    "What you get",
+    "How"
+   ],
+   [
+    "Regional public radio (FM)",
+    "Official crisis messages, repeated in full",
+    "Battery, wind-up or car radio"
+   ],
+   [
+    "Local station (e.g. RTV Noord, 97.5 FM)",
+    "Local roads, power, water, closures",
+    "FM; write your frequency on the radio"
+   ],
+   [
+    "{weather.service}",
+    "Weather warnings (geel, oranje, rood)",
+    "knmi.nl, app"
+   ],
+   [
+    "Grid operator outage map",
+    "Outage areas and restoration times",
+    "{power.map_where}"
+   ],
+   [
+    "Water company",
+    "Water outages and notices",
+    "{water.url}, your bill"
+   ],
+   [
+    "NL-Alert",
+    "Alerts to all phones in an area",
+    "Cell broadcast: no sign-up"
+   ],
+   [
+    "{local.council_cap}",
+    "Flooding, roads, emergency rest centres",
+    "Website, safety region site, radio"
+   ]
+  ],
+  "support_lines": [
+   [
+    "Service",
+    "Contact",
+    "For"
+   ],
+   [
+    "113 Suicide Prevention",
+    "113 or 0800-0113 (chat: 113.nl)",
+    "Thoughts of suicide, for you or someone else"
+   ],
+   [
+    "De Kindertelefoon",
+    "0800-0432 (daily 11am-9pm)",
+    "Children and young people up to 18"
+   ],
+   [
+    "Veilig Thuis",
+    "0800-2000 (free, 24 h)",
+    "Domestic violence and child abuse advice"
+   ],
+   [
+    "Hulplijn Seksueel Misbruik",
+    "0900-9999 001 (Mon-Fri 9am-5pm)",
+    "Sexual abuse or assault: advice and support"
+   ],
+   [
+    "Your GP or huisartsenpost",
+    "Phone first",
+    "Mental health worries that can't wait"
+   ],
+   [
+    "Emergency",
+    "{emergency.numbers}",
+    "If someone is in immediate danger"
+   ]
+  ],
+  "official_sources": [
+   [
+    "Source",
+    "For"
+   ],
+   [
+    "Regional radio and TV",
+    "Official crisis messages from your safety region"
+   ],
+   [
+    "denkvooruit.nl",
+    "Government preparedness advice and the emergency booklet (English at english.denkvooruit.nl)"
+   ],
+   [
+    "{weather.service} (knmi.nl)",
+    "Weather warnings"
+   ],
+   [
+    "Rijksoverheid (government.nl)",
+    "Official information, iodine tablet advice, and the 1400 information line"
+   ],
+   [
+    "RIVM (rivm.nl)",
+    "Public health advice and the Nationaal Hitteplan"
+   ],
+   [
+    "{local.council_cap} and safety region",
+    "Local incidents: each of the 25 safety regions has a website"
+   ],
+   [
+    "NL-Alert (nl-alert.nl)",
+    "Free alerts to phones in an affected area; tests in June and December"
+   ]
+  ],
+  "v16.rainfall": [
+   [
+    "Weather station",
+    "Rain a year (mm)"
+   ],
+   [
+    "Vlissingen (Zeeland)",
+    "780"
+   ],
+   [
+    "Den Helder (north coast)",
+    "790"
+   ],
+   [
+    "Maastricht (Limburg)",
+    "810"
+   ],
+   [
+    "Eelde (Drenthe)",
+    "830"
+   ],
+   [
+    "Twenthe (Overijssel)",
+    "850"
+   ],
+   [
+    "De Bilt (Utrecht)",
+    "855"
+   ]
+  ],
+  "v16.grow_calendar": [
+   [
+    "Crop",
+    "Sow or plant",
+    "Harvest"
+   ],
+   [
+    "Salad leaves",
+    "3-9",
+    "4-10"
+   ],
+   [
+    "Radishes",
+    "3-9",
+    "4-10"
+   ],
+   [
+    "Peas",
+    "3-6",
+    "6-9"
+   ],
+   [
+    "Early potatoes",
+    "3-4",
+    "6-8"
+   ],
+   [
+    "Maincrop potatoes",
+    "4-5",
+    "9-10"
+   ],
+   [
+    "Onions (sets)",
+    "3-4",
+    "7-8"
+   ],
+   [
+    "Carrots",
+    "4-7",
+    "7-11"
+   ],
+   [
+    "Chard",
+    "4-7",
+    "7-2"
+   ],
+   [
+    "Kale",
+    "3-6",
+    "8-4"
+   ],
+   [
+    "Leeks",
+    "3-5",
+    "9-3"
+   ],
+   [
+    "Parsley, chives",
+    "3-6",
+    "5-11"
+   ]
+  ]
+ },
+ "blocks": {
+  "v00.training": [
+   [
+    "callout",
+    "Training worth doing",
+    [
+     "A first-aid course (the Red Cross, Rode Kruis, runs some in English, or ask your workplace).",
+     "A CPR and AED course. HartslagNu volunteers need up-to-date resuscitation training.",
+     "If you are trained, consider joining HartslagNu so you can be alerted to a cardiac arrest nearby."
+    ],
+    "info"
+   ]
+  ],
+  "v02.fuel_storage": [
+   [
+    "h2",
+    "Storing fuel legally and safely"
+   ],
+   [
+    "table",
+    [
+     [
+      "Fuel",
+      "What the rules allow at home",
+      "How to keep it"
+     ],
+     [
+      "Petrol for engines (generator, mower, car)",
+      "Up to 25 litres in, on or near a building without extra requirements. Above that you need special measures that private households rarely meet.",
+      "A proper sealed jerrycan in a shed or outbuilding, away from the living area, heat and anything that sparks. Don't hoard: the fire service warns that large amounts are life-threatening. Untreated petrol goes stale in about 6 months."
+     ],
+     [
+      "Diesel",
+      "Not confirmed here: ask your fire service or insurer. Use sensible amounts.",
+      "Approved diesel cans, cool and dry. Keeps about a year."
+     ],
+     [
+      "Heating oil or other fuel",
+      "Your own tank or store, if you have one.",
+      "Ask your installer about safe storage, and check your insurance."
+     ],
+     [
+      "Gas cylinders and cartridges",
+      "No household limit confirmed, so keep it modest and ask your insurer.",
+      "Upright, outdoors or in a ventilated shed, out of the sun. Never in a cellar."
+     ]
+    ],
+    [
+     0.2,
+     0.38,
+     0.42
+    ]
+   ],
+   [
+    "small",
+    "Petrol rule: Besluit brandveilig gebruik en basishulpverlening overige plaatsen, art. 5.6, as summarised by IPLO (March 2026). Illegal quantities can void an insurance claim. Diesel and gas limits could not be confirmed: check with your fire service."
+   ]
+  ],
+  "v03.water_notices": [
+   [
+    "h2",
+    "Water notices from {water.op}"
+   ],
+   [
+    "table",
+    [
+     [
+      "Notice",
+      "What it means",
+      "What to do"
+     ],
+     [
+      "<b>Kookadvies</b> (boil advice)",
+      "Germs such as E. coli may be in the water",
+      "Boil for 3 minutes before drinking. Showering and washing dishes in unboiled water is fine."
+     ],
+     [
+      "<b>Nooddrinkwater</b>",
+      "Emergency drinking water, at a collection point",
+      "Bring clean bottles or jerrycans (about 3 L per person a day). Boil it for 3 minutes unless told otherwise."
+     ],
+     [
+      "<b>Noodwater</b>",
+      "Water for flushing and washing only",
+      "Don't drink it or cook with it."
+     ]
+    ],
+    [
+     0.22,
+     0.3,
+     0.48
+    ]
+   ],
+   [
+    "small",
+    "Notices come by letter, at the door, on your water company's fault page and your safety region's site. Wording varies by company. Check {water.url} or your bill."
+   ]
+  ],
+  "v04.heating_system": [
+   [
+    "h2",
+    "Gas boilers and heat pumps"
+   ],
+   [
+    "h3",
+    "Boiler stopped and showing a fault"
+   ],
+   [
+    "steps",
+    [
+     "Check the obvious: is the timer on, the thermostat turned up, and is there power? Nearly all boilers need mains electricity, so a power cut stops them.",
+     "Look at the pressure gauge. Most boilers need about 1-1.5 bar when cold, and may shut down if it is lower (check your manual).",
+     "Press the reset button <b>once</b>. The boiler should try to restart within a minute.",
+     "If it shuts down again, wait 15 minutes and try <b>one</b> more time. If it still won't run, stop and call a qualified boiler engineer. Don't open the casing yourself."
+    ]
+   ],
+   [
+    "h3",
+    "Boiler stops in freezing weather"
+   ],
+   [
+    "p",
+    "A common cause is a frozen condensate pipe: the plastic drain pipe from the bottom of a condensing boiler, often running outside. Pour warm (not boiling) water over the frozen section, then press reset once. If the boiler still won't restart, or you can't reach the pipe safely, call your engineer."
+   ],
+   [
+    "p",
+    "Cold radiators or weak heating? Bleeding the radiators and checking the pressure are covered earlier in this section."
+   ],
+   [
+    "callout",
+    "If you have a heat pump",
+    [
+     "A heat pump needs mains power, so it stops in a power cut. Heat one small room and use blankets and sleeping bags instead.",
+     "Don't keep pressing reset after a fault. Note any fault code on the display and call your installer.",
+     "Have the system serviced as your installer advises."
+    ],
+    "tip"
+   ]
+  ],
+  "v09.radio_rules": [
+   [
+    "callout",
+    "Baofeng-type radios: what the rules actually say",
+    [
+     "Radios like the Baofeng UV-5R or UV-16 are amateur (ham) radios. They can tune 433 and 446 MHz, but that doesn't make them licence-free.",
+     "PMR446 is licence-free on the standard frequencies, but only for radios that meet its rules: a fixed aerial and low power (0.5 W under the EU standard). A Baofeng has a removable aerial and more power, so transmitting on PMR446 with it is not allowed in the Netherlands.",
+     "Transmitting with equipment or on frequencies outside the rules is prohibited under the Telecommunicatiewet, and the regulator (RDI) can enforce it.",
+     "Amateur bands need an exam and registration with RDI (Full or Novice class). It's a rewarding hobby and local radio clubs help you get started.",
+     "Listening is fine. Use your Baofeng to monitor PMR446, marine and amateur channels."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fire_law": [
+   [
+    "callout",
+    "Fire safety & the law",
+    [
+     "Only light fires where it's allowed and safe: a fire pit at a campsite, or in your garden if your municipality allows it. Open fires in nature are not allowed except in purpose-built pits.",
+     "Clear a 2 m circle, keep water nearby, never leave it, and put it out completely: drown, stir, drown again.",
+     "In dry spells heath and forest burn fast. Follow any local fire ban or wildfire warning."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fish_law": [
+   [
+    "callout",
+    "Licences and rules in the Netherlands",
+    [
+     "<b>Freshwater fishing</b>: you normally need written permission from whoever holds the fishing rights, usually a VISpas or small VISpas from Sportvisserij Nederland. A pass alone doesn't give you the right to fish every water.",
+     "<b>Waters and rules</b>: most waters belong to someone or to an angling club, and many have close seasons (often for pike and zander), size and bag limits, and catch-and-release rules. Ask the club or owner before you fish.",
+     "<b>Sea angling from the shore</b> is generally free, but minimum sizes, protected species and local rules can apply, so check first.",
+     "Check sportvisserijnederland.nl for the current rules before you fish. Selling rod-caught fish is generally not allowed."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.trap_law": [
+   [
+    "callout",
+    "Traps and snares: the law in the Netherlands",
+    [
+     "Hunting and trapping wild animals is tightly controlled under nature-protection law. Snares and similar traps are not a lawful option for households, and using one may be a criminal offence. They also catch pets and protected animals.",
+     "Hunting needs a licence and the landowner's permission.",
+     "This book gives no snaring how-to. The lawful routes to wild game are licensed hunting or buying from a registered dealer."
+    ],
+    "warn"
+   ]
+  ],
+  "v15.nuclear": [
+   [
+    "h1",
+    "1. A nuclear or radiological incident nearby or abroad"
+   ],
+   [
+    "side",
+    "hz-radio",
+    [
+     [
+      "p",
+      "The Netherlands has one nuclear power station, Borssele in Zeeland, and research reactors at Petten and Delft. Plants just over the border matter too: Doel and Tihange in Belgium, and the Mol research reactor."
+     ],
+     [
+      "p",
+      "Iodine tablets (potassium iodide) were posted to homes close to Borssele, Doel and Mol (everyone up to 40, and pregnant women), and to children up to 18 and pregnant women within 100 km of Borssele, Doel and Tihange. A new distribution is being prepared for 2027. If you missed out, ask your municipality or buy kaliumjodide at a pharmacy or drugstore."
+     ]
+    ],
+    0.3
+   ],
+   [
+    "table",
+    [
+     [
+      "What to do",
+      "Why"
+     ],
+     [
+      "Go indoors, close windows and doors, switch off ventilation, tune to the radio",
+      "This is the official sheltering advice in the government booklet"
+     ],
+     [
+      "Take iodine tablets only when told (NL-Alert or regional radio)",
+      "They protect only the thyroid, and only if radioactive iodine is released and reaches you"
+     ],
+     [
+      "Follow NL-Alert, regional radio and rijksoverheid.nl",
+      "They tell you what applies where you live"
+     ],
+     [
+      "Check the date on any tablets you were sent",
+      "The 2017 batch expires in 2026-27. Return expired tablets to a pharmacy"
+     ]
+    ],
+    [
+     0.45,
+     0.55
+    ]
+   ]
+  ],
+  "v16.grid_rules": [
+   [
+    "callout",
+    "Connecting to the house wiring",
+    [
+     "A plug-in power station with its own panels needs no permission or electrician. Anything wired into the house does.",
+     "Panels and batteries wired into the house should be fitted by {trades.electrician}, with an inverter that meets Dutch grid rules. Ask your installer to register the system with {power.op} and what size limit applies.",
+     "Most grid-tied solar systems switch off in a power cut to protect line crews. Backup during a cut needs a system designed for it, with a changeover switch that cuts the house off from the network.",
+     "Ask for the battery's certificate and the installer's sign-off, and give a copy to your insurer."
+    ],
+    "warn"
+   ]
+  ]
+ },
+ "extras": {
+  "back.after_numbers": [
+   [
+    "small",
+    "Out-of-hours GP numbers are regional: ask your GP's answerphone or insurer. At sea, use VHF channel 16 or call 112."
+   ]
+  ],
+  "v00.after_risks": [
+   [
+    "small",
+    "Check your flood risk by postcode on overstroomik.nl: your safety region decides whether to evacuate or stay. Groningen has had gas-field earthquakes, now declining."
+   ]
+  ],
+  "v10.after_adult": [
+   [
+    "small",
+    "Knives and sprays: ordinary pocket knives and multitools are legal to own and carry, but butterfly knives, switchblades and folding knives over 28 cm open are banned, some cities ban carrying usable knives in public unless packed away, and pepper spray is illegal. Keep knives packed inside your bag, not on your belt, and check your municipality's rules."
+   ]
+  ],
+  "v12.after_foraging": [
+   [
+    "small",
+    "Picking rules: ask the landowner, don't pick in nature reserves, never dig up roots, and take only small amounts for your own use. Check local rules."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,854 @@
+{
+ "meta": {
+  "code": "ch",
+  "name": "Switzerland",
+  "name_the": "Switzerland",
+  "adjective": "Swiss",
+  "nations": [],
+  "language_note": "English is the handbook language. Switzerland has four national languages (German, French, Italian, Romansh); official information is in the local language.",
+  "checked": "November 2026",
+  "currency": {
+   "code": "CHF",
+   "single": "CHF {n}",
+   "range": "CHF {lo}-{hi}",
+   "thousands": "'",
+   "per_eur": 0.95
+  }
+ },
+ "strings": {
+  "emergency.numbers": "112",
+  "emergency.slash": "112",
+  "emergency.short": "112",
+  "emergency.icon": "112",
+  "emergency.card_sub": "Free. Also 117, 118, 144",
+  "power.op": "your network operator",
+  "power.op_short": "your operator",
+  "power.number": "(see your bill)",
+  "power.map": "your operator's outage map",
+  "power.map_where": "operator's site or app",
+  "gas.op": "the fire brigade",
+  "gas.number": "118",
+  "water.op": "your water supplier",
+  "water.op_long": "Your water supplier",
+  "water.number": "",
+  "water.url": "your commune's website",
+  "poisons.name": "Tox Info Suisse helpline",
+  "poisons.number": "145",
+  "poisons.hours": "24/7",
+  "crisis.line": "Helpline 143 (24 h)",
+  "police.name": "the police",
+  "weather.service": "MeteoSwiss",
+  "radio.national": "SRG SSR radio",
+  "local.council": "your commune",
+  "local.council_cap": "Your commune",
+  "local.council_poss": "your commune's",
+  "local.other_area": "another canton",
+  "local.recycling": "a recycling centre",
+  "trades.electrician": "a qualified electrician",
+  "health.gp": "family doctor",
+  "health.ooh_doctor": "on-call doctor line",
+  "health.ooh_service": "cantonal on-call service",
+  "address.code": "Street, place",
+  "id.number_doc": "AHV/AVS numbers",
+  "shop.name": "Migros",
+  "currency.few": "a few francs",
+  "currency.coin_ref": "a CHF 2 coin",
+  "brand.ors": "ORS sachets",
+  "brand.antiseptic": "chlorhexidine",
+  "brand.milk_powder": "Magermilchpulver",
+  "brand.stock_cube": "Maggi / Knorr",
+  "brand.gravy": "instant gravy powder",
+  "back.numbers_note": "Numbers checked November 2026. Write in {local.council}'s number and your utility numbers above, and your local numbers (family doctor, pharmacy, vet, neighbours) in Volume 0.",
+  "home.fuel_shutoff": "Heating shut-off",
+  "home.fuel_shutoff_short": "Heating valve",
+  "v00.cover_risks": "The most likely Swiss emergencies, ranked",
+  "v00.season_label": "Every October",
+  "v00.season_text": "Winter-ready: heating fuel in, flue swept, gutters cleared, outdoor taps drained, winter tyres on, winter kit in the car. Before summer: a heat plan.",
+  "v00.three_things_warmth": "<b>Warmth and light.</b> Power cuts and shortages are among Switzerland's top risks. Plan for a week without power (Vols 2, 4).",
+  "v00.likely_title": "What's likely in Switzerland",
+  "v00.likely_text": "Prepare for the emergencies you're most likely to face, not the dramatic ones. The federal risk analysis (FOCP, 2025) puts a pandemic, an electricity shortage and an earthquake highest, followed by flooding, storms, drought and blackouts. Long power cuts are the most useful thing to plan for, and federal advice is food for about a week.",
+  "v00.risk_caption": "Figure 1. A rough guide for a typical household. Move the dots for your own situation (e.g. in the mountains rockfall matters more; on a well, a power cut also means no water).",
+  "v00.warnings_intro": "{weather.service} issues <b>Yellow</b> (level 2), <b>Orange</b> (3) and <b>Red</b> (4) warnings; level 5 is dark red. Treat them as triggers:",
+  "v02.intro": "Storms can cause long power cuts in Switzerland, and an electricity shortage could bring planned ones. Warnings from {weather.service} give you time to do everything on this page.",
+  "v02.warning_heading": "When a Yellow or Orange warning is issued",
+  "v02.priority_register": "Tell your network operator and doctor that you rely on powered medical equipment, and ask what support exists.",
+  "v02.radio_bullet": "Keep a battery or wind-up radio (DAB+ and FM). {radio.national} and local radio give outage and road updates.",
+  "v02.high_draw": "Kettles, heaters, ovens and water heaters use far too much. Use gas or stored hot drinks (flasks).",
+  "v02.solar_note": "Rough Swiss yields, panel facing south and angled to the sun. Cloud and fog cut output a lot.",
+  "v02.generator_backfeed": "Never plug a generator into a wall socket or wire it to the fuse board. It can send power back down the lines to network crews. To power house circuits, have a qualified electrician fit a changeover switch.",
+  "v02.gas_smell": "A smell of gas (rotten eggs) is different: leave, then call {gas.op} on {gas.number} from outside.",
+  "v03.rural_title": "Why this matters if you have a well",
+  "v03.rural_text": "If your house is on a private well or spring supply with an electric pump, a power cut is also a water cut. Pressure pumps and some boilers stop too. Store water as if your taps will fail whenever the power does.",
+  "v03.rain_butt": "Fit a water butt to a downpipe with a diverter kit (CHF 30-60). A 200 L butt can fill after a day of steady rain. Check local rules.",
+  "v03.still_yield": "in Swiss weather expect a few hundred millilitres a day at best.",
+  "v03.cylinder_off": "Turn off the water heater and boiler first.",
+  "v03.attic_tank": "The hot-water tank (treat before drinking).",
+  "v04.cover_heating": "Radiators, boilers, heat pumps, stoves and a proper fire",
+  "v04.solid_fuel_rules": "Burn only dry, untreated wood (never rubbish or painted wood). Air-quality rules differ by canton and commune, so ask your chimney sweep. A cheap moisture meter helps.",
+  "v04.house_cools": "Without heating, most houses cool well below comfortable within a day or two in winter. That's manageable if you heat people rather than the whole house.",
+  "firstaid.course_orgs": "Samariter Schweiz (Samaritans), the Swiss Red Cross, or a local first-responder group",
+  "v05.aed_where": "Find your nearest AEDs now: ask your commune or local first responders.",
+  "v05.antibiotic_creams": "Antibiotic creams are usually prescription-only. For wounds that look infected, see a pharmacist or your family doctor.",
+  "v06.doctor_today": "Your family doctor or your canton's on-call doctor line. Problems that are getting worse, very painful, or in babies, the elderly and people with long-term illness.",
+  "v06.uti_help": "Burning or frequent passing of urine: pharmacist or family doctor",
+  "v06.emergency_supply": "If you're running low in an emergency, ask any pharmacy: pharmacists can in some cases continue long-term medicines you've already been prescribed. Rules vary, so call first.",
+  "v07.flood_warning": "Sign up for Alertswiss; flood warnings are on natural-hazards.ch. Ask {local.council} about risk zones.",
+  "v07.snow_fuel": "Keep heating oil above a third in winter; deliveries may stop in bad weather.",
+  "v07.water_also_know": "The valve where water enters; how to drain the system",
+  "v07.water_off_card": "Close the main stopcock fully. If water is coming through a ceiling, also switch off the water heater.",
+  "v07.drain_down_card": "Open all cold taps and flush toilets to empty the pipes. Turn off the boiler and water heater.",
+  "v08.community_title": "Neighbourhood links",
+  "v08.community_text": "Ask your commune about local schemes and your meeting point.",
+  "v08.report_text": "Suspicious activity: your local police station. Crime in progress: 117 or {emergency.short}.",
+  "v08.keysafe_std": "independently rated",
+  "v09.ladder_radio": "A battery or wind-up radio: {radio.national} and local radio carry official updates.",
+  "v09.alerts_note": "Switzerland has sirens and the free Alertswiss app. Mobile cell-broadcast alerts are not in place yet. When sirens sound, switch on the radio: {radio.national} carries official messages.",
+  "v09.mesh_region": "Set the region to <b>EU_868</b> (the European setting).",
+  "v10.cash_notes": "Mostly CHF 10 and 20 notes plus coins: nobody can change a CHF 200 note in an emergency.",
+  "v11.store_where": "Cool, dry and dark: a cellar room, a cupboard, a spare room. Not a damp shed or a hot attic.",
+  "v11.heating_fuel": "Oil tank above a quarter, a stack of dry logs",
+  "v12.sun_by_day": "By day in Switzerland: the sun rises roughly east, is due south around 12.30 pm in winter (1.30 pm in summer time), and sets roughly west.",
+  "maps.paper_long": "swisstopo (Federal Office of Topography) 1:25,000 maps",
+  "maps.paper_short": "swisstopo 1:25,000 national maps",
+  "v12.foraging": "Only eat a wild plant or mushroom if you're completely sure what it is. Poisonous plants can look like edible ones (e.g. autumn crocus and lily of the valley look like wild garlic). Easy, well-known options are blackberries (late summer) and young nettle tops (cooked like spinach, picked with gloves). Leave wild mushrooms to experts.",
+  "v12.shellfish_check": "Switzerland has no coast. If you gather shellfish abroad, check the local authority's biotoxin closure notices first.",
+  "v12.game_risk": "Tularaemia ('rabbit fever') occurs in parts of Europe, and wild rabbits, hares and other game can carry it as well as other infections, fleas and worms.",
+  "v13.kids_cards": "Card games (snap, Go Fish, rummy, Jass)",
+  "v13.adult_cards": "Card games: Jass, rummy, poker for matchsticks.",
+  "v14.maps_backup": "Your canton, Switzerland, and anywhere you might travel (Section 3)",
+  "v14.maps_download": "Download Switzerland in Organic Maps or the free swisstopo app, plus anywhere you travel.",
+  "v15.cover_nuclear": "A radiation incident, and what Switzerland's plan says",
+  "v15.intro": "The most likely emergencies here are storms, floods and power cuts or shortages (Volumes 2-4). This volume covers the less likely ones briefly, so you know where to look and what official advice to expect.",
+  "v15.heat_intro": "Heatwaves are a real risk in Switzerland, and warnings come from MeteoSwiss. Older people, babies and people with heart or lung conditions feel it most.",
+  "v15.fuel_check": "Fuel: oil tank above a quarter, logs or briquettes, gas cartridges",
+  "v15.cut_off_help": "If someone needs medical help and roads are closed, call {emergency.short} or 144. In the mountains, Rega (1414) flies rescue missions when the weather allows.",
+  "v01.potatoes": "Floury Potatoes",
+  "ref.language": "German, French, Italian and Romansh (national languages); German is the main language of more than 60%. Alertswiss in DE/FR/IT/EN. UNVERIFIED: shares of the other languages.",
+  "ref.address_system": "No address code: give street, number and place. AML mandatory since 1 July 2022 (Art. 29a FDV), position sent by SMS to a Swisscom central point; covers 112, 117, 118, 144, 145, 143, 147. UNVERIFIED: what3words use.",
+  "ref.emergency_numbers": "112 (police emergency centre; works with foreign or no-credit SIM), 117 police, 118 fire, 144 ambulance, 145 poisons, 1414 Rega air rescue (Valais: rescue via 144), SBB Transport Police 0800 117 117.",
+  "ref.emergency_text": "UNVERIFIED: no SMS-to-112 found. DeafVoice app (free, since June 2023; registration UNVERIFIED). Real-time text for emergency numbers approved 6 May 2026, available from mid-2028, not today.",
+  "ref.health_line": "No national medical line. Cantonal on-call: Zürich AERZTEFON 0800 33 66 55; Valais 0848 200 300. UNVERIFIED: Bern Medphone number and the other 23 cantons.",
+  "ref.poisons": "Tox Info Suisse 145, 24 h, free, open to anyone; from abroad +41 44 251 51 51. If unconscious or not breathing call 144; do not induce vomiting.",
+  "ref.crisis_lines": "143 Dargebotene Hand (24 h, CHF 0.20-0.70 a call, chat at 143.ch); 142 victims of violence (free, 24 h, national since 1 May 2026, not an emergency number); 147 Pro Juventute (24 h).",
+  "ref.child_line": "Pro Juventute 147 (24 h phone; WhatsApp, e-mail, peer chat). UNVERIFIED: SMS option and chat hours.",
+  "ref.power": "No national number: about 600 network operators; use the number on your bill or commune site. UNVERIFIED: ElCom site as operator lookup; any medical-dependency register.",
+  "ref.gas": "No national gas number. From outside call the gas supplier's emergency line or fire brigade 118 (free even for false alarms). UNVERIFIED: supplier line as a national rule.",
+  "ref.water": "Supply is communal; boil-water orders come from the commune (exceptionally the cantonal food-control authority). Federal advice: 9 L per person for 3 days; supplier restores a minimum supply from day 4.",
+  "ref.weather": "MeteoSwiss 5-level scale (2 yellow, 3 orange, 4 red, 5 dark red); floods and debris flows (FOEN) and avalanches (SLF) on natural-hazards.ch. UNVERIFIED: cantonal flood apps, SLF bulletin times.",
+  "ref.public_alerts": "Sirens: general alarm 60 s rising/falling tone (radio on), water alarm 12 low tones; test first Wednesday of February (next 3 Feb 2027). Alertswiss app. Cell broadcast not yet in place (2029 at earliest, press only).",
+  "ref.broadcaster": "SRG SSR (SRF, RTS, RSI, RTR): crisis mandate, ICARO, IBBK. SRG returns to FM from mid-November 2026 (press; exact date UNVERIFIED); DAB+ is the main route until then.",
+  "ref.booklet_title": "We Advise: Emergency Supplies (Kluger Rat - Notvorrat)",
+  "ref.booklet_url": "https://bwl.admin.ch/en/we-advise-emergency-supplies",
+  "ref.booklet_pdf": "https://www.bwl.admin.ch/dam/en/sd-web/Jew-ujrm-vV1/Notvorrat_EN.pdf",
+  "ref.civil_protection": "FOCP/BABS (Alertswiss, sirens, National Emergency Operations Centre); cantons run civil protection with police, fire, health, Zivilschutz. UNVERIFIED: full partner structure.",
+  "ref.firstaid_orgs": "UNVERIFIED (course pages not fetched): Samariter Schweiz, Swiss Red Cross; SRC BLS-AED courses. A first-aid course is compulsory before a learner licence (valid 6 years, CHF 100-200).",
+  "ref.aed_apps": "Regional first-responder apps (Momentum in Basel-Stadt and Basel-Landschaft). UNVERIFIED: national AED registry.",
+  "ref.pharmacy_rules": "Pharmacists may dispense some List B medicines without prescription, incl. continuing long-term medication for one year after the first prescription (Art. 24 HMG, Art. 45 VAM). UNVERIFIED: day limit.",
+  "ref.fuel_storage_law": "Cantonal fire-protection law. Example, Grindelwald (BE) 2026 leaflet: flammable liquids up to 25 L per cellar room, 26-100 L only in an RF1 cabinet; gas cylinders outdoors only. UNVERIFIED: national VKF limits.",
+  "ref.generator_rules": "Never run generators or heaters indoors (CO); never back-feed. UNVERIFIED: licensed-installer (NIV) rule and isolation-switch requirement; printed text says only 'qualified electrician'.",
+  "ref.radio_rules": "PMR446 licence-free (446.0-446.2 MHz, 500 mW, built-in antenna, no relays); CB licence-free (4 W AM/FM, 12 W SSB, no amplifiers); Freenet, FRS/GMRS banned; amateur needs OFCOM licence. UNVERIFIED: OFCOM naming Baofeng.",
+  "ref.knife_law": "Weapons Act: butterfly and automatic one-handed knives, symmetrical daggers are weapons; Swiss Army knives are not. UNVERIFIED: Art. 7 '12 cm and/or 5 cm' wording on fedlex; self-defence use of pepper spray.",
+  "ref.outdoor_rules": "Wild camping regulated commune by commune; cantonal fire bans at forest-fire levels 4-5 (waldbrandgefahr.ch). UNVERIFIED: mushroom and plant picking quotas, rainwater rules.",
+  "ref.fishing_law": "UNVERIFIED: not researched. Believed cantonal: fishing licence/permit per canton, leased waters, close seasons and limits set cantonally. Printed text kept general.",
+  "ref.shellfish": "Switzerland is landlocked: no coastal shellfish monitoring. UNVERIFIED: any freshwater shellfish advice; printed text only points to local notices abroad.",
+  "ref.trapping_law": "UNVERIFIED: not researched. Believed that federal hunting law bans snares and most traps and reserves hunting to cantonally licensed hunters; printed text uses the soft 'banned' template, no how-to.",
+  "ref.nuclear_policy": "Beznau 1/2 (AG, to close 2032/2033), Gösgen (SO), Leibstadt (AG); Mühleberg closed 2019. Iodine tablets pre-distributed within 50 km (last 2023); cantonal stocks beyond, within 12 h; take only on order.",
+  "ref.hazards": "FOCP 2025 ranking: pandemic, electricity shortage, earthquake, flooding, windstorm, drought, blackout, heat wave, rockfall; also avalanches and forest fire.",
+  "ref.mapping": "swisstopo: 1:25,000 (247 sheets), 1:50,000 and others; free swisstopo app with offline maps. UNVERIFIED: hiking and ski map editions.",
+  "ref.heating": "Oil 33%, heat pumps 25%, gas 17%, wood 12%, electric 7% of residential buildings (FSO, end 2025, via swissinfo); most systems need mains power.",
+  "ref.community": "Notfalltreffpunkte (emergency meeting points) in most cantons; every Zürich commune has at least one (notfalltreffpunkte.ch). They open when normal communications fail.",
+  "v16.official_local": "The federal brochure <i>We Advise: Emergency Supplies</i> (BWL) recommends food for about a week and 9 litres of water per person (3 litres a day for 3 days).",
+  "v16.latitude": "about 46-48°N",
+  "v16.rain_source": "Approximate {weather.service} station averages, rounded. The Alps and Ticino get more; the Valais gets much less.",
+  "v16.rain_example_place": "a house near Bern",
+  "v16.rain_example_mm": "1030",
+  "v16.dry_spells": "Rain falls through the year, but dry spells of two or three weeks happen, especially in spring and in drier valleys. Size the tank to carry you through that, not through an average week.",
+  "v16.well_testing": "Test a private well or spring supply regularly, ideally every year for germs, and straight away if the taste, smell or colour changes or after flooding. {local.council} or your cantonal food-control lab (Kantonales Labor) can point you to a lab.",
+  "v16.main_heating": "Oil is still the most common home heating in Switzerland (about a third of buildings), then heat pumps, gas and wood. Most of these need mains power, so a long power cut needs a plan for both heat and electricity.",
+  "v16.lpg_cyl": "10-11 kg",
+  "v16.lpg_rules": "Fire-protection rules are cantonal. One Bernese commune's leaflet says propane and butane cylinders must be kept outdoors, never in a cellar or basement, dry and ventilated with valves closed. Follow your canton's rule; two or three cylinders is a sensible ceiling.",
+  "v16.petrol_limit": "25",
+  "v16.petrol_law": "Rules are cantonal; one commune's cellar rule allows up to 25 litres of flammable liquids per room (Volume 2, section 5)",
+  "v16.solar_jun": "4.5",
+  "v16.solar_dec": "0.7",
+  "v16.solar_winter": "At Swiss latitudes ({v16.latitude}) a south-facing panel in the lowlands makes roughly a sixth of its June output in December, and fog or a run of grey days can bring it close to nothing. Sites above the fog do better.",
+  "v16.rx_rules": "Ask your doctor how long a prescription stays valid. Pharmacists can in some cases continue long-term medicines for up to a year after the first prescription.",
+  "v16.vitamin_d": "Ask your family doctor or pharmacist whether a vitamin D supplement suits you in winter, especially if you are over 65 or get little daylight.",
+  "v16.grow_intro": "Switzerland's cool, damp climate north of the Alps suits potatoes, kale, cabbage, leeks, peas, beans, onions and salad leaves. Late frost can come into May (later at altitude), and slugs are a common pest.",
+  "v16.seed_orgs": "Organisations such as ProSpecieRara work with traditional Swiss seed varieties; ask your local garden centre or gardening club.",
+  "v16.septic": "Most Swiss homes are on mains sewers, and central wastewater treatment is among the services protected in planned shortages. Pumping can still fail in a long outage. A private tank with a pump needs electricity: find out which you have.",
+  "v16.waste_burning": "Burning household rubbish outdoors is generally prohibited in Switzerland and gives off toxic smoke. Never burn plastic, packaging or nappies.",
+  "v16.money_help": "If income stops, contact your lender or landlord early. Ask {local.council} about its social services (Sozialdienst), and about free debt-advice centres (Schuldenberatung). Help with essential costs is arranged through your commune or canton.",
+  "v16.community_groups": "Village associations (Vereine), parishes, volunteer fire brigades, sports clubs and the Samariter already link neighbours. Your commune may also run an emergency meeting point (Notfalltreffpunkt).",
+  "v16.ref_official": "BWL 'We Advise: Emergency Supplies' (EN, Art. No 750.143.ENG, Oct 2025): food about 1 week, 9 L water per person (3 L x 3 days); German edition: supplier restores water from day 4; Alertswiss plan says 9 L for 3-4 days.",
+  "v16.ref_rainfall": "UNVERIFIED: rounded MeteoSwiss 1991-2020 norms recalled, not checked against a source (Sion ~600, Basel ~840, Geneva ~1000, Bern ~1030, Zurich ~1130, Lucerne ~1170, Lugano ~1560 mm).",
+  "v16.ref_lpg": "Grindelwald (BE) 2026 leaflet: propane/butane cylinders always outdoors, never in cellars. UNVERIFIED: national VKF limits and usual household cylinder size (10-11 kg printed).",
+  "v16.ref_rx": "UNVERIFIED: prescription validity not researched. Pharmacists may continue long-term medication for one year after the first prescription (FOPH).",
+  "v16.ref_grid": "UNVERIFIED: Swiss rules (installer licence, network-operator notification, inverter standard, size limit) not researched; printed text is generic.",
+  "v16.ref_well": "UNVERIFIED: no Swiss testing interval found; cantonal food-control labs handle water testing. Printed text says 'regularly, ideally every year'.",
+  "v16.ref_vitd": "UNVERIFIED: no Swiss vitamin D advice researched; printed text only suggests asking a doctor or pharmacist.",
+  "v16.ref_money": "UNVERIFIED: not researched. Commune and cantonal social services (Sozialdienst) and Schuldenberatung exist; no number printed."
+ },
+ "rows": {
+  "emergency_rows": [
+   [
+    "Service",
+    "Number",
+    "Use it for"
+   ],
+   [
+    "<b>Emergency services</b>",
+    "<b>{emergency.numbers}</b>",
+    "Any phone, free. Direct: police 117, fire 118, ambulance 144 (life-threatening only)."
+   ],
+   [
+    "Rega air rescue",
+    "1414",
+    "Mountain and air rescue, 24 h (Valais: call 144)"
+   ],
+   [
+    "Your network operator",
+    "",
+    "Power cuts, fallen or damaged lines. Find the number on your bill."
+   ],
+   [
+    "Gas smell (fire brigade)",
+    "{gas.number}",
+    "Leave first and call from outside, or call your gas supplier's emergency line."
+   ],
+   [
+    "{water.op_long}",
+    "{water.number}",
+    "Water outages, burst mains, boil-water orders"
+   ],
+   [
+    "On-call doctor line",
+    "",
+    "Non-life-threatening medical problems. Your canton's number."
+   ],
+   [
+    "Tox Info Suisse",
+    "145",
+    "Advice if someone has swallowed or touched something harmful (24 h, free)"
+   ],
+   [
+    "Helpline (Dargebotene Hand)",
+    "143",
+    "Anyone struggling to cope (24 h, anonymous)"
+   ],
+   [
+    "Pro Juventute",
+    "147",
+    "Children and young people (24 h)"
+   ],
+   [
+    "{local.council_cap}",
+    "",
+    "Roads, flooding, shelters, meeting points"
+   ],
+   [
+    "{weather.service}",
+    "meteoswiss.ch / app",
+    "Weather warnings"
+   ]
+  ],
+  "household_card": [
+   [
+    "Service",
+    "Number"
+   ],
+   [
+    "Your network operator",
+    ""
+   ],
+   [
+    "Gas smell (fire brigade)",
+    "{gas.number}"
+   ],
+   [
+    "{water.op_long}",
+    "{water.number}"
+   ],
+   [
+    "On-call doctor line",
+    ""
+   ],
+   [
+    "Tox Info Suisse",
+    "145"
+   ],
+   [
+    "{local.council_cap}",
+    ""
+   ]
+  ],
+  "risk_matrix": [
+   [
+    "House fire",
+    0,
+    2
+   ],
+   [
+    "Flood or rockfall",
+    0,
+    2
+   ],
+   [
+    "Earthquake",
+    0,
+    2
+   ],
+   [
+    "Long outage 1-2 weeks",
+    1,
+    2
+   ],
+   [
+    "Power shortage, cuts",
+    1,
+    1
+   ],
+   [
+    "Storm & power cut 1-3 days",
+    2,
+    1
+   ],
+   [
+    "Heatwave",
+    2,
+    1
+   ],
+   [
+    "Flu / tummy bug at home",
+    2,
+    0
+   ]
+  ],
+  "warning_levels": [
+   [
+    "YELLOW",
+    "#D9A441",
+    "Be aware. Check the forecast, charge everything, fill water containers, bring in loose garden items."
+   ],
+   [
+    "ORANGE",
+    "#E07B39",
+    "Be prepared. Fill the bath, move the car away from trees, check on neighbours, plan to stay in, get cash, top up fuel."
+   ],
+   [
+    "RED",
+    "#B3261E",
+    "Take action. Stay indoors. Don't travel unless your life depends on it. Follow instructions from the police and your commune."
+   ]
+  ],
+  "shutoff_heating_rows": [
+   [
+    "Oil heating",
+    "Fire valve on the pipe from the tank",
+    "Check level before winter; theft risk"
+   ],
+   [
+    "Heat pump / gas boiler",
+    "Isolator switch by the unit or fuse board",
+    "Needs mains power; see your manual"
+   ]
+  ],
+  "info_sources": [
+   [
+    "Source",
+    "What you get",
+    "How"
+   ],
+   [
+    "{radio.national}",
+    "National news, warnings, travel",
+    "Battery or wind-up radio (DAB+)"
+   ],
+   [
+    "Local radio",
+    "Local roads, power, water, closures, community help",
+    "Battery or wind-up radio"
+   ],
+   [
+    "Alertswiss",
+    "Official alerts, warnings and information",
+    "App and alert.swiss"
+   ],
+   [
+    "{weather.service}",
+    "Weather warnings (levels 2-5)",
+    "meteoswiss.ch, app, natural-hazards.ch"
+   ],
+   [
+    "{power.map}",
+    "Outage areas and restoration times",
+    "{power.map_where}"
+   ],
+   [
+    "{water.op}",
+    "Water outages and notices",
+    "{water.url}"
+   ],
+   [
+    "{local.council_cap}",
+    "Flooding, roads, rest centres, meeting points",
+    "Website, social media, local radio"
+   ]
+  ],
+  "support_lines": [
+   [
+    "Service",
+    "Contact",
+    "For"
+   ],
+   [
+    "Helpline (Dargebotene Hand)",
+    "143 (24 h)",
+    "Anyone struggling to cope; chat at 143.ch"
+   ],
+   [
+    "Pro Juventute",
+    "147 (24 h)",
+    "Children and young people"
+   ],
+   [
+    "Victims of violence",
+    "142 (24 h, free)",
+    "Violence of any kind. Not an emergency line"
+   ],
+   [
+    "Tox Info Suisse",
+    "145 (24 h)",
+    "Poisoning or suspected poisoning"
+   ],
+   [
+    "Emergency",
+    "{emergency.numbers}",
+    "If someone is in immediate danger"
+   ]
+  ],
+  "official_sources": [
+   [
+    "Source",
+    "For"
+   ],
+   [
+    "{radio.national} and local radio",
+    "Live updates in any national or local emergency"
+   ],
+   [
+    "Alertswiss (alert.swiss)",
+    "Official alerts, the emergency plan and the app"
+   ],
+   [
+    "BWL (bwl.admin.ch)",
+    "Federal emergency-supplies brochure and calculator"
+   ],
+   [
+    "{weather.service} (meteoswiss.ch)",
+    "Weather warnings; natural-hazards.ch for floods and avalanches"
+   ],
+   [
+    "FOPH (bag.admin.ch)",
+    "Health advice, heat advice and iodine tablets"
+   ],
+   [
+    "ENSI (ensi.admin.ch)",
+    "Nuclear plant safety and incident information"
+   ],
+   [
+    "{local.council_cap}",
+    "Roads, flooding, shelters and meeting points"
+   ],
+   [
+    "Mobile phone alerts",
+    "Cell-broadcast alerts are not in place yet: use Alertswiss and the radio"
+   ]
+  ],
+  "v16.rainfall": [
+   [
+    "Weather station",
+    "Rain a year (mm)"
+   ],
+   [
+    "Sion (Valais)",
+    "600"
+   ],
+   [
+    "Basel",
+    "840"
+   ],
+   [
+    "Geneva",
+    "1000"
+   ],
+   [
+    "Bern",
+    "1030"
+   ],
+   [
+    "Zurich",
+    "1130"
+   ],
+   [
+    "Lucerne",
+    "1170"
+   ],
+   [
+    "Lugano (Ticino)",
+    "1560"
+   ]
+  ],
+  "v16.grow_calendar": [
+   [
+    "Crop",
+    "Sow or plant",
+    "Harvest"
+   ],
+   [
+    "Salad leaves",
+    "4-9",
+    "5-10"
+   ],
+   [
+    "Radishes",
+    "4-9",
+    "5-10"
+   ],
+   [
+    "Peas",
+    "3-6",
+    "6-9"
+   ],
+   [
+    "Early potatoes",
+    "4-5",
+    "7-9"
+   ],
+   [
+    "Maincrop potatoes",
+    "4-5",
+    "9-10"
+   ],
+   [
+    "Onions (sets)",
+    "3-4",
+    "7-8"
+   ],
+   [
+    "Carrots",
+    "4-7",
+    "7-11"
+   ],
+   [
+    "Chard",
+    "4-7",
+    "7-11"
+   ],
+   [
+    "Kale",
+    "5-6",
+    "10-2"
+   ],
+   [
+    "Leeks",
+    "4-5",
+    "10-3"
+   ],
+   [
+    "Parsley, chives",
+    "4-6",
+    "6-11"
+   ]
+  ]
+ },
+ "blocks": {
+  "v00.training": [
+   [
+    "callout",
+    "Training worth doing",
+    [
+     "A first-aid course (Nothelferkurs), required before a learner licence. Samariter Schweiz and the Swiss Red Cross offer them.",
+     "A CPR/defibrillator course (BLS-AED, 1-4 hours).",
+     "Find out if your area has a first-responder network, and note the nearest AEDs."
+    ],
+    "info"
+   ]
+  ],
+  "v02.fuel_storage": [
+   [
+    "h2",
+    "Storing fuel legally and safely"
+   ],
+   [
+    "table",
+    [
+     [
+      "Fuel",
+      "What the rules allow at home",
+      "How to keep it"
+     ],
+     [
+      "Petrol for engines (generator, mower, car)",
+      "Fire-protection rules are cantonal. One commune's cellar rule: up to 25 litres of flammable liquids per room; 26-100 litres only in a metal or glass RF1 cabinet. Ask your commune or insurer.",
+      "Approved petrol cans (UN-marked metal or plastic), in a shed or detached garage away from the house and anything that sparks. Add fuel stabiliser; untreated petrol goes stale in about 6 months."
+     ],
+     [
+      "Diesel",
+      "Less strict (harder to ignite), but use sensible amounts and check local rules.",
+      "Approved diesel cans, cool and dry. Keeps about a year."
+     ],
+     [
+      "Heating oil",
+      "Your oil tank.",
+      "Keep the tank above a quarter full in winter (Volume 4)."
+     ],
+     [
+      "Gas cylinders and cartridges",
+      "Propane and butane cylinders must be kept outdoors, never in a cellar or basement.",
+      "Upright, dry and ventilated, valves closed, caps on, out of the sun."
+     ]
+    ],
+    [
+     0.2,
+     0.38,
+     0.42
+    ]
+   ],
+   [
+    "small",
+    "Fire-protection rules are set by the cantons; the example is from one commune's 2026 leaflet (Grindelwald, BE). Ask your commune or insurer. 20-25 litres in proper cans is a sensible household amount."
+   ]
+  ],
+  "v03.water_notices": [
+   [
+    "h2",
+    "Water notices from {water.op}"
+   ],
+   [
+    "table",
+    [
+     [
+      "Notice",
+      "What it means",
+      "What to do"
+     ],
+     [
+      "<b>Boil-water order</b>",
+      "Water may contain germs",
+      "Bring to a vigorous boil once, cool it (not in the fridge), keep it sealed and use within 24 hours. Fine for washing and showers. Infant formula: use mineral water."
+     ],
+     [
+      "<b>Other notices</b>",
+      "Not safe even if boiled, or supply cut",
+      "Use bottled water for drinking and food, and follow the notice. Wording varies by commune and canton."
+     ]
+    ],
+    [
+     0.22,
+     0.3,
+     0.48
+    ]
+   ],
+   [
+    "small",
+    "Orders come from your commune. Check {water.url} or ask {water.op}."
+   ]
+  ],
+  "v04.heating_system": [
+   [
+    "h2",
+    "Oil and gas boilers, and heat pumps"
+   ],
+   [
+    "side",
+    "ht-oilboiler",
+    [
+     [
+      "h3",
+      "Boiler stopped and a fault light is on (lockout)"
+     ],
+     [
+      "steps",
+      [
+       "Check the obvious: is the timer on, the thermostat turned up, and is there power and fuel? Most boilers stop in a power cut.",
+       "Press the reset button <b>once</b>. The burner should try to start within a minute.",
+       "If it locks out again, wait 15 minutes and try <b>one</b> more time.",
+       "If it still won't run, stop. Repeated resets pump unburnt oil into an oil boiler, which can be dangerous when it finally lights. Call your heating service company."
+      ]
+     ]
+    ],
+    0.32
+   ],
+   [
+    "side",
+    "ht-oiltank",
+    [
+     [
+      "h3",
+      "If you've run out of oil"
+     ],
+     [
+      "steps",
+      [
+       "Check the tank gauge or dip it with a clean stick.",
+       "After a delivery, wait about an hour before restarting. This lets sludge stirred up from the bottom of the tank settle.",
+       "Make sure the valve at the tank outlet is open and the filter isn't clogged.",
+       "Many burners need the air bled from the fuel line after running dry. Ask your service engineer to show you at the next service."
+      ]
+     ]
+    ],
+    0.32
+   ],
+   [
+    "callout",
+    "Avoid running out",
+    [
+     "Never let the tank fall below a quarter. Order before a cold spell; delivery waits can stretch in winter.",
+     "A heat pump has no fuel to run out of, but it needs mains power. If it stops, check the power and the display, then call the installer.",
+     "Have the system serviced every year."
+    ],
+    "tip"
+   ]
+  ],
+  "v09.radio_rules": [
+   [
+    "callout",
+    "Baofeng-type radios: what the rules say",
+    [
+     "Radios like the Baofeng UV-5R are amateur (ham) radios. They can tune 446 MHz, but that doesn't make them licence-free.",
+     "PMR446 is licence-free only for compliant radios: 446.0-446.2 MHz, 500 mW, built-in aerial, no relays. Baofeng-type radios have removable aerials and more power, so don't transmit on PMR446 with one.",
+     "CB (27 MHz) is licence-free (no amplifiers). German Freenet and US FRS/GMRS radios are prohibited in Switzerland.",
+     "Amateur bands need an OFCOM licence. OFCOM also warns that radios bought abroad online can interfere with fire, police and Rega radio and may be disabled.",
+     "Listening is fine. Use your Baofeng to monitor PMR446 and amateur channels."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fire_law": [
+   [
+    "callout",
+    "Fire safety & the law",
+    [
+     "Only light fires where it's allowed and safe: a permanent fire pit or a proper fireplace or stove. In forest-fire danger, cantons ban fires (levels 4-5, waldbrandgefahr.ch).",
+     "Clear a 2 m circle, keep water nearby, never leave it, and put it out completely: drown, stir, drown again.",
+     "Wild camping is regulated commune by commune: ask the commune or landowner, and never camp in nature reserves or wildlife rest zones."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fish_law": [
+   [
+    "callout",
+    "Licences and rules in Switzerland",
+    [
+     "<b>Licences</b>: fishing rules are set by the cantons, and you will generally need a cantonal licence or permit to fish a lake or river. A licence alone doesn't give you the right to fish a private or leased water.",
+     "<b>Permits and rules</b>: many waters belong to someone or are leased by an angling club, so you may also need their permission or a day permit. Close seasons, size and bag limits, and protected species vary by canton and often by water.",
+     "<b>Lakes and borders</b>: Switzerland has no coast, so there is no shore sea angling. Lakes shared with neighbouring countries can carry extra rules.",
+     "Check your cantonal fisheries office for current rules before you fish, and don't sell what you catch."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.trap_law": [
+   [
+    "callout",
+    "Traps and snares: the law in Switzerland",
+    [
+     "Hunting is regulated by federal and cantonal law and is reserved for licensed hunters. Most traps and snares are banned, and possessing or setting one can be an offence.",
+     "This book gives no snaring how-to. The lawful routes to wild game are licensed hunting or buying from a registered dealer. Snares also catch pets and protected animals."
+    ],
+    "danger"
+   ]
+  ],
+  "v15.nuclear": [
+   [
+    "h1",
+    "1. A nuclear incident at a Swiss plant"
+   ],
+   [
+    "side",
+    "hz-radio",
+    [
+     [
+      "p",
+      "Switzerland has nuclear power stations at Beznau and Leibstadt (Aargau) and Gösgen (Solothurn); Mühleberg closed in 2019. A serious accident is very unlikely, but the plan is worth knowing."
+     ],
+     [
+      "p",
+      "Homes and businesses within 50 km of a plant get iodine tablets in advance (last in 2023). Elsewhere cantons hold stocks to hand out within 12 hours. Take them only when the authorities order it. On a siren alarm, stay indoors and tune in to the radio."
+     ]
+    ],
+    0.3
+   ],
+   [
+    "table",
+    [
+     [
+      "What to do",
+      "Why"
+     ],
+     [
+      "Take iodine tablets only when ordered",
+      "The authorities say when to take them; too early reduces the effect"
+     ],
+     [
+      "Follow {radio.national}, local radio and Alertswiss",
+      "Official advice will say whether to shelter, and for how long"
+     ],
+     [
+      "Keep tablets sealed, dark, 15-25°C, and in date",
+      "Children, teenagers and under-45s are the priority; ask a doctor first with thyroid disease"
+     ],
+     [
+      "Keep your usual stored food and water (Volumes 3 and 11)",
+      "Useful if fresh produce is temporarily restricted"
+     ]
+    ],
+    [
+     0.45,
+     0.55
+    ]
+   ]
+  ],
+  "v16.grid_rules": [
+   [
+    "callout",
+    "Connecting to the house wiring",
+    [
+     "A plug-in power station with its own panels needs no permission or electrician. Anything wired into the house does.",
+     "Panels and batteries wired into the house should be fitted by {trades.electrician}. Ask {power.op} how to notify them before you connect; rules and size limits vary.",
+     "Most grid-tied solar systems switch off in a power cut to protect line crews. Backup during a cut needs a system designed for it, with a changeover switch that cuts the house off from the network.",
+     "Ask for the battery's certificate and the installer's sign-off, and give a copy to your insurer."
+    ],
+    "warn"
+   ]
+  ]
+ },
+ "extras": {
+  "back.after_numbers": [
+   [
+    "small",
+    "Cantons differ: write in your canton's on-call doctor line (Zürich 0800 33 66 55, Valais 0848 200 300). Victims of violence: 142 (not an emergency line). SBB Transport Police: 0800 117 117."
+   ]
+  ],
+  "v00.after_risks": [
+   [
+    "small",
+    "In mountain areas avalanches and rockfall matter more: see the SLF avalanche bulletin and natural-hazards.ch. Forest-fire danger is at waldbrandgefahr.ch."
+   ]
+  ],
+  "v10.after_adult": [
+   [
+    "small",
+    "Knives: a Swiss Army or other two-handed folding knife is not a weapon, but butterfly knives, one-handed automatic knives with a blade over about 5 cm and some daggers are. Carrying a dangerous object in public without a plausible reason is prohibited. Keep self-defence items out of the bag."
+   ]
+  ],
+  "v12.after_foraging": [
+   [
+    "small",
+    "Picking rules differ by canton and commune and may include quotas and protected species: ask before you pick, and never in nature reserves."
+   ]
+  ]
+ }
+}

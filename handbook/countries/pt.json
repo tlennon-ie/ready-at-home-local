@@ -1,0 +1,850 @@
+{
+ "meta": {
+  "code": "pt",
+  "name": "Portugal",
+  "name_the": "Portugal",
+  "adjective": "Portuguese",
+  "nations": [
+   "Mainland Portugal",
+   "Azores",
+   "Madeira"
+  ],
+  "language_note": "English is the handbook language. Portuguese is the official language; 112 operators mostly speak English, but most official pages are Portuguese-only.",
+  "checked": "November 2026",
+  "currency": {
+   "code": "EUR",
+   "single": "€{n}",
+   "range": "€{lo}-{hi}",
+   "thousands": ",",
+   "per_eur": 1
+  }
+ },
+ "strings": {
+  "emergency.numbers": "112",
+  "emergency.slash": "112",
+  "emergency.short": "112",
+  "emergency.icon": "112",
+  "emergency.card_sub": "Any phone, any network, free",
+  "power.op": "your network operator",
+  "power.op_short": "your operator",
+  "power.number": "the number on your bill",
+  "power.map": "your operator's outage page",
+  "power.map_where": "operator's site or app",
+  "gas.op": "your gas distributor",
+  "gas.number": "the number on your bill",
+  "water.op": "your water supplier",
+  "water.op_long": "Your water supplier",
+  "water.number": "",
+  "water.url": "its website",
+  "poisons.name": "CIAV poisons centre",
+  "poisons.number": "800 250 250",
+  "poisons.hours": "reportedly 24/7",
+  "crisis.line": "Suicide line 1411",
+  "police.name": "the police",
+  "weather.service": "IPMA",
+  "radio.national": "Antena 1",
+  "local.council": "your municipal council",
+  "local.council_cap": "Your municipal council",
+  "local.council_poss": "your council's",
+  "local.other_area": "another region",
+  "local.recycling": "a local ecocentro",
+  "trades.electrician": "a licensed electrician",
+  "health.gp": "GP",
+  "health.ooh_doctor": "SNS 24 / urgent care",
+  "health.ooh_service": "SNS 24 (808 24 24 24)",
+  "address.code": "Postcode",
+  "id.number_doc": "NIF and NISS numbers",
+  "shop.name": "Continente",
+  "currency.few": "a few euros",
+  "currency.coin_ref": "a €2 coin",
+  "brand.ors": "ORS sachets",
+  "brand.antiseptic": "Betadine",
+  "brand.milk_powder": "own-brand",
+  "brand.stock_cube": "Knorr / Maggi",
+  "brand.gravy": "instant gravy powder",
+  "back.numbers_note": "Numbers checked November 2026. Write in your power, gas and water numbers (see your bills), {local.council}'s number, and your local numbers in Volume 0.",
+  "home.fuel_shutoff": "Gas bottle & valve",
+  "home.fuel_shutoff_short": "Gas bottle valve",
+  "v00.cover_risks": "Portugal's most likely emergencies, ranked",
+  "v00.season_label": "Every May",
+  "v00.season_text": "Summer-ready: clear dry brush and leaves around the house, plan a cool room, stock water, check the extinguisher, radio and car kit.",
+  "v00.three_things_warmth": "<b>Heat and light.</b> Portugal's main risks are summer heat, wildfires and long power cuts such as April 2025 (Vols 2, 15).",
+  "v00.likely_title": "What's actually likely in Portugal",
+  "v00.likely_text": "Prepare for the emergencies you're most likely to face, not the dramatic ones. On 28 April 2025 a blackout left mainland Portugal without mains power for about 11 hours, and phone and payment systems struggled. Heatwaves, wildfires and storms are the other regular risks. A few days without power is the most useful thing to plan for.",
+  "v00.risk_caption": "Figure 1. A rough guide for a typical household. Move the dots for your own situation (e.g. in a wildfire-prone village fire moves up; on a well, a power cut also means no water).",
+  "v00.warnings_intro": "{weather.service} issues <b>Yellow</b>, <b>Orange</b> and <b>Red</b> weather warnings up to 72 hours ahead. Treat them as triggers:",
+  "v02.intro": "Storms and wildfires often cause power cuts in Portugal, and April 2025 showed a grid-wide failure can happen. {weather.service} storm warnings give you time to do everything on this page.",
+  "v02.warning_heading": "When a Yellow or Orange warning is issued",
+  "v02.priority_register": "Ask your electricity supplier to register you as a priority customer (notice of planned cuts only).",
+  "v02.radio_bullet": "Keep a wind-up or battery FM radio. {radio.national} and local radio carried updates in the 2025 blackout.",
+  "v02.high_draw": "Heaters, ovens, kettles and electric water heaters use far too much. Use gas or flasks of hot drinks.",
+  "v02.solar_note": "Rough Portuguese yields, panel facing south and angled to the sun. Cloud cuts output.",
+  "v02.generator_backfeed": "Never plug a generator into a wall socket or wire it to the fuse board. It can send power back down the lines to the network crews. To power house circuits, have a licensed electrician fit a changeover switch.",
+  "v02.gas_smell": "A smell of gas is different: leave, then call {emergency.short} or {gas.op} on {gas.number}.",
+  "v03.rural_title": "Why this matters more in rural Portugal",
+  "v03.rural_text": "If your house is on a private well or borehole, or a pump boosts your supply, a power cut is also a water cut. Electric water heaters and pressure pumps stop too. Store water as if your taps will fail whenever the power does.",
+  "v03.rain_butt": "Fit a water butt or tank to a downpipe with a diverter kit (€30-80). Most rain falls from autumn to spring, so fill up then.",
+  "v03.still_yield": "even in summer sun expect only a few hundred millilitres a day.",
+  "v03.cylinder_off": "Switch off the electric water heater first.",
+  "v03.attic_tank": "A storage tank, if you have one (treat before drinking).",
+  "v04.cover_heating": "Electric and gas heaters, wood stoves and keeping warm",
+  "v04.solid_fuel_rules": "Burn only dry, seasoned wood or pellets in a stove or fireplace, and have the chimney swept every year. Check wood with a cheap moisture meter.",
+  "v04.house_cools": "Without heating, Portuguese homes can fall to a chilly 10-14°C indoors in winter, as few have central heating. That's manageable if you heat people rather than the whole house.",
+  "firstaid.course_orgs": "Cruz Vermelha Portuguesa, a local fire brigade (bombeiros), or an INEM-accredited trainer",
+  "v05.aed_where": "Find your nearest AEDs now: large shops, pharmacies, stations and sports venues often have one.",
+  "v05.antibiotic_creams": "Antibiotic creams are usually prescription-only. For wounds that look infected, see a pharmacist or GP.",
+  "v06.doctor_today": "Call SNS 24 (808 24 24 24): it refers you to a health centre or urgent care. Act sooner if it's worsening, very painful, or in babies, older people or long-term illness.",
+  "v06.uti_help": "Burning or frequent passing of urine: GP (or SNS 24)",
+  "v06.emergency_supply": "If you're running low in an emergency, ask any pharmacy or SNS 24 what is possible. Rules on supply without a new prescription vary: keep your electronic prescription up to date.",
+  "v07.flood_warning": "Watch {weather.service} rain warnings and council notices. Ask your council if your home is flood-prone.",
+  "v07.snow_fuel": "Keep bottled gas and dry logs stocked in winter; deliveries may stop in bad weather.",
+  "v07.water_also_know": "Flat: ask the administrator where the main valve is",
+  "v07.water_off_card": "Close the main water valve fully. In a flat, warn the neighbours below and the building administrator.",
+  "v07.drain_down_card": "Open all taps and flush toilets to empty the pipes. Switch off the water heater and boiler.",
+  "v08.community_title": "Local safety groups",
+  "v08.community_text": "Ask your junta de freguesia about Aldeia Segura or local groups.",
+  "v08.report_text": "Suspicious activity: your local PSP or GNR station. Crime in progress: {emergency.short}.",
+  "v08.keysafe_std": "certified",
+  "v09.ladder_radio": "A battery or wind-up FM radio: {radio.national} and local radio carry official updates.",
+  "v09.alerts_note": "Civil protection can text phones in a danger area (sender 'AvisoPROCIV'), but delivery isn't guaranteed. Don't rely on alerts alone: keep a battery radio tuned to {radio.national}.",
+  "v09.mesh_region": "Set the region to <b>EU_868</b> (the European setting).",
+  "v10.cash_notes": "Mostly €5, €10 and €20 notes plus coins: cards may fail and nobody can change a €50.",
+  "v11.store_where": "Cool, dry and dark: a pantry, a wardrobe, under the stairs. Not a hot attic or damp garage.",
+  "v11.heating_fuel": "A spare gas bottle for heaters, dry logs or pellets",
+  "v12.sun_by_day": "By day in mainland Portugal: the sun rises roughly east, is due south around 12.35 pm in winter (1.35 pm in summer time), and sets roughly west.",
+  "maps.paper_long": "CIGeoE (Army) Carta Militar de Portugal, 1:25,000",
+  "maps.paper_short": "Carta Militar M888 1:25,000",
+  "v12.foraging": "Only eat a wild plant or mushroom if you're completely sure what it is. Poisonous mushrooms such as the death cap grow in Portugal, and several poisonous plants look like edible ones. Easy, well-known options are blackberries (late summer) and sweet chestnuts (autumn). Leave wild mushrooms to experts.",
+  "v12.shellfish_check": "Before gathering, check the current shellfish biotoxin closures for that stretch of coast (ask the local port office or IPMA) and obey any ban.",
+  "v12.game_risk": "Tularaemia ('rabbit fever') occurs in parts of continental Europe and its status in Portugal is unclear, so treat wild rabbits and hares as possible carriers of it, other infections, fleas and worms.",
+  "v13.kids_cards": "Card games (snap, sueca, rummy, Go Fish)",
+  "v13.adult_cards": "Card games: sueca, bisca, rummy, poker for matchsticks.",
+  "v14.maps_backup": "Your region, Portugal, and anywhere you might travel (Section 3)",
+  "v14.maps_download": "Download all of Portugal (check the size in Organic Maps), plus anywhere you travel.",
+  "v15.cover_nuclear": "A radiation incident abroad, and official advice",
+  "v15.intro": "The most likely emergencies in Portugal are heat, wildfires, storms and power cuts (Volumes 2-4). This volume covers the less likely ones briefly, so you know where to look and what official advice to expect.",
+  "v15.heat_intro": "Heatwaves are Portugal's highest-graded national risk. Older people, babies, pregnant women and people with heart or lung conditions feel heat most: check on neighbours.",
+  "v15.fuel_check": "Fuel: spare gas bottle, logs or pellets, gas cartridges",
+  "v15.cut_off_help": "If someone needs medical help and roads are closed, call {emergency.short}: the emergency services and civil protection will decide how to reach you.",
+  "v01.potatoes": "Floury Potatoes",
+  "ref.language": "Portuguese. 112 operators mostly speak English; the SNS 24 psychological line works in English; most official pages are Portuguese-only.",
+  "ref.address_system": "Postcodes are 4+3 digits (codigo postal). Give street, locality, concelho and landmarks when calling 112. UNVERIFIED: Advanced Mobile Location (AML) status at 112 and what3words; say your location aloud.",
+  "ref.emergency_numbers": "112 only (free, 24/7, any phone): police, fire, INEM ambulance, sea rescue. UNVERIFIED: separate mountain/sea rescue numbers, forest-fire line 117, a national police non-emergency number.",
+  "ref.emergency_text": "MAI112 app (iOS/Android, free, 24/7): video link with an LGP sign-language interpreter and quick texts for deaf and speech-impaired callers; needs data. UNVERIFIED: SMS to 112.",
+  "ref.health_line": "SNS 24 808 24 24 24: clinical triage 24/7; administrative services 08:00-22:00. Psychological counselling (reported as option 4), English available. No separate out-of-hours GP number; SNS 24 refers.",
+  "ref.poisons": "CIAV (INEM) 800 250 250, free. UNVERIFIED: hours (24/7 per press only; no INEM page found).",
+  "ref.crisis_lines": "Linha Nacional de Prevencao do Suicidio 1411 (24h per DECO; from Sept 2025); SOS Voz Amiga 213 544 545, 15:30-00:30 (800 100 441 per a helpline listing); SNS 24 counselling. UNVERIFIED: 1411 hours on gov.pt.",
+  "ref.child_line": "SOS Crianca (IAC) 116 111; hours UNVERIFIED. Linha Nacional de Emergencia Social 144 (24h). Domestic violence: CIG 800 202 148 (24/7), SMS 3060.",
+  "ref.power": "E-Redes distributes electricity on the mainland. UNVERIFIED: fault line 800 506 506 (aggregator sites only); EEM Madeira 800 221 187 (general contact); EDA Azores 800 202 525. Printed text says use the number on your bill.",
+  "ref.gas": "Regional distributors, free 24/7 lines: Lisboagas 800 201 722, Lusitaniagas 800 200 157, Setgas 800 273 030, Beiragas 800 508 800, Duriensegas 800 209 999. UNVERIFIED: the other distributors. Printed text says use the number on your bill.",
+  "ref.water": "Local water services (entidades gestoras) and municipalities; no national number. ERSAR regulates quality (98.84% safe water in 2025). UNVERIFIED: boil-water notice procedure and any national portal.",
+  "ref.weather": "IPMA (ipma.pt, app): Green/Yellow/Orange/Red warnings up to 72 h ahead, per district; daily fire-danger index (RCM) by concelho. Thunderstorm criteria revised Aug 2026.",
+  "ref.public_alerts": "ANEPC SMS warnings (sender AvisoPROCIV, free, no sign-up; DIGI customers reported gaps). Cell broadcast ordered for planning in 2023; UNVERIFIED whether live. UNVERIFIED: public sirens, flood-warning service.",
+  "ref.broadcaster": "RTP; Antena 1 acted as the de facto national emergency radio on 28 April 2025. UNVERIFIED: formal protocol with ANEPC and FM frequencies by region.",
+  "ref.booklet_title": "No national household booklet found",
+  "ref.booklet_url": "https://prociv.gov.pt/en/",
+  "ref.booklet_pdf": "",
+  "ref.civil_protection": "ANEPC (prociv.gov.pt); municipal civil protection services; volunteer fire brigades. Azores: SRPCBA; Madeira: SRPC (291 700 110).",
+  "ref.firstaid_orgs": "Cruz Vermelha Portuguesa (first-aid schools), Escola Nacional de Bombeiros, INEM-accredited SBV/DAE courses.",
+  "ref.aed_apps": "INEM licenses public AEDs (Programa Nacional de DAE). UNVERIFIED: public AED map/app or citizen-responder app.",
+  "ref.pharmacy_rules": "UNVERIFIED: no standing emergency-supply rule found; COVID-era INFARMED guidance (3 months of chronic medicines) may not be in force. Antibiotic creams assumed prescription-only (UNVERIFIED).",
+  "ref.fuel_storage_law": "ANEPC (2019, via Lusa): petrol cans inside a dwelling breach the building fire-safety regime (SCIE); in shared storerooms 21-55 C liquids banned over 10 L, over 55 C over 20 L; fines EUR 275-2,750. UNVERIFIED: article text; car limits.",
+  "ref.generator_rules": "UNVERIFIED: no official text on connecting generators found. Printed advice is generic: never back-feed; a licensed electrician fits a changeover switch.",
+  "ref.radio_rules": "UNVERIFIED: PMR446 licence exemption and Baofeng position (no ANACOM page reached). Amateur radio under DL 53/2009 as amended by Lei 22/2026 (in force 25 Aug 2026); details not read, so printed text stays generic.",
+  "ref.knife_law": "UNVERIFIED in this pack: Lei 5/2006 defines bladed weapons at a blade of 10 cm or more; carrying without justified use is risky and self-defence is not a justification. Pepper spray is Class E and needs a PSP licence (penalty unverified).",
+  "ref.outdoor_rules": "DL 82/2021: queimas need prior notice, authorisation on very-high/maximum fire-danger days and 1 June-31 October; queimadas banned on those days; fines EUR 150-25,000. Portugal Chama 808 200 520. Wild camping outside sites restricted (Lei 72/2013).",
+  "ref.fishing_law": "UNVERIFIED: no fishing research in the notes. Printed text only says rules and licences differ for freshwater (ICNF) and sea (DGRM) fishing and to check first.",
+  "ref.shellfish": "UNVERIFIED: no research on shellfish biotoxin monitoring; IPMA is believed to publish bivalve closures. Printed text is generic. DSP/PSP toxins are not destroyed by cooking.",
+  "ref.trapping_law": "UNVERIFIED: not researched; hunting law is believed to restrict snares and most traps. Printed text uses the 'treat as illegal' template with no how-to.",
+  "ref.nuclear_policy": "No nuclear plants. Nearest: Almaraz (Spain, on the Tagus), licence extended to June 2030. No pre-distribution of iodine; a 65 mg KI product is approved but not sold, to be taken only on authority instruction. UNVERIFIED: cross-border plan.",
+  "ref.hazards": "Heatwaves (extreme), earthquakes, tsunamis, strong winds, droughts, river and coastal floods (high), wildfires; long power cuts (April 2025 blackout).",
+  "ref.mapping": "Direcao-Geral do Territorio (civil); CIGeoE (Army) Carta Militar M888 1:25,000 (638 sheets), M782 1:50,000. Cartas Militares app (price UNVERIFIED).",
+  "ref.heating": "Few central-heating systems; electric heaters, bottled-gas heaters, wood stoves/fireplaces and heat pumps. UNVERIFIED: official shares (INE/DGEG).",
+  "ref.community": "Aldeia Segura / Pessoas Seguras wildfire programme (village safety officers, shelters, evacuation plans); juntas de freguesia; volunteer fire brigades. UNVERIFIED: a crime-watch scheme.",
+  "v16.official_local": "Portugal's civil protection (ANEPC) has recommended a 72-hour household kit of water, food, light, a radio, medicines, documents and cash; no litre or cash figure was published.",
+  "v16.latitude": "about 37-42°N",
+  "v16.rain_source": "{weather.service} station averages, 1981-2010 (Lisbon 1991-2020). The north and the islands get more; the south gets less.",
+  "v16.rain_example_place": "a house near Coimbra, central Portugal",
+  "v16.rain_example_mm": "881",
+  "v16.dry_spells": "Most rain falls from October to April and summers are dry, often for months in the south. Size the tank to carry you through the dry season, not through an average week.",
+  "v16.well_testing": "A private well or borehole isn't treated or tested by a water supplier, so you are responsible for it. Have it tested for germs at least once a year, after flooding or heavy rain, and straight away if the taste, smell or colour changes. Ask {local.council} where to find an accredited lab.",
+  "v16.main_heating": "Many homes heat with electric heaters, bottled-gas heaters or heat pumps, and some with wood. Electric and heat-pump heating stops in a power cut (Volume 2), so plan for both fuel and power.",
+  "v16.lpg_cyl": "13 kg",
+  "v16.lpg_rules": "Supplier advice is to keep gas bottles upright, ventilated and away from heat, never in a cellar or basement, with no more than two per room and about four of 13 kg per flat. Ask your supplier about your building. Two or three bottles is a sensible ceiling for a home.",
+  "v16.petrol_limit": "0",
+  "v16.petrol_law": "Portuguese fire-safety rules, as reported by civil protection, bar petrol cans inside homes (Volume 2, section 5)",
+  "v16.solar_jun": "6.0",
+  "v16.solar_dec": "2.2",
+  "v16.solar_winter": "At Portuguese latitudes ({v16.latitude}) a south-facing panel makes roughly a third of its June output in December, less in the north, and a run of grey days can bring it close to nothing.",
+  "v16.rx_rules": "Prescriptions in Portugal are mostly electronic (receita sem papel); how many months of repeats you can collect varies, so ask your pharmacist.",
+  "v16.vitamin_d": "Portugal has plenty of sun, but vitamin D can still run low in winter, indoors, or in older adults. Ask your GP whether a supplement suits you.",
+  "v16.grow_intro": "Portugal's mild climate suits kale, cabbage, onions, beans, peas, potatoes and salads, with tomatoes and courgettes in summer. Frost is rare on the coast but can reach April inland; summer drought is the main trouble.",
+  "v16.seed_orgs": "Ask your municipal council, a community garden or a local cooperative about seed swaps and courses.",
+  "v16.septic": "Many rural homes have a septic tank (fossa séptica). A gravity-fed tank keeps working in a power cut; one with a pump or a treatment unit needs electricity. Find out which you have. On mains drains, pumping stations can fail in a long outage.",
+  "v16.waste_burning": "Burning household rubbish gives off toxic smoke, and rural burning rules limit fires. Never burn plastic, packaging or nappies.",
+  "v16.money_help": "If income stops, contact your lender or landlord early. Social Security (300 502 502) can explain which benefits and emergency support you may qualify for, and the national social emergency line 144 is open 24 hours.",
+  "v16.community_groups": "Parish councils (juntas de freguesia), volunteer fire brigades, the Red Cross, sports clubs and village associations already link neighbours together. A long emergency is when that matters most.",
+  "v16.ref_official": "ANEPC/MAI 72-hour household kit recommendation (press, March 2026); no titled national booklet found; no litre or cash figure given; MAI reviewing the item lists.",
+  "v16.ref_rainfall": "IPMA 1981-2010 normals: Faro 512, Beja 555, Coimbra 881, Angra do Heroismo 1101, Moncao 1181, Braga 1452 mm; Lisbon (Gago Coutinho) 723 mm is the 1991-2020 normal.",
+  "v16.ref_lpg": "UNVERIFIED: supplier (Repsol) advice only: no cellar/basement (Portaria 460/2001 per secondary sources), 4 bottles of 13 kg or less per flat, 2 per room. Official portaria text not read.",
+  "v16.ref_rx": "UNVERIFIED: Portuguese prescription validity and repeat rules not researched. Electronic prescriptions (receita sem papel) assumed standard.",
+  "v16.ref_grid": "UNVERIFIED: no Portuguese rules on connecting solar or backup to the grid were found. Printed text is generic: licensed installer, inform the network operator, changeover switch for standby.",
+  "v16.ref_well": "UNVERIFIED: no Portuguese well-testing advice found; printed text gives general practice (yearly germ test, after floods).",
+  "v16.ref_vitd": "UNVERIFIED: no Portuguese national vitamin D guidance found; printed text is general.",
+  "v16.ref_money": "Social Security 300 502 502 (e-justice list); Linha Nacional de Emergencia Social 144 (24h). UNVERIFIED: debt-advice service and emergency welfare payment route."
+ },
+ "rows": {
+  "emergency_rows": [
+   [
+    "Service",
+    "Number",
+    "Use it for"
+   ],
+   [
+    "<b>Emergency services</b>",
+    "<b>{emergency.numbers}</b>",
+    "Ambulance, police, fire, sea rescue (any phone)"
+   ],
+   [
+    "Power cuts and fallen lines",
+    "",
+    "Fault line: write in the number from your bill"
+   ],
+   [
+    "Gas emergency",
+    "",
+    "Smell of gas: call from outside (number on bill)"
+   ],
+   [
+    "Water supplier",
+    "",
+    "Outages, burst mains, notices (number on bill)"
+   ],
+   [
+    "SNS 24",
+    "808 24 24 24",
+    "Health advice and referral (24/7)"
+   ],
+   [
+    "CIAV poisons centre",
+    "800 250 250",
+    "Advice if someone has swallowed something harmful"
+   ],
+   [
+    "Suicide prevention line",
+    "1411",
+    "Anyone in crisis or thinking of suicide"
+   ],
+   [
+    "SOS Criança",
+    "116 111",
+    "Children and young people"
+   ],
+   [
+    "Domestic violence (CIG)",
+    "800 202 148",
+    "Free, confidential support (24/7)"
+   ],
+   [
+    "{local.council_cap}",
+    "",
+    "Roads, flooding, local civil protection"
+   ],
+   [
+    "{weather.service}",
+    "ipma.pt / IPMA app",
+    "Weather and fire-danger warnings"
+   ]
+  ],
+  "household_card": [
+   [
+    "Service",
+    "Number"
+   ],
+   [
+    "Power cuts (operator)",
+    ""
+   ],
+   [
+    "Gas emergency",
+    ""
+   ],
+   [
+    "Water supplier",
+    ""
+   ],
+   [
+    "SNS 24",
+    "808 24 24 24"
+   ],
+   [
+    "CIAV poisons centre",
+    "800 250 250"
+   ],
+   [
+    "{local.council_cap}",
+    ""
+   ]
+  ],
+  "risk_matrix": [
+   [
+    "House fire",
+    0,
+    2
+   ],
+   [
+    "Wildfire near home",
+    1,
+    2
+   ],
+   [
+    "Earthquake",
+    0,
+    2
+   ],
+   [
+    "Flooding (low-lying)",
+    1,
+    2
+   ],
+   [
+    "Heatwave",
+    2,
+    1
+   ],
+   [
+    "Power cut 12+ hours",
+    1,
+    1
+   ],
+   [
+    "Long outage 1-2 weeks",
+    0,
+    2
+   ],
+   [
+    "Serious injury at home",
+    1,
+    2
+   ],
+   [
+    "Flu / tummy bug at home",
+    2,
+    0
+   ]
+  ],
+  "warning_levels": [
+   [
+    "YELLOW",
+    "#D9A441",
+    "Be aware. Check the forecast, charge everything, fill water containers, secure loose items outside."
+   ],
+   [
+    "ORANGE",
+    "#E07B39",
+    "Be prepared. Fill containers, secure the garden, avoid unnecessary travel, check on neighbours, get cash, top up fuel."
+   ],
+   [
+    "RED",
+    "#B3261E",
+    "Take action. Stay indoors and avoid all unnecessary travel. Follow instructions from civil protection (ANEPC) and your council."
+   ]
+  ],
+  "shutoff_heating_rows": [],
+  "info_sources": [
+   [
+    "Source",
+    "What you get",
+    "How"
+   ],
+   [
+    "{radio.national} (FM)",
+    "National news, warnings, travel",
+    "Battery, wind-up or car radio"
+   ],
+   [
+    "Local radio",
+    "Local roads, power, water, closures, help",
+    "FM: note your local station"
+   ],
+   [
+    "{weather.service}",
+    "Weather and fire-danger warnings",
+    "ipma.pt, app, radio bulletins"
+   ],
+   [
+    "Your operator's outage page",
+    "Outage areas and restoration times",
+    "{power.map_where}"
+   ],
+   [
+    "{water.op}",
+    "Water outages and notices",
+    "Website, app or number on bill"
+   ],
+   [
+    "{local.council_cap}",
+    "Flooding, roads, emergency shelters",
+    "Website, social media, local radio"
+   ]
+  ],
+  "support_lines": [
+   [
+    "Service",
+    "Contact",
+    "For"
+   ],
+   [
+    "SNS 24",
+    "808 24 24 24 (24/7)",
+    "Health advice and counselling (English too)"
+   ],
+   [
+    "Suicide prevention line",
+    "1411",
+    "Anyone in crisis or thinking of suicide"
+   ],
+   [
+    "SOS Voz Amiga",
+    "213 544 545 (15:30-00:30)",
+    "Emotional support and suicide prevention"
+   ],
+   [
+    "SOS Criança",
+    "116 111",
+    "Children and young people"
+   ],
+   [
+    "Domestic violence (CIG)",
+    "800 202 148 or SMS 3060 (24/7)",
+    "Free, confidential support"
+   ],
+   [
+    "Emergency",
+    "{emergency.numbers}",
+    "If someone is in immediate danger"
+   ]
+  ],
+  "official_sources": [
+   [
+    "Source",
+    "For"
+   ],
+   [
+    "{radio.national} and local radio",
+    "Live updates in any national or local emergency"
+   ],
+   [
+    "ANEPC (prociv.gov.pt)",
+    "Civil protection warnings, advice and public SMS alerts"
+   ],
+   [
+    "{weather.service} (ipma.pt)",
+    "Weather warnings, fire danger and earthquake information"
+   ],
+   [
+    "SNS 24 and DGS (dgs.pt)",
+    "Health advice, heat guidance and outbreaks"
+   ],
+   [
+    "{local.council_cap}",
+    "Roads, flooding, local civil protection, shelters"
+   ],
+   [
+    "Mobile phone alerts",
+    "Civil protection can text phones in a danger area (sender AvisoPROCIV); delivery isn't guaranteed"
+   ]
+  ],
+  "v16.rainfall": [
+   [
+    "Weather station",
+    "Rain a year (mm)"
+   ],
+   [
+    "Faro (Algarve)",
+    "512"
+   ],
+   [
+    "Beja (Alentejo)",
+    "555"
+   ],
+   [
+    "Lisbon",
+    "723"
+   ],
+   [
+    "Coimbra (centre)",
+    "881"
+   ],
+   [
+    "Angra (Azores)",
+    "1101"
+   ],
+   [
+    "Monção (Minho)",
+    "1181"
+   ],
+   [
+    "Braga (Minho)",
+    "1452"
+   ]
+  ],
+  "v16.grow_calendar": [
+   [
+    "Crop",
+    "Sow or plant",
+    "Harvest"
+   ],
+   [
+    "Salad leaves",
+    "2-10",
+    "3-11"
+   ],
+   [
+    "Radishes",
+    "2-10",
+    "3-11"
+   ],
+   [
+    "Peas and broad beans",
+    "10-2",
+    "2-6"
+   ],
+   [
+    "Early potatoes",
+    "1-3",
+    "4-7"
+   ],
+   [
+    "Maincrop potatoes",
+    "2-4",
+    "7-9"
+   ],
+   [
+    "Onions",
+    "9-2",
+    "5-8"
+   ],
+   [
+    "Carrots",
+    "8-3",
+    "11-7"
+   ],
+   [
+    "Chard",
+    "3-9",
+    "5-12"
+   ],
+   [
+    "Kale (couve)",
+    "6-9",
+    "10-4"
+   ],
+   [
+    "Leeks",
+    "6-9",
+    "11-4"
+   ],
+   [
+    "Parsley, coriander",
+    "3-10",
+    "5-12"
+   ]
+  ]
+ },
+ "blocks": {
+  "v00.training": [
+   [
+    "callout",
+    "Training worth doing",
+    [
+     "A first-aid course (Cruz Vermelha Portuguesa, a fire brigade school, or an INEM-accredited trainer).",
+     "A CPR and defibrillator (SBV-DAE) course: ask the Red Cross or your fire brigade (bombeiros).",
+     "Ask your fire brigade or council about volunteering and local civil protection training."
+    ],
+    "info"
+   ]
+  ],
+  "v02.fuel_storage": [
+   [
+    "h2",
+    "Storing fuel legally and safely"
+   ],
+   [
+    "table",
+    [
+     [
+      "Fuel",
+      "What the rules allow at home",
+      "How to keep it"
+     ],
+     [
+      "Petrol for engines (generator, mower, car)",
+      "ANEPC has said petrol cans inside a home breach the fire-safety law, and shared storerooms are stricter. Ask your fire brigade about a detached shed or garage.",
+      "Approved cans, small amounts, outside the living area and away from sparks. Untreated petrol goes stale in about 6 months."
+     ],
+     [
+      "Diesel",
+      "Shared storerooms are reported to allow about 20 litres of diesel-type liquids. Check for your building.",
+      "Approved cans, cool and dry. Keeps about a year."
+     ],
+     [
+      "Heating fuel (logs, pellets)",
+      "No limit that we know of, but keep it dry.",
+      "Dry logs and pellets outdoors or in a ventilated store, away from walls and boilers."
+     ],
+     [
+      "Gas cylinders and cartridges",
+      "Suppliers advise none in a cellar or basement and no more than 2 per room. Ask your supplier.",
+      "Upright, ventilated, out of the sun and away from heat."
+     ]
+    ],
+    [
+     0.2,
+     0.38,
+     0.42
+    ]
+   ],
+   [
+    "small",
+    "Petrol rules: the building fire-safety regime (SCIE), as reported by ANEPC in 2019. Fines can run into thousands of euros. Check with your fire brigade."
+   ]
+  ],
+  "v03.water_notices": [
+   [
+    "h2",
+    "Water notices from {water.op}"
+   ],
+   [
+    "table",
+    [
+     [
+      "Notice",
+      "What it means",
+      "What to do"
+     ],
+     [
+      "<b>Water not fit to drink</b>",
+      "A problem has been found with the water",
+      "Follow the notice. Use bottled water for drinking and food; boil only if told that is enough."
+     ],
+     [
+      "<b>Supply cut or low pressure</b>",
+      "Water is off or weak",
+      "Bottled water points or tankers may be set up. Store water ahead."
+     ],
+     [
+      "<b>Restriction on use</b>",
+      "Use is limited, for example in a drought",
+      "Use water for essentials only until it is lifted."
+     ]
+    ],
+    [
+     0.22,
+     0.3,
+     0.48
+    ]
+   ],
+   [
+    "small",
+    "Notices are issued locally by your supplier and council, not from one national portal. Check its website or call the number on your bill."
+   ]
+  ],
+  "v04.heating_system": [
+   [
+    "h2",
+    "Heaters, stoves and fireplaces"
+   ],
+   [
+    "side",
+    "ht-heater",
+    [
+     [
+      "h3",
+      "Bottled-gas heater"
+     ],
+     [
+      "steps",
+      [
+       "Use it only in a room with fresh air coming in. A gas heater in a sealed room can give off deadly carbon monoxide (CO).",
+       "Check the hose and regulator are firmly fitted and not cracked. Test joints with soapy water: bubbles mean a leak.",
+       "Never refit or swap a bottle near a flame or while the heater is hot. Turn the valve off at the bottle before you leave the room.",
+       "Switch the heater off and open a window if you feel headachy, dizzy or sleepy. Fit a CO alarm if you use gas indoors."
+      ]
+     ]
+    ],
+    0.32
+   ],
+   [
+    "side",
+    "ht-stove",
+    [
+     [
+      "h3",
+      "Wood stove or fireplace"
+     ],
+     [
+      "steps",
+      [
+       "Burn only dry, seasoned wood or pellets. Damp wood smokes and blocks the chimney.",
+       "Have the chimney or flue swept every year. Open the damper or air vent before lighting.",
+       "Use a fireguard and keep rugs, curtains and logs away from the fire.",
+       "Never use a barbecue or brazier indoors. They give off CO.",
+       "If the fire smokes back, stop, let it die down and open a window before you try again."
+      ]
+     ]
+    ],
+    0.32
+   ],
+   [
+    "callout",
+    "Electric heaters and heat pumps",
+    [
+     "They stop in a power cut, and so does anything that uses a fan. Keep a back-up that doesn't need mains power: a safe gas heater, a stove, blankets and a sleeping bag.",
+     "Heat one room, close its door and hang blankets over windows (Volume 4, section 4).",
+     "Switch electric heaters off at the wall when the power fails, so nothing restarts unattended when it returns."
+    ],
+    "tip"
+   ]
+  ],
+  "v09.radio_rules": [
+   [
+    "callout",
+    "Baofeng-type radios: what the rules say",
+    [
+     "Radios like the Baofeng UV-5R or UV-16 are amateur (ham) radios. They can tune 433 and 446 MHz, but that doesn't make them licence-free.",
+     "PMR446 radios are generally licence-free across the EU, but only type-approved models with a fixed aerial and 0.5 W. A Baofeng has a removable aerial and much more power, so using it on PMR446 is not allowed. ANACOM's rules apply, so check them.",
+     "Transmitting on amateur bands needs an amateur radio certificate from ANACOM. The rules were amended in 2026, so check ANACOM for the current exam and certificate details.",
+     "Listening is fine. Use your Baofeng to monitor PMR446, marine and amateur channels."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fire_law": [
+   [
+    "callout",
+    "Fire safety & the law",
+    [
+     "Only light fires where it's allowed and safe: a garden fire pit, a proper fireplace or stove, or an authorised site. On very high or maximum fire-danger days, fire in rural areas is banned outside authorised sites.",
+     "Clear a 2 m circle, keep water nearby, never leave it, and put it out: drown, stir, drown again.",
+     "Burning garden waste needs notice or authorisation from your council and is restricted in summer."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fish_law": [
+   [
+    "callout",
+    "Licences and rules in Portugal",
+    [
+     "<b>Licences</b>: recreational fishing in Portugal generally needs a licence, and freshwater and sea fishing have separate rules (ICNF for freshwater, DGRM for sea). Check which applies before you fish. A licence alone doesn't give you the right to fish a private water.",
+     "<b>Permits and seasons</b>: many rivers, reservoirs and stretches have local rules such as close seasons, minimum sizes, bag limits, catch-and-release or no-fishing zones. Ask the local council, angling club or water owner.",
+     "<b>Sea angling from the shore</b>: size limits and closed seasons apply to many species, and shellfish are a separate risk (see the shellfish note in this section).",
+     "Check the current rules with the authorities before your first cast. Don't sell what you catch."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.trap_law": [
+   [
+    "callout",
+    "Traps and snares: the law in Portugal",
+    [
+     "Hunting and trapping wild animals in Portugal is controlled by hunting law and needs a hunting licence and a permitted area. Treat snares, leg-hold, glue and home-made traps as illegal unless you have checked: they are also dangerous to pets and children.",
+     "Possessing or using a banned trap can bring a fine or worse, and hunting on someone else's land without permission is an offence in itself.",
+     "The lawful routes to wild game are licensed hunting or buying from a registered dealer. Don't plan on trapping."
+    ],
+    "danger"
+   ]
+  ],
+  "v15.nuclear": [
+   [
+    "h1",
+    "1. A nuclear or radiological incident abroad"
+   ],
+   [
+    "side",
+    "hz-radio",
+    [
+     [
+      "p",
+      "Portugal has no nuclear power stations. The nearest is Almaraz in Spain, on the Tagus river, whose operating licence was extended to June 2030. The concern is an accident at a plant in another country."
+     ],
+     [
+      "p",
+      "Portuguese authorities do not hand out iodine tablets in advance. A strong potassium iodide tablet is approved for emergencies but not sold, and the State would give it only to at-risk people, to be taken on explicit instruction. The main protection is following official advice."
+     ]
+    ],
+    0.3
+   ],
+   [
+    "table",
+    [
+     [
+      "What to do",
+      "Why"
+     ],
+     [
+      "Follow {radio.national}, local radio and prociv.gov.pt",
+      "Official advice will say whether to shelter indoors or take any food and water precautions"
+     ],
+     [
+      "Take iodine tablets only if the authorities tell you to",
+      "Iodine supplements sold in pharmacies are far too weak to protect the thyroid, and tablets taken unnecessarily can cause side effects"
+     ],
+     [
+      "If told to shelter, go indoors and close windows and vents",
+      "General civil-protection advice for hazardous releases is to go in, close up and listen to the radio"
+     ],
+     [
+      "Keep your usual stored food and water (Volumes 3 and 11)",
+      "Useful if fresh produce or local water is temporarily restricted"
+     ]
+    ],
+    [
+     0.45,
+     0.55
+    ]
+   ]
+  ],
+  "v16.grid_rules": [
+   [
+    "callout",
+    "Connecting to the house wiring",
+    [
+     "A plug-in power station with its own panels needs no permission or electrician. Anything wired into the house does.",
+     "Panels and batteries wired into the house should be fitted by {trades.electrician}. Ask your installer whether {power.op} must be told for your system size, and which inverter standard applies.",
+     "Most grid-tied solar systems switch off in a power cut to protect line crews. Backup during a cut needs a system designed for it, with a changeover switch that cuts the house off from the network.",
+     "Ask for the installer's certificate and sign-off, and give a copy to your insurer."
+    ],
+    "warn"
+   ]
+  ]
+ },
+ "extras": {
+  "back.after_numbers": [
+   [
+    "small",
+    "Azores and Madeira: weather warnings are issued per island group, and civil protection is regional (Azores: SRPCBA, prociv.azores.gov.pt; Madeira: SRPC, 291 700 110). Power and gas companies differ, so use the numbers on your bills."
+   ]
+  ],
+  "v00.after_risks": [
+   [
+    "small",
+    "Earthquake risk is highest in the Faro, Beja, Setúbal, Lisbon and Santarém districts. Wildfire risk is highest in the north and centre in summer. The Azores also have volcanic risk, and Madeira has winter landslides and flash floods."
+   ]
+  ],
+  "v10.after_adult": [
+   [
+    "small",
+    "Knives and sprays: in Portugal, carrying a knife or multitool in public 'just in case' is risky, because a blade needs a justified use (work, camping, fishing) and self-defence is not accepted as one. Pepper spray needs a PSP licence. Keep knives and multitools in a bag only at home or for a clear purpose."
+   ]
+  ],
+  "v12.after_foraging": [
+   [
+    "small",
+    "Picking rules: ask the landowner, never pick protected plants, don't dig up roots, and take only small amounts for your own use. Protected areas have extra rules."
+   ]
+  ]
+ }
+}

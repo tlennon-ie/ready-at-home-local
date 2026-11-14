@@ -1,0 +1,591 @@
+{
+ "intro": "Everything here has to be downloaded while the internet works. Pick the package that matches your device, start the big downloads overnight on Wi-Fi, test everything in airplane mode, and refresh it every six months.",
+ "totals_note": "Totals add up the sizes of the specific versions chosen in each package, using Kiwix and app-store figures checked in November 2026. Real sizes change with each release, so leave at least 20% spare space.",
+ "devices": [
+  {
+   "id": "phone",
+   "title": "Phone",
+   "storage": "Free up 4-10 GB. Many Android phones take a microSD card (a 128 GB card costs about €15-20); iPhones don't, so check Settings > General > iPhone Storage.",
+   "ram": "Any phone runs the libraries and maps. For local AI: 4 GB for the smallest models, 8 GB+ for 2-4B models.",
+   "notes": "Phones from the last 5 years are fine. Keep a power bank charged: offline libraries are only useful if the phone is."
+  },
+  {
+   "id": "tablet",
+   "title": "Tablet",
+   "storage": "5-20 GB free. Android tablets usually take a microSD card.",
+   "ram": "2 GB+ is fine for Kiwix and Kolibri.",
+   "notes": "Ideal for children: big screen, long battery. Kolibri runs on Android tablets; iPads can read Kiwix but not run Kolibri themselves."
+  },
+  {
+   "id": "laptop",
+   "title": "Laptop",
+   "storage": "60-200 GB free, or a 256 GB-1 TB USB drive or SSD (€30-80). Format big drives as exFAT so they work on Windows and Mac and hold files over 4 GB.",
+   "ram": "8 GB is enough for libraries; 16 GB is better for local AI.",
+   "notes": "The best place to download big files. Can share its library to phones with Kiwix-serve. Keep a second copy on a USB drive stored elsewhere."
+  },
+  {
+   "id": "home-server",
+   "title": "Home server",
+   "storage": "1-2 TB SSD",
+   "ram": "8-16 GB; 32 GB and a graphics card for bigger AI models",
+   "notes": "A mini PC or old laptop running Linux (Project NOMAD or Internet-in-a-Box). A mini PC uses 10-30 W, so a 1 kWh power station runs it for a day or more. Connect phones through your Wi-Fi router, which works with no internet."
+  }
+ ],
+ "packages": [
+  {
+   "id": "pocket-kit",
+   "title": "Pocket kit",
+   "image": "ok-phone",
+   "summary": "For every adult's phone. First aid, medicines, maps of Ireland, the Government booklet and a small slice of Wikipedia, all in a few GB. Add an offline AI helper if your phone has the space.",
+   "device": "phone",
+   "requirements": {
+    "storage": "About 5-8 GB free",
+    "ram": "Any (4 GB+ for the AI option)",
+    "os": "Android 7.1+ or iPhone iOS 17+"
+   },
+   "items": [
+    {
+     "ref": "ready-at-home",
+     "choice": "Install the app; save Volume 0 and First Aid PDFs",
+     "sizeMB": 20
+    },
+    {
+     "ref": "be-emergency-ready",
+     "choice": "Booklet, checklist and contacts PDFs",
+     "sizeMB": 10
+    },
+    {
+     "ref": "ifrc-first-aid",
+     "choice": "Choose Ireland on first launch",
+     "sizeMB": 150
+    },
+    {
+     "ref": "brc-baby-child",
+     "choice": "If you have young children",
+     "sizeMB": 55
+    },
+    {
+     "ref": "organic-maps",
+     "choice": "Ireland plus places you travel",
+     "sizeMB": 500
+    },
+    {
+     "ref": "kiwix",
+     "choice": "App from your store",
+     "sizeMB": 45
+    },
+    {
+     "ref": "nhs-medicines",
+     "choice": "Full file",
+     "sizeMB": 17
+    },
+    {
+     "ref": "mdwiki",
+     "choice": "mdwiki_en_all_maxi",
+     "sizeMB": 2303,
+     "links": [
+      {
+       "label": "Download maxi, text and images (about 2.3 GB)",
+       "url": "https://download.kiwix.org/zim/mdwiki_en_all_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=mdwiki",
+       "platform": "any"
+      }
+     ]
+    },
+    {
+     "ref": "wikipedia-top",
+     "choice": "'mini' version (top articles)",
+     "sizeMB": 297,
+     "links": [
+      {
+       "label": "Download mini, article intros (about 297 MB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_top_mini.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=best%20of%20wikipedia",
+       "platform": "any"
+      }
+     ]
+    },
+    {
+     "ref": "librivox",
+     "choice": "Two or three audiobooks at 64 kbps",
+     "sizeMB": 300
+    },
+    {
+     "ref": "vlc",
+     "choice": "To play audiobooks and music",
+     "sizeMB": 50
+    },
+    {
+     "ref": "pocketpal",
+     "choice": "Optional: Gemma 3 1B (0.8 GB) or Qwen 3.5 2B (1.3 GB)",
+     "sizeMB": 1450
+    }
+   ],
+   "extras": [
+    "Scan or photograph passports, birth certificates, insurance and prescriptions into an encrypted folder (Samsung Secure Folder, Android Private Space, or a password-protected zip).",
+    "Add your faith texts from Library > Faith if you use them.",
+    "Write down your Eircode and save ICE contacts in the phone.",
+    "Turn on airplane mode and check every item opens."
+   ]
+  },
+  {
+   "id": "family-laptop",
+   "title": "Family laptop",
+   "image": "ok-server",
+   "summary": "For the household's Windows or Mac laptop. A much bigger library: full-text Wikipedia, repair guides, textbooks and a local AI assistant, shared to every phone over Wi-Fi with Kiwix-serve. Keep a copy on a USB drive.",
+   "device": "laptop",
+   "requirements": {
+    "storage": "About 75-85 GB free (or a 128 GB+ USB drive)",
+    "ram": "8 GB; 16 GB for the AI",
+    "os": "Windows 10 22H2+, macOS 14+, or Linux"
+   },
+   "items": [
+    {
+     "ref": "kiwix",
+     "choice": "Desktop version",
+     "sizeMB": 45
+    },
+    {
+     "ref": "kiwix-serve",
+     "choice": "Or Kiwix desktop's 'Local Kiwix Server'",
+     "sizeMB": 30
+    },
+    {
+     "ref": "wikipedia-full",
+     "choice": "'nopic' version (full text)",
+     "sizeMB": 52691,
+     "links": [
+      {
+       "label": "Download nopic, full text (about 53 GB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_all_nopic.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=&category=wikipedia",
+       "platform": "any"
+      }
+     ]
+    },
+    {
+     "ref": "mdwiki",
+     "choice": "mdwiki_en_all_maxi",
+     "sizeMB": 2303,
+     "links": [
+      {
+       "label": "Download maxi, text and images (about 2.3 GB)",
+       "url": "https://download.kiwix.org/zim/mdwiki_en_all_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=mdwiki",
+       "platform": "any"
+      }
+     ]
+    },
+    {
+     "ref": "medlineplus",
+     "choice": "Full file",
+     "sizeMB": 1945
+    },
+    {
+     "ref": "nhs-medicines",
+     "choice": "Full file",
+     "sizeMB": 17
+    },
+    {
+     "ref": "where-there-is-no-doctor",
+     "choice": "All chapter PDFs",
+     "sizeMB": 60
+    },
+    {
+     "ref": "ifixit",
+     "choice": "Full file",
+     "sizeMB": 3571
+    },
+    {
+     "ref": "diy-stackexchange",
+     "choice": "Full file",
+     "sizeMB": 2086
+    },
+    {
+     "ref": "zimgit-practical",
+     "choice": "Water, food, knots and post-disaster",
+     "sizeMB": 792
+    },
+    {
+     "ref": "wikibooks",
+     "choice": "'nopic' version",
+     "sizeMB": 3545,
+     "links": [
+      {
+       "label": "Download nopic, text only (about 3.5 GB)",
+       "url": "https://download.kiwix.org/zim/wikibooks_en_all_nopic.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=wikibooks",
+       "platform": "any"
+      }
+     ]
+    },
+    {
+     "ref": "phet",
+     "choice": "Full file",
+     "sizeMB": 109
+    },
+    {
+     "ref": "wikivoyage",
+     "choice": "Europe 'nopic'",
+     "sizeMB": 84,
+     "links": [
+      {
+       "label": "Download Europe nopic (about 84 MB)",
+       "url": "https://download.kiwix.org/zim/wikivoyage_en_europe_nopic.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=wikivoyage",
+       "platform": "any"
+      }
+     ]
+    },
+    {
+     "ref": "gutenberg",
+     "choice": "40 EPUBs",
+     "sizeMB": 40
+    },
+    {
+     "ref": "librivox",
+     "choice": "About 5 audiobooks",
+     "sizeMB": 1500
+    },
+    {
+     "ref": "vlc",
+     "choice": "Desktop version",
+     "sizeMB": 70
+    },
+    {
+     "ref": "ollama",
+     "choice": "With qwen3.5:4b or gemma4:e4b",
+     "sizeMB": 8000
+    }
+   ],
+   "extras": [
+    "Copy the family photo library to an external drive; keep a second copy at a relative's house.",
+    "Put scanned documents in an encrypted folder (BitLocker or VeraCrypt on Windows, an encrypted disk image on Mac).",
+    "Download Organic Maps for every phone in the house.",
+    "Copy the whole library to a USB drive and test it on another computer."
+   ]
+  },
+  {
+   "id": "home-server",
+   "title": "Home knowledge server",
+   "image": "ok-server",
+   "summary": "For the technically confident: a mini PC or old laptop that serves an entire offline library to every device in the house. Full Wikipedia with images, Khan Academy courses, maps, your own films and a bigger AI model.",
+   "device": "home-server",
+   "requirements": {
+    "storage": "1-2 TB SSD",
+    "ram": "16 GB (32 GB for larger AI)",
+    "os": "Ubuntu or Debian Linux"
+   },
+   "items": [
+    {
+     "ref": "project-nomad",
+     "choice": "Or Internet-in-a-Box on a Raspberry Pi",
+     "sizeMB": 25000
+    },
+    {
+     "ref": "wikipedia-full",
+     "choice": "'maxi' version with images",
+     "sizeMB": 127418,
+     "links": [
+      {
+       "label": "Download maxi, with images (about 127 GB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_all_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=&category=wikipedia",
+       "platform": "any"
+      }
+     ]
+    },
+    {
+     "ref": "mdwiki",
+     "choice": "Full version with videos",
+     "sizeMB": 10752,
+     "links": [
+      {
+       "label": "Download full, with videos (about 10.8 GB)",
+       "url": "https://download.kiwix.org/zim/mdwiki_en_all.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=mdwiki",
+       "platform": "any"
+      }
+     ]
+    },
+    {
+     "ref": "wikipedia-medicine",
+     "choice": "'maxi'",
+     "sizeMB": 1864,
+     "links": [
+      {
+       "label": "Download maxi, with images (about 1.9 GB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_medicine_maxi.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=wikimed",
+       "platform": "any"
+      }
+     ]
+    },
+    {
+     "ref": "medlineplus",
+     "choice": "Full file",
+     "sizeMB": 1945
+    },
+    {
+     "ref": "ifixit",
+     "choice": "Full file",
+     "sizeMB": 3571
+    },
+    {
+     "ref": "lrnselfreliance",
+     "choice": "Full file",
+     "sizeMB": 3974
+    },
+    {
+     "ref": "khan-kolibri",
+     "choice": "Khan Academy channels for your children's ages",
+     "sizeMB": 40000
+    },
+    {
+     "ref": "crashcourse",
+     "choice": "Full file",
+     "sizeMB": 23035
+    },
+    {
+     "ref": "wiktionary",
+     "choice": "nopic",
+     "sizeMB": 9156
+    },
+    {
+     "ref": "osm-raw-data",
+     "choice": "Ireland & Northern Ireland",
+     "sizeMB": 333
+    },
+    {
+     "ref": "jellyfin",
+     "choice": "Server plus app on the TV",
+     "sizeMB": 500
+    },
+    {
+     "ref": "ollama",
+     "choice": "Bundled with NOMAD; try gemma4:12b (8 GB) with a graphics card",
+     "sizeMB": 8000
+    }
+   ],
+   "extras": [
+    "Run it from a power station or UPS so it stays up in a power cut.",
+    "Give it a fixed address on your router and bookmark it on every phone.",
+    "Add your own films, music and photos to Jellyfin.",
+    "Check for updates every six months."
+   ]
+  },
+  {
+   "id": "childrens-tablet",
+   "title": "Children's tablet add-on",
+   "image": "kd-cards",
+   "summary": "For a child's Android tablet. Lessons, science simulations, stories and audiobooks that keep them learning and occupied when there's no power or signal.",
+   "device": "tablet",
+   "requirements": {
+    "storage": "5-20 GB free",
+    "ram": "2 GB+",
+    "os": "Android 8+ (iPad: Kiwix and books only)"
+   },
+   "items": [
+    {
+     "ref": "kolibri",
+     "choice": "App",
+     "sizeMB": 200
+    },
+    {
+     "ref": "khan-kolibri",
+     "choice": "A few topics for their age",
+     "sizeMB": 5000
+    },
+    {
+     "ref": "kiwix",
+     "choice": "App",
+     "sizeMB": 45
+    },
+    {
+     "ref": "phet",
+     "choice": "Full file",
+     "sizeMB": 109
+    },
+    {
+     "ref": "wikipedia-top",
+     "choice": "'mini' version",
+     "sizeMB": 297,
+     "links": [
+      {
+       "label": "Download mini, article intros (about 297 MB)",
+       "url": "https://download.kiwix.org/zim/wikipedia_en_top_mini.zim",
+       "platform": "any"
+      },
+      {
+       "label": "Browse in Kiwix library",
+       "url": "https://browse.library.kiwix.org/#lang=eng&q=best%20of%20wikipedia",
+       "platform": "any"
+      }
+     ]
+    },
+    {
+     "ref": "gutenberg",
+     "choice": "Children's classics as EPUB",
+     "sizeMB": 20
+    },
+    {
+     "ref": "librivox",
+     "choice": "Children's audiobooks",
+     "sizeMB": 500
+    },
+    {
+     "ref": "vlc",
+     "choice": "For audiobooks and films",
+     "sizeMB": 50
+    },
+    {
+     "ref": "brc-baby-child",
+     "choice": "For the grown-ups",
+     "sizeMB": 55
+    }
+   ],
+   "extras": [
+    "Copy a few favourite films and their music onto the tablet.",
+    "Add offline games that need no account or internet.",
+    "Keep the tablet and a charged power bank in the no-power box (Volume 13)."
+   ]
+  }
+ ],
+ "ai": {
+  "intro": "Small AI models now run entirely on a phone or laptop with no connection. They're useful for explaining things, rewording, summarising and homework help. The easiest start is PocketPal AI on your phone.",
+  "apps": [
+   {
+    "ref": "pocketpal",
+    "why": "Easiest option for most people: free, works on Android and iPhone, and finds and downloads models for you."
+   },
+   {
+    "ref": "ai-edge-gallery",
+    "why": "Google's own app, best for Gemma models; can also describe photos on newer phones."
+   },
+   {
+    "ref": "ollama",
+    "why": "Simple, reliable app for Windows, Mac and Linux laptops; also built into Project NOMAD."
+   },
+   {
+    "ref": "lm-studio",
+    "why": "Friendly desktop app that shows which models fit your computer."
+   }
+  ],
+  "models": [
+   {
+    "name": "Qwen 3.5 0.8B",
+    "downloadGB": 0.5,
+    "ramGB": "3+",
+    "goodFor": "Older phones; quick answers and rewording",
+    "where": "PocketPal / Ollama / LM Studio"
+   },
+   {
+    "name": "Gemma 3 1B",
+    "downloadGB": 0.8,
+    "ramGB": "4+",
+    "goodFor": "Most phones; simple questions and summaries",
+    "where": "PocketPal / Ollama / LM Studio"
+   },
+   {
+    "name": "Qwen 3.5 2B",
+    "downloadGB": 1.3,
+    "ramGB": "6+",
+    "goodFor": "Mid-range phones; better reasoning",
+    "where": "PocketPal / LM Studio"
+   },
+   {
+    "name": "Llama 3.2 3B",
+    "downloadGB": 2.0,
+    "ramGB": "6+",
+    "goodFor": "Good general helper on phones and laptops",
+    "where": "PocketPal / Ollama / LM Studio"
+   },
+   {
+    "name": "Gemma 4 E2B",
+    "downloadGB": 2.6,
+    "ramGB": "8+",
+    "goodFor": "Newer phones; can describe photos (in AI Edge Gallery)",
+    "where": "AI Edge Gallery / PocketPal"
+   },
+   {
+    "name": "Qwen 3.5 4B",
+    "downloadGB": 2.7,
+    "ramGB": "8+",
+    "goodFor": "Flagship phones and any laptop; homework help",
+    "where": "PocketPal / Ollama / LM Studio"
+   },
+   {
+    "name": "Gemma 4 E4B",
+    "downloadGB": 5.0,
+    "ramGB": "12+",
+    "goodFor": "Laptops; strong all-rounder",
+    "where": "Ollama / LM Studio"
+   },
+   {
+    "name": "Llama 3.1 8B",
+    "downloadGB": 4.9,
+    "ramGB": "16+",
+    "goodFor": "Laptops with 16 GB; longer writing",
+    "where": "Ollama / LM Studio"
+   },
+   {
+    "name": "Gemma 4 12B",
+    "downloadGB": 7.7,
+    "ramGB": "16+ (graphics card helps)",
+    "goodFor": "Desktops and home servers",
+    "where": "Ollama / LM Studio"
+   }
+  ],
+  "phoneSteps": [
+   "Install PocketPal AI from Google Play or the App Store.",
+   "Check your phone's memory (RAM) in Settings > About phone. On iPhone, models from iPhone 15 Pro onwards have 8 GB.",
+   "On Wi-Fi, open PocketPal, tap 'Models' and download one that fits: Gemma 3 1B for 4-6 GB phones, Qwen 3.5 4B for 8 GB+.",
+   "Tap 'Load', then start a new chat.",
+   "Turn on airplane mode and ask it something to check it works."
+  ],
+  "pcSteps": [
+   "Install Ollama (ollama.com) or LM Studio (lmstudio.ai).",
+   "Pick a model that fits: 3-4B for 8 GB of RAM, up to 8-9B for 16 GB.",
+   "Download it on Wi-Fi (2-8 GB).",
+   "Disconnect from the internet and ask it a question to test it.",
+   "Optionally, share it with the house through Project NOMAD."
+  ],
+  "limits": "Offline AI can sound confident and still be wrong, and it knows nothing that happened after it was made. Never use it for medicines, doses, or deciding whether someone needs care. Use the First Aid and Symptoms volumes, the Red Cross app or MDWiki, and call 112 or 999 if someone seems seriously unwell."
+ }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ready at Home</title>
+<meta name="description" content="A free, offline household emergency handbook for Ireland: first aid, power cuts, water, heat, plans, offline maps and libraries.">
+<meta name="theme-color" content="#a8431f">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ready at Home">
+<link rel="stylesheet" href="/assets/app.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ready at Home">
+<meta property="og:title" content="Ready at Home: the offline app">
+<meta property="og:description" content="A free household emergency handbook for Ireland that works with no signal: first aid, power cuts, water, heat, plans, offline maps and tools.">
+<meta property="og:image" content="https://readyathome.info/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ready at Home: a free household emergency handbook for Ireland">
+<meta property="og:url" content="https://readyathome.info/app/">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <button class="back" id="back" aria-label="Back" hidden>‹</button>
+  <div class="title" id="title">Ready at Home</div>
+  <span class="offline-pill" id="offline" hidden>Offline</span>
+  <button type="button" class="cc" id="cc" aria-haspopup="dialog" aria-label="Country edition: Ireland. Change country" title="Edition: Ireland">IE &#9662;</button>
+  <a class="btn sos" href="#/tools/numbers" aria-label="Emergency numbers: call 112">112</a>
+</div></header>
+<main id="main" tabindex="-1"><p class="muted" style="margin-top:2rem">Loading…</p></main>
+<nav class="tabs" aria-label="Sections">
+  <a href="#/" data-tab="home" data-ico="home">Home</a>
+  <a href="#/read" data-tab="read" data-ico="book">Handbook</a>
+  <a href="#/library" data-tab="library" data-ico="library">Library</a>
+  <a href="#/tools" data-tab="tools" data-ico="tools">Tools</a>
+  <a href="#/plan" data-tab="plan" data-ico="plan">Plan</a>
+</nav>
+<noscript><p style="padding:16px">This app needs JavaScript. You can still <a href="/#volumes">download the PDFs</a>.</p></noscript>
+<script src="/assets/config.js"></script>
+<script src="/assets/edition.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

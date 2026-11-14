@@ -1,0 +1,57 @@
+[
+ [
+  "Emergency services",
+  "112",
+  "Ambulance, police, fire. Any phone, free."
+ ],
+ [
+  "Power cut: your grid operator",
+  "0800-9009",
+  "Power cuts, fallen lines (24 h). Not 112."
+ ],
+ [
+  "Gas leak: your grid operator",
+  "0800-9009",
+  "Smell of gas (24 h). Call from outside."
+ ],
+ [
+  "Your water company",
+  "",
+  "Water outages, boil advice. See your bill."
+ ],
+ [
+  "Huisartsenpost",
+  "",
+  "Out-of-hours GP. Phone first. Regional number."
+ ],
+ [
+  "Poisoning",
+  "GP post, or 112 if unwell",
+  "Swallowed something harmful: ring the GP post"
+ ],
+ [
+  "Police (non-emergency)",
+  "0900-8844",
+  "Crime not happening now (paid number)"
+ ],
+ [
+  "113 Suicide Prevention",
+  "113 or 0800-0113",
+  "Struggling to cope, or thoughts of suicide"
+ ],
+ [
+  "De Kindertelefoon",
+  "0800-0432",
+  "Children up to 18 (daily 11am-9pm)"
+ ],
+ [
+  "Your municipality",
+  "",
+  "Roads, flooding, local emergency centres"
+ ],
+ [
+  "KNMI",
+  "knmi.nl / KNMI app",
+  "Weather warnings"
+ ]
+]

@@ -1,0 +1,849 @@
+{
+  "meta": {
+    "code": "fr",
+    "name": "France",
+    "name_the": "France",
+    "adjective": "French",
+    "nations": [],
+    "language_note": "English is the handbook language. French is the official language, and nearly all official guidance and emergency calls are in French.",
+    "checked": "November 2026",
+    "currency": {
+      "code": "EUR",
+      "single": "€{n}",
+      "range": "€{lo}-{hi}",
+      "thousands": ",",
+      "per_eur": 1
+    }
+  },
+  "strings": {
+    "emergency.numbers": "112 (15/17/18)",
+    "emergency.slash": "112/15/17/18",
+    "emergency.short": "112",
+    "emergency.icon": "112",
+    "emergency.card_sub": "15 medical, 17 police, 18 fire",
+    "power.op": "Enedis",
+    "power.op_short": "Enedis",
+    "power.number": "09 72 67 50 XX",
+    "power.map": "Enedis outage checker",
+    "power.map_where": "enedis.fr (power cuts page)",
+    "gas.op": "GRDF",
+    "gas.number": "0 800 47 33 33",
+    "water.op": "your water operator",
+    "water.op_long": "Your water operator",
+    "water.number": "",
+    "water.url": "your mairie or the ARS",
+    "poisons.name": "Paris poison centre",
+    "poisons.number": "01 40 05 48 48",
+    "poisons.hours": "24/7, any centre",
+    "crisis.line": "Suicide prevention 31 14",
+    "police.name": "police",
+    "weather.service": "Météo-France",
+    "radio.national": "France Inter",
+    "local.council": "your mairie",
+    "local.council_cap": "Your mairie",
+    "local.council_poss": "your mairie's",
+    "local.other_area": "another region",
+    "local.recycling": "your local déchetterie",
+    "trades.electrician": "a qualified electrician",
+    "health.gp": "GP",
+    "health.ooh_doctor": "out-of-hours doctor",
+    "health.ooh_service": "out-of-hours service",
+    "address.code": "Postcode",
+    "id.number_doc": "social security numbers",
+    "shop.name": "Carrefour",
+    "currency.few": "a few euros",
+    "currency.coin_ref": "a €2 coin",
+    "brand.ors": "Adiaril",
+    "brand.antiseptic": "Biseptine, Betadine",
+    "brand.milk_powder": "Régilait",
+    "brand.stock_cube": "Maggi / Knorr",
+    "brand.gravy": "instant brown gravy powder",
+    "back.numbers_note": "Numbers checked November 2026. Write in {local.council}'s number above, and your own local numbers (GP, out-of-hours doctor, pharmacy, vet, neighbours) in Volume 0.",
+    "home.fuel_shutoff": "Heating shut-off",
+    "home.fuel_shutoff_short": "Heating shut-off",
+    "v00.cover_risks": "France's most likely emergencies, ranked",
+    "v00.season_label": "Every October",
+    "v00.season_text": "Winter-ready: fuel or logs in, flue swept, boiler serviced, outdoor taps drained. Before summer: heat and wildfire plan, shutters checked.",
+    "v00.three_things_warmth": "<b>Heat and light.</b> Floods, storms and heatwaves are likely and most heating needs power. Plan for a week without it (Vols 2, 4).",
+    "v00.likely_title": "What's actually likely in France",
+    "v00.likely_text": "Prepare for the emergencies you're most likely to face, not the dramatic ones. Floods are France's leading natural risk: about 17 million people live in areas exposed to river flooding. Storms, heatwaves and forest fires come next, and any of them can cut power or water for days. The official guide asks every household to be ready for 72 hours.",
+    "v00.risk_caption": "Figure 1. A rough guide for a typical household. Move the dots for your own situation (e.g. near a river, flooding rises; on a private well, a power cut also means no water).",
+    "v00.warnings_intro": "{weather.service} issues <b>Yellow</b>, <b>Orange</b> and <b>Red</b> weather warnings (vigilance). Treat them as triggers:",
+    "v02.intro": "Storms can cause long power cuts in France. You usually get a day or two of warning from {weather.service}, which is enough time to do everything on this page.",
+    "v02.warning_heading": "When a Yellow or Orange warning is issued",
+    "v02.priority_register": "Ask your doctor about the PHRV register (high-risk patients): priority information, not guaranteed power.",
+    "v02.radio_bullet": "Keep a wind-up or battery FM radio. {radio.national} and your local ici station give outage and road updates.",
+    "v02.high_draw": "Kettles, heaters, ovens and water heaters use far too much. Use gas or stored hot drinks (flasks).",
+    "v02.solar_note": "Rough yields for France, panel facing south and angled to the sun. Cloud cuts output a lot.",
+    "v02.generator_backfeed": "Never plug a generator into a wall socket or wire it to the fuse board. It can send power back down the lines to {power.op} crews. To power house circuits, ask a qualified electrician about a changeover switch.",
+    "v02.gas_smell": "A smell of gas (rotten eggs) is different: leave and call {gas.op} on {gas.number} from outside.",
+    "v03.rural_title": "Why this matters more in rural France",
+    "v03.rural_text": "If your house is on a private well or a pump-fed supply, a power cut is also a water cut. Pressure pumps, electric water heaters and some boilers stop too. Store water as if your taps will fail whenever the power does.",
+    "v03.rain_butt": "Fit a water butt and diverter to a downpipe (about €30-60). Rain is fine for garden, WC and floors, not for drinking or washing.",
+    "v03.still_yield": "in most of France expect a few hundred millilitres a day at best.",
+    "v03.cylinder_off": "Turn off the water heater and boiler first.",
+    "v03.attic_tank": "The water heater tank, once cool (treat before drinking).",
+    "v04.cover_heating": "Radiators, gas boilers, stoves and lighting a proper fire",
+    "v04.solid_fuel_rules": "Burn dry, seasoned wood (check it with a cheap moisture meter) and keep the flue swept. Local pollution-episode bans can restrict wood burning: ask your mairie.",
+    "v04.house_cools": "Without heating, an average house cools towards the outdoor temperature within a day or two in winter. That's chilly but manageable if you heat people rather than the whole house.",
+    "firstaid.course_orgs": "Croix-Rouge française, Protection Civile, SNSM or your mairie (ask for the PSC1 course)",
+    "v05.aed_where": "Find your nearest AEDs now: ask your mairie, or check Géo'DAE, the national register.",
+    "v05.antibiotic_creams": "Antibiotic creams are usually prescription-only. For wounds that look infected, see a pharmacist or GP.",
+    "v06.doctor_today": "Your GP or, out of hours, 15 (SAMU) or 116 117 where it runs. Problems that are getting worse, very painful, or in babies, the elderly and people with long-term illness.",
+    "v06.uti_help": "Burning or frequent passing of urine: see a GP or pharmacist",
+    "v06.emergency_supply": "Running low? Ask any pharmacy. For a chronic treatment on a renewable prescription that has just expired, a pharmacist can often give up to 3 more months (not sleeping pills or morphine).",
+    "v07.flood_warning": "Check {weather.service} and Vigicrues alerts. Know your flood risk (georisques.gouv.fr).",
+    "v07.snow_fuel": "Keep heating fuel stocked in winter; deliveries may stop in bad weather.",
+    "v07.water_also_know": "The water heater's drain valve; how to drain the system",
+    "v07.water_off_card": "Close the main stopcock fully (often at the meter). If water comes through a ceiling, cut the power too.",
+    "v07.drain_down_card": "Open all cold taps and flush toilets to empty the pipes. Turn off the boiler and water heater.",
+    "v08.community_title": "Réserve communale",
+    "v08.community_text": "Ask your mairie about its réserve communale de sécurité civile.",
+    "v08.report_text": "Suspicious activity: your local police or gendarmerie. Crime in progress: 17 or {emergency.short}.",
+    "v08.keysafe_std": "A2P or LPS 1175 certified",
+    "v09.ladder_radio": "A battery or wind-up FM radio: {radio.national} and local ici radio carry official updates.",
+    "v09.alerts_note": "FR-Alert sends cell-broadcast messages to 4G/5G phones in a danger zone: no app or sign-up, so leave government alerts on. Sirens (tested at noon on the first Wednesday) and the radio are the back-up.",
+    "v09.mesh_region": "Set the region to <b>EU_868</b> (the setting for France).",
+    "v10.cash_notes": "Mostly €5, €10 and €20 notes plus coins: nobody can change a €50 in an emergency.",
+    "v11.store_where": "Cool, dry and dark: a cupboard, under the stairs, a spare room. Not a damp shed or a hot attic.",
+    "v11.heating_fuel": "Oil tank or LPG bottles above a quarter, or a stack of seasoned logs",
+    "v12.sun_by_day": "By day in France: the sun rises roughly east, is due south around 1 pm in winter (2 pm in summer time), and sets roughly west.",
+    "maps.paper_long": "IGN (national mapping agency) TOP 25 series 1:25,000",
+    "maps.paper_short": "IGN TOP 25 series 1:25,000",
+    "v12.foraging": "Only eat a wild plant or mushroom if you're completely sure what it is. Poisonous plants look like edible ones (e.g. autumn crocus leaves are mistaken for wild garlic, hemlock water dropwort for wild celery). Easy, well-known options are blackberries (late summer) and young nettle tops (cooked like spinach, with gloves). Leave wild mushrooms to experts.",
+    "v12.shellfish_check": "Before gathering, ask your mairie or the ARS (regional health agency) whether shellfish gathering is closed for that beach or bay.",
+    "v12.game_risk": "Wild rabbits and hares can carry tularaemia ('rabbit fever', present in parts of Europe) as well as other infections, fleas and worms. Wear gloves and wash your hands.",
+    "v13.kids_cards": "Card games (bataille, Uno, rummy)",
+    "v13.adult_cards": "Card games: belote, tarot, rummy, poker for matches.",
+    "v14.maps_backup": "Your département, France, and anywhere you might travel (Section 3)",
+    "v14.maps_download": "Download your region in Organic Maps (check its size first), plus anywhere you travel.",
+    "v15.cover_nuclear": "France's 18 nuclear sites, and what to do if told",
+    "v15.intro": "Most emergencies in France are floods, storms, heatwaves and power cuts (Volumes 2-4). This volume covers the less likely ones calmly and briefly, so you know where to look and what official advice to expect.",
+    "v15.heat_intro": "Homes can get dangerously hot in a heatwave, especially in towns and the south. Older people, babies and people with heart or lung conditions feel it most. Helpline 0 800 06 66 66.",
+    "v15.fuel_check": "Fuel: oil, LPG or logs in stock, gas cartridges",
+    "v15.cut_off_help": "If someone needs medical help and roads are closed, call 15 or {emergency.short}: the SAMU, the fire and rescue service and civil protection teams have vehicles for these conditions.",
+    "v01.potatoes": "Bintje Potatoes",
+    "ref.language": "French (official). Official guidance is almost all French only; service-public.gouv.fr has some English pages.",
+    "ref.address_system": "No single address code: give street, commune and département (postcode helps). AML sends a mobile caller's position on 112/15/18 (since 2020). UNVERIFIED: AML on 17; what3words acceptance.",
+    "ref.emergency_numbers": "112 (EU), 15 SAMU, 17 police/gendarmerie, 18 fire, 114 deaf; 196 sea (VHF 16), 191 air. Mountain rescue via 112 (Gendarmerie). Cave rescue 0 800 121 123. 0 800 112 112 is a callback number: it takes no calls.",
+    "ref.emergency_text": "114 by SMS, app, web or video in French Sign Language (24/7, free) for deaf, hard-of-hearing, aphasic and speech-impaired people.",
+    "ref.health_line": "15 (SAMU) is the urgent medical gateway. 116 117 out-of-hours GP line runs in some départements only (UNVERIFIED: 2026 coverage). Duty pharmacy 32 37 (EUR 0.35/min).",
+    "ref.poisons": "8 regional poison centres, 24/7, open to the public: Angers 02 41 48 21 21, Bordeaux 05 56 96 40 80, Lille 0 800 59 59 59, Lyon 04 72 11 69 11, Marseille 04 91 75 25 25, Nancy 03 83 22 50 50, Paris 01 40 05 48 48, Toulouse 05 61 77 74 47.",
+    "ref.crisis_lines": "31 14 suicide prevention (24/7); 39 19 women victims of violence (24/7); 115 Samu social (24/7); 39 77 abuse of elderly or disabled people; 30 18 cyber-harassment.",
+    "ref.child_line": "119 Enfance en danger (24/7); 116 000 missing children; 116 111 European child helpline; 30 20 school bullying.",
+    "ref.power": "Enedis 09 72 67 50 + two-digit département number (24/7, local rate); outage page at enedis.fr. UNVERIFIED: local distributor (ELD) and Corsica numbers; no official outage app confirmed.",
+    "ref.gas": "GRDF Urgence Sécurité Gaz 0 800 47 33 33 (free, 24/7). UNVERIFIED: GRDF's own site not fetched; areas with local gas distributors may differ.",
+    "ref.water": "No national number: local operator (PRPDE) informs the public, ARS controls quality; results at the mairie and orobnat.sante.gouv.fr. UNVERIFIED: national boil-water notice wording.",
+    "ref.weather": "Météo-France vigilance (vigilance.meteofrance.fr): green, yellow, orange, red; updated at least 6:00 and 16:00. Vigicrues for rivers. Météo des forêts June-September (level names UNVERIFIED from Météo-France).",
+    "ref.public_alerts": "FR-Alert cell broadcast since 21 June 2022 (4G/5G, no app). Sirens tested first Wednesday of the month around noon. UNVERIFIED: FR-Alert tier names and opt-out rules (press only); siren count.",
+    "ref.broadcaster": "Radio France: France Inter, France Info; local ici stations (formerly France Bleu, renamed 6 Jan 2025). UNVERIFIED: current designated broadcasters and frequencies (decree 2014-1253).",
+    "ref.booklet_title": "Tous responsables : face aux risques, agissons",
+    "ref.booklet_url": "https://www.sports.gouv.fr/guide-tous-responsables-face-aux-risques-agissons-10008",
+    "ref.booklet_pdf": "https://www.sports.gouv.fr/media/47590/download",
+    "ref.civil_protection": "DGSCGC (Interior Ministry); préfets (ORSEC); départemental fire services (SDIS); réserves communales de sécurité civile. SGDSN published the guide. UNVERIFIED: detailed structure.",
+    "ref.firstaid_orgs": "Croix-Rouge française, Protection Civile, SNSM, mairies; basic course PSC1. UNVERIFIED: PSC1 duration and content; official public AED-finder app.",
+    "ref.aed_apps": "Géo'DAE national AED database (data.gouv.fr); citizen-responder apps SAUV Life, Staying Alive, Permis de sauver where local services use them. UNVERIFIED: official public AED-finder app.",
+    "ref.pharmacy_rules": "Expired renewable prescription (3+ months, chronic treatment): up to 3 more months if first dispensing within 1 month of expiry; not sleeping pills, anxiolytics, morphine. Paracetamol, ibuprofen, aspirin kept behind the counter.",
+    "ref.fuel_storage_law": "Fuel oil/diesel: arrêté 1 July 2004, containers 50 L max, under 120 L per floor, catch tray, 1 m from flames, not in attics, balconies, common parts. LPG: arrêté 23 Feb 2018. UNVERIFIED: no national petrol cap found.",
+    "ref.generator_rules": "UNVERIFIED: no official French rule on connecting generators found. Printed advice: never back-feed; qualified electrician and changeover switch (NF C 15-100 is the likely reference).",
+    "ref.radio_rules": "PMR446 licence-free 446.0-446.2 MHz, 500 mW (Arcep 2019-0300). CB 27 MHz licence-free: 40 channels, 4 W. Amateur needs certificate and call sign (ANFR). UNVERIFIED: ANFR position on Baofeng-type radios.",
+    "ref.knife_law": "Category D items (incl. aerosols up to 100 ml) cannot be carried without a legitimate reason; self-defence is not one (up to 1 year, EUR 15,000). UNVERIFIED: ordinary folding knives; sprays over 100 ml = category B (probable).",
+    "ref.outdoor_rules": "Prefectoral orders restrict fire use near forests; garden-waste burning banned (fine up to EUR 450, prefecture source). Camping needs landowner's agreement; banned on seashore, listed sites, within 200 m of drinking-water catchments.",
+    "ref.fishing_law": "UNVERIFIED: not researched. Printed text is general: fishing card (carte de pêche) from a local association for rivers and lakes, owner's permission, local close seasons and limits, no selling of rod-caught fish.",
+    "ref.shellfish": "UNVERIFIED: not researched. Printed text only tells readers to ask the mairie or ARS about closures; the monitoring body and any public biotoxin map still to be confirmed.",
+    "ref.trapping_law": "UNVERIFIED: not researched. Printed text gives no how-to and says trapping is restricted to trained, approved trappers and hunting needs a licence; confirm snare status and trapper approval.",
+    "ref.nuclear_policy": "18 EDF sites, 57 reactors, about 68% of electricity (2025). PPI zone 20 km; iodine free, take only when the préfet orders. 2024 campaign 0-10 km, no voucher. UNVERIFIED: 10-20 km voucher status; 0 800 96 00 20; foreign plants.",
+    "ref.hazards": "Floods (leading natural risk, about 17 million exposed); storms; heatwaves; forest fires; snow and ice; earthquakes (5 zones); industrial and nuclear sites; long power cuts.",
+    "ref.mapping": "IGN: TOP 25 1:25,000, TOP 75 1:75,000, TOP Tourisme 100 1:100,000; free Cartes IGN app (May 2024). UNVERIFIED: offline terms; Géoportail.",
+    "ref.heating": "Electricity 37%, mains gas 36%, wood 10.5%, fuel oil 9.6%, district heating 5.3%, LPG 1.5% (SDES, 2020). UNVERIFIED: official wording on gas boilers needing electricity.",
+    "ref.community": "Register of vulnerable people at the mairie (voluntary); réserves communales de sécurité civile (967 in Aug 2026); Croix-Rouge, Protection Civile, SNSM, jeveuxaider.gouv.fr.",
+    "v16.official_local": "France's <i>Tous responsables</i> guide (SGDSN, November 2025) asks households to be able to manage alone for 72 hours, with at least 6 litres of bottled water per person.",
+    "v16.latitude": "about 42-51°N",
+    "v16.rain_source": "{weather.service} 1991-2020 normals, rounded. Mountains and the Atlantic coast get more; the Mediterranean and the Paris basin get less.",
+    "v16.rain_example_place": "a house near Lyon, Rhône",
+    "v16.rain_example_mm": "863",
+    "v16.dry_spells": "Rain falls in every season in the north and west, but summers can bring weeks with little useful rain, and the south has a long dry summer. Size the tank to carry you through that, not through an average week.",
+    "v16.well_testing": "Test a private well for germs at least once a year, after flooding, and whenever the taste, smell or colour changes; test for chemicals every few years. {local.council_cap} and the ARS (regional health agency) can point you to an approved lab.",
+    "v16.main_heating": "Most homes heat with electricity or mains gas, so a long power cut usually means no heat, and many gas boilers need power to run (check your manual). Wood stoves keep working. Plan for both fuel and power.",
+    "v16.lpg_cyl": "13 kg",
+    "v16.lpg_rules": "French rules (arrêté of 23 February 2018): a butane bottle under 16 kg may be kept indoors, but only one unconnected bottle over 3 kg per room; propane bottles over 3 kg must stay outdoors. Keep them upright, never in a cellar or pit, and check with your insurer.",
+    "v16.petrol_limit": "30",
+    "v16.petrol_law": "France has no household petrol limit that we could confirm; keep to about 30 litres and ask your insurer (Volume 2, section 5)",
+    "v16.solar_jun": "5.0",
+    "v16.solar_dec": "0.7",
+    "v16.solar_winter": "At French latitudes ({v16.latitude}) a south-facing panel makes only about a seventh of its June output in December (a little more in the far south), and a run of grey days can bring it close to nothing.",
+    "v16.rx_rules": "Repeat medicines are usually handed out a month at a time. Ask your doctor about the longest repeat prescription allowed for you, and keep a copy of every prescription.",
+    "v16.vitamin_d": "Ask your doctor or pharmacist whether you need a vitamin D supplement over the winter, especially for older people, babies and children, and pregnant women.",
+    "v16.grow_intro": "Potatoes, cabbage, leeks, peas, beans, onions and salad leaves do well across most of France. Frost can come into April or May inland and later in the mountains; slugs and aphids are the main pests.",
+    "v16.seed_orgs": "Many libraries and gardening clubs run seed swaps (grainothèques), and seed from local growers suits your climate best.",
+    "v16.septic": "Many rural homes have a septic tank (fosse septique) rather than mains sewage. A gravity-fed tank keeps working in a power cut; one with a pump or a micro-station needs electricity. Find out which you have; your mairie or the SPANC can tell you.",
+    "v16.waste_burning": "Burning household rubbish is banned and gives off toxic smoke; burning garden waste is also generally banned (fine up to €450). Never burn plastic or nappies.",
+    "v16.money_help": "If income stops, contact your lender or landlord early, and your mairie's social centre (CCAS), which can advise on help with essential costs. Free, confidential budget advice is offered through a Point Conseil Budget: ask your CCAS or caisse d'allocations familiales (CAF).",
+    "v16.community_groups": "Sports clubs, comités des fêtes, parish groups, local associations and your mairie's réserve communale already link neighbours together. A long emergency is when that matters most.",
+    "v16.ref_official": "Tous responsables (SGDSN, 20 Nov 2025): 72 hours of autonomy; 6 L bottled water per person (no per-day figure); check the kit twice a year. Free PDF, not posted to households; French plus easy-read version.",
+    "v16.ref_rainfall": "Annual precipitation 1991-2020 attributed to Météo-France, via currentresults.com (secondary): Perpignan 578 ... Biarritz 1474 mm. UNVERIFIED against Météo-France climate sheets.",
+    "v16.ref_lpg": "Arrêté 23 Feb 2018: butane under 16 kg may be indoors, one unconnected bottle over 3 kg per room; propane over 3 kg outdoors. UNVERIFIED: 13 kg cylinder size; 'never in a cellar' as law.",
+    "v16.ref_rx": "UNVERIFIED: general rules not researched; monthly dispensing is general knowledge. Expired-prescription rule (service-public F33967, not re-fetched) is in ref.pharmacy_rules.",
+    "v16.ref_grid": "UNVERIFIED: not researched. No French rule on connecting solar or generators checked; printed advice is qualified electrician, tell the network operator, changeover switch, insurer paperwork.",
+    "v16.ref_well": "UNVERIFIED: no French national testing frequency found; printed text is general (germs yearly and after flooding, chemicals every few years). Mairie and ARS can point to an approved lab.",
+    "v16.ref_vitd": "UNVERIFIED: not researched. Printed text only advises asking a doctor or pharmacist; no dose or national scheme given.",
+    "v16.ref_money": "UNVERIFIED: not researched. Printed text names the mairie's CCAS and Point Conseil Budget (free budget advice) and the CAF; no phone numbers given."
+  },
+  "rows": {
+    "emergency_rows": [
+      [
+        "Service",
+        "Number",
+        "Use it for"
+      ],
+      [
+        "<b>Emergency services</b>",
+        "<b>{emergency.numbers}</b>",
+        "15 medical, 17 police, 18 fire; 114 SMS/video"
+      ],
+      [
+        "{power.op}",
+        "{power.number}",
+        "Power cuts, fallen lines (24/7). XX = département"
+      ],
+      [
+        "{gas.op}",
+        "{gas.number}",
+        "Smell of gas (24/7). Call from outside the house."
+      ],
+      [
+        "{water.op_long}",
+        "{water.number}",
+        "Water outages, burst mains (number on your bill)"
+      ],
+      [
+        "Duty pharmacy",
+        "32 37",
+        "Open pharmacy at night and Sundays (€0.35/min)"
+      ],
+      [
+        "Urgent doctor",
+        "15 (116 117 in some areas)",
+        "Medical advice, out-of-hours doctor"
+      ],
+      [
+        "Poison centre (any of 8)",
+        "{poisons.number}",
+        "Swallowed or touched something harmful (24/7)"
+      ],
+      [
+        "Suicide prevention",
+        "31 14",
+        "Anyone struggling to cope (24/7, free)"
+      ],
+      [
+        "Children in danger",
+        "119",
+        "Children and worried adults (24/7, free)"
+      ],
+      [
+        "{local.council_cap}",
+        "",
+        "Roads, flooding, local emergency centres"
+      ],
+      [
+        "{weather.service}",
+        "vigilance.meteofrance.fr",
+        "Weather warnings (vigilance)"
+      ]
+    ],
+    "household_card": [
+      [
+        "Service",
+        "Number"
+      ],
+      [
+        "{power.op}",
+        "{power.number}"
+      ],
+      [
+        "{gas.op}",
+        "{gas.number}"
+      ],
+      [
+        "{water.op_long}",
+        "{water.number}"
+      ],
+      [
+        "Poison centre (Paris)",
+        "{poisons.number}"
+      ],
+      [
+        "Duty pharmacy",
+        "32 37"
+      ],
+      [
+        "{local.council_cap}",
+        ""
+      ]
+    ],
+    "risk_matrix": [
+      [
+        "House fire",
+        0,
+        2
+      ],
+      [
+        "Flooding (near a river)",
+        1,
+        2
+      ],
+      [
+        "Long outage 1-2 weeks",
+        1,
+        2
+      ],
+      [
+        "Serious injury at home",
+        1,
+        2
+      ],
+      [
+        "Storm & power cut 1-3 days",
+        2,
+        1
+      ],
+      [
+        "Heatwave",
+        2,
+        1
+      ],
+      [
+        "Do-not-drink water notice",
+        1,
+        0
+      ],
+      [
+        "Flu / tummy bug at home",
+        2,
+        0
+      ]
+    ],
+    "warning_levels": [
+      [
+        "YELLOW",
+        "#D9A441",
+        "Be aware. Check the forecast, charge everything, fill water containers, bring in loose garden items."
+      ],
+      [
+        "ORANGE",
+        "#E07B39",
+        "Be prepared. Fill the bath, move the car away from trees, check on neighbours, plan to stay in, get cash, top up fuel."
+      ],
+      [
+        "RED",
+        "#B3261E",
+        "Take action. Stay indoors. Don't travel unless told it is safe. Follow the instructions of the authorities, the préfet and your mairie."
+      ]
+    ],
+    "shutoff_heating_rows": [
+      [
+        "Oil or LPG heating",
+        "Valve on the pipe from the tank or bottle",
+        "Check level before winter; theft risk"
+      ]
+    ],
+    "info_sources": [
+      [
+        "Source",
+        "What you get",
+        "How"
+      ],
+      [
+        "{radio.national} (FM)",
+        "National news, warnings, travel",
+        "Battery, wind-up or car radio"
+      ],
+      [
+        "Local radio: ici (ex-France Bleu)",
+        "Local roads, power, water, closures",
+        "FM; your local ici station"
+      ],
+      [
+        "{weather.service}",
+        "Weather warnings (vigilance)",
+        "vigilance.meteofrance.fr, app, radio"
+      ],
+      [
+        "{power.map}",
+        "Outage information for your address",
+        "{power.map_where}"
+      ],
+      [
+        "Water: {water.op}",
+        "Water outages and notices",
+        "Mairie notice; orobnat.sante.gouv.fr"
+      ],
+      [
+        "Vigicrues",
+        "River flood levels and alerts",
+        "vigicrues.gouv.fr, app"
+      ],
+      [
+        "{local.council_cap}",
+        "Flooding, roads, emergency rest centres",
+        "Website, social media, local radio"
+      ]
+    ],
+    "support_lines": [
+      [
+        "Service",
+        "Contact",
+        "For"
+      ],
+      [
+        "Suicide prevention",
+        "31 14 (24/7)",
+        "Anyone struggling to cope, and relatives"
+      ],
+      [
+        "Children in danger",
+        "119 (24/7)",
+        "Children and young people; worried adults"
+      ],
+      [
+        "Women victims of violence",
+        "39 19 (24/7)",
+        "Free and anonymous; not an emergency line"
+      ],
+      [
+        "School bullying",
+        "30 20",
+        "Mon-Fri 9am-8pm, Sat 9am-6pm"
+      ],
+      [
+        "Cyber-harassment",
+        "30 18",
+        "Daily 9am-11pm, free and anonymous"
+      ],
+      [
+        "Abuse of elderly or disabled",
+        "39 77",
+        "Free; weekdays and weekend daytime"
+      ],
+      [
+        "Emergency",
+        "{emergency.numbers}",
+        "If someone is in immediate danger"
+      ]
+    ],
+    "official_sources": [
+      [
+        "Source",
+        "For"
+      ],
+      [
+        "{radio.national} and ici local radio",
+        "Live updates in any national or local emergency"
+      ],
+      [
+        "Tous responsables (SGDSN guide)",
+        "Government preparedness guide and 72-hour kit; free PDF on ecologie.gouv.fr and sports.gouv.fr"
+      ],
+      [
+        "{weather.service} (vigilance)",
+        "Weather warnings"
+      ],
+      [
+        "Géorisques (georisques.gouv.fr)",
+        "Your natural and technological risks, by address"
+      ],
+      [
+        "Nuclear safety authority (ASN/ASNR)",
+        "Information on nuclear sites and incidents"
+      ],
+      [
+        "Santé.fr and the ARS",
+        "Duty pharmacies, health advice, tap-water quality"
+      ],
+      [
+        "{local.council_cap}",
+        "Roads, flooding, emergency centres, vulnerable-persons register"
+      ],
+      [
+        "Mobile phone alerts",
+        "FR-Alert (cell broadcast since June 2022): no app or sign-up needed"
+      ]
+    ],
+    "v16.rainfall": [
+      [
+        "Weather station",
+        "Rain a year (mm)"
+      ],
+      [
+        "Perpignan (Mediterranean)",
+        "578"
+      ],
+      [
+        "Paris (Île-de-France)",
+        "634"
+      ],
+      [
+        "Strasbourg (Alsace)",
+        "636"
+      ],
+      [
+        "Nantes (Loire)",
+        "820"
+      ],
+      [
+        "Lyon (Rhône)",
+        "863"
+      ],
+      [
+        "Bordeaux (Gironde)",
+        "925"
+      ],
+      [
+        "Brest (Brittany)",
+        "1230"
+      ],
+      [
+        "Biarritz (Basque coast)",
+        "1474"
+      ]
+    ],
+    "v16.grow_calendar": [
+      [
+        "Crop",
+        "Sow or plant",
+        "Harvest"
+      ],
+      [
+        "Salad leaves",
+        "3-9",
+        "4-10"
+      ],
+      [
+        "Radishes",
+        "3-9",
+        "4-10"
+      ],
+      [
+        "Peas",
+        "3-6",
+        "6-9"
+      ],
+      [
+        "Early potatoes",
+        "3-4",
+        "6-9"
+      ],
+      [
+        "Maincrop potatoes",
+        "4-5",
+        "9-10"
+      ],
+      [
+        "Onions (sets)",
+        "3-4",
+        "7-8"
+      ],
+      [
+        "Carrots",
+        "4-7",
+        "7-11"
+      ],
+      [
+        "Chard",
+        "4-7",
+        "7-2"
+      ],
+      [
+        "Kale",
+        "3-6",
+        "8-4"
+      ],
+      [
+        "Leeks",
+        "3-4",
+        "9-3"
+      ],
+      [
+        "Parsley, chives",
+        "3-6",
+        "5-11"
+      ]
+    ]
+  },
+  "blocks": {
+    "v00.training": [
+      [
+        "callout",
+        "Training worth doing",
+        [
+          "A first-aid course: ask for PSC1 from the Croix-Rouge française, Protection Civile or your mairie.",
+          "A CPR and defibrillator session: the same bodies run short courses.",
+          "Join a citizen-responder app (SAUV Life, Staying Alive) where local services use one."
+        ],
+        "info"
+      ]
+    ],
+    "v02.fuel_storage": [
+      [
+        "h2",
+        "Storing fuel legally and safely"
+      ],
+      [
+        "table",
+        [
+          [
+            "Fuel",
+            "What the rules allow at home",
+            "How to keep it"
+          ],
+          [
+            "Petrol for engines (generator, mower, car)",
+            "We found no national household maximum. Local rules, your lease or co-ownership rules and your insurer may set limits, so ask them.",
+            "Sealed approved cans in a ventilated outbuilding, away from the boiler, water heater and anything that sparks. Never in a cellar. Untreated petrol goes stale in about 6 months."
+          ],
+          [
+            "Diesel and heating oil (fioul)",
+            "Portable containers up to 50 litres each and under 120 litres per floor. Not in attics, on balconies or in shared parts of a building.",
+            "Each container in a sealed catch tray, at least 1 m from flames, flues and hot appliances. Keep an oil tank above a quarter full in winter (Volume 4)."
+          ],
+          [
+            "Gas bottles and cartridges",
+            "Butane under 16 kg may be kept indoors: one unconnected bottle over 3 kg per room. Propane over 3 kg must be outdoors.",
+            "Upright, closed even when empty, out of the sun, never in a cellar. Keep the number modest."
+          ]
+        ],
+        [
+          0.2,
+          0.38,
+          0.42
+        ]
+      ],
+      [
+        "small",
+        "Diesel and heating oil: arrêté of 1 July 2004. Gas bottles: arrêté of 23 February 2018. Petrol is not covered by either, so check with your insurer and your mairie before storing more than a jerrycan or two."
+      ]
+    ],
+    "v03.water_notices": [
+      [
+        "h2",
+        "Water notices from {water.op}"
+      ],
+      [
+        "table",
+        [
+          [
+            "Notice",
+            "What it means",
+            "What to do"
+          ],
+          [
+            "<b>Boil before drinking</b>",
+            "Water may contain germs",
+            "Boil before drinking, brushing teeth, making ice or preparing food. Fine for washing and flushing."
+          ],
+          [
+            "<b>Do not drink</b> (ne pas consommer)",
+            "Not safe to drink or cook with",
+            "Use bottled water for drinking and food. Follow the notice's advice on washing."
+          ],
+          [
+            "<b>Water-use restriction</b>",
+            "Drought: limits on watering, car washing and pools",
+            "Follow your prefecture's order (vigieau.gouv.fr)."
+          ]
+        ],
+        [
+          0.22,
+          0.3,
+          0.48
+        ]
+      ],
+      [
+        "small",
+        "Notices are local, so wording varies. Look for them at your mairie, on local radio and in messages from your water operator."
+      ]
+    ],
+    "v04.heating_system": [
+      [
+        "h2",
+        "Gas boilers (and oil boilers)"
+      ],
+      [
+        "h3",
+        "Boiler stopped and showing a fault"
+      ],
+      [
+        "steps",
+        [
+          "Check the obvious: is the timer on, the thermostat turned up, and is there power? Most boilers need mains electricity, so a power cut usually stops them.",
+          "Look at the pressure gauge. Most boilers need about 1-1.5 bar when cold, and may shut down if it is lower (check your manual).",
+          "Press the reset button <b>once</b>. The boiler should try to restart within a minute.",
+          "If it shuts down again, wait 15 minutes and try <b>one</b> more time. If it still won't run, stop and call a qualified heating engineer (chauffagiste). Don't open the casing yourself."
+        ]
+      ],
+      [
+        "h3",
+        "Boiler stops in freezing weather"
+      ],
+      [
+        "p",
+        "A common cause is a frozen condensate pipe: the plastic drain pipe from the bottom of a condensing boiler, often running outside. Pour warm (not boiling) water over the frozen section, then press reset once. If the boiler still won't restart, or you can't reach the pipe safely, call your engineer."
+      ],
+      [
+        "p",
+        "Cold radiators or weak heating? Bleeding the radiators and checking the pressure are covered earlier in this section."
+      ],
+      [
+        "callout",
+        "If you use oil or LPG",
+        [
+          "Never let the tank fall below a quarter. Order before a cold spell; delivery waits can stretch to a week or two in winter.",
+          "Don't keep pressing reset on an oil boiler: repeated resets pump unburnt oil into the boiler. After running dry, the fuel line may need bleeding by an engineer.",
+          "Have the boiler serviced every year, and fit a lock to the tank cap."
+        ],
+        "tip"
+      ]
+    ],
+    "v09.radio_rules": [
+      [
+        "callout",
+        "Baofeng-type radios: what the rules say",
+        [
+          "Radios like the Baofeng UV-5R or UV-16 are amateur (ham) radios. They can tune 446 MHz, but that doesn't make them licence-free.",
+          "PMR446 is licence-free only in 446.0-446.2 MHz at no more than 0.5 W, with equipment that meets the EU rules. A Baofeng's power and removable aerial usually don't fit, so transmitting on PMR446 with one is outside the licence-free conditions.",
+          "Transmitting on amateur bands needs an amateur operator certificate (an exam) and a call sign. Local radio clubs help beginners.",
+          "CB radio (27 MHz) is licence-free: 40 channels, up to 4 W, no declaration or fee.",
+          "Listening is fine. Use your Baofeng to monitor PMR446, marine and amateur channels."
+        ],
+        "warn"
+      ]
+    ],
+    "v12.fire_law": [
+      [
+        "callout",
+        "Fire safety & the law",
+        [
+          "Only light fires where it's allowed and safe: a fire pit in your own garden, or a proper fireplace or stove. Near forests, prefectoral orders can ban fires in summer: ask your mairie.",
+          "Clear a 2 m circle, keep water nearby, never leave it, and put it out completely: drown, stir, drown again.",
+          "Burning garden waste is generally banned (fine up to €450)."
+        ],
+        "warn"
+      ]
+    ],
+    "v12.fish_law": [
+      [
+        "callout",
+        "Licences and rules in France",
+        [
+          "<b>Rivers, lakes and canals</b>: you generally need a fishing card (carte de pêche) from a local fishing association, and the card alone doesn't give you the right to fish a private water. Check the rules for your water first.",
+          "<b>Permission and local rules</b>: many waters belong to someone or to an angling club, so ask for permission. Close seasons, minimum sizes, daily limits and catch-and-release rules apply on many waters.",
+          "<b>Sea angling from the shore</b>: rules vary by place and species, and some fish have size and daily limits. Ask at the mairie or a local tackle shop before you fish.",
+          "Check with your local fishing federation (fédération de pêche) for the current rules. Selling rod-caught fish is not allowed."
+        ],
+        "warn"
+      ]
+    ],
+    "v12.trap_law": [
+      [
+        "callout",
+        "Traps and snares: the law in France",
+        [
+          "Trapping and hunting wild animals are tightly regulated in France. Setting traps is generally restricted to trained, approved trappers, and hunting needs a hunting licence (permis de chasser) and the landowner's right to hunt.",
+          "Home-made snares, leg-hold and glue traps are dangerous to pets, children and protected animals, and using them can bring prosecution. Ask your local hunting federation (fédération de chasse) what applies.",
+          "This book gives no snaring how-to. The lawful routes to wild game are licensed hunting or buying from a registered dealer."
+        ],
+        "warn"
+      ]
+    ],
+    "v15.nuclear": [
+      [
+        "h1",
+        "1. Nuclear power plants in France"
+      ],
+      [
+        "side",
+        "hz-radio",
+        [
+          [
+            "p",
+            "France has 18 nuclear power sites with 57 reactors, which make about two thirds of its electricity. An accident is very unlikely, and each site has an emergency plan run by the préfet (the PPI)."
+          ],
+          [
+            "p",
+            "The planning zone around each site is 20 km. Stable iodine tablets are free to people living in the zone, through partner pharmacies (find them on Santé.fr). Check your address on georisques.gouv.fr. Take the tablets <b>only when the préfet orders it</b>."
+          ]
+        ],
+        0.3
+      ],
+      [
+        "table",
+        [
+          [
+            "What to do",
+            "Why"
+          ],
+          [
+            "Go indoors, close doors, windows and vents, switch off ventilation",
+            "Sheltering is the first and main protection"
+          ],
+          [
+            "Follow {radio.national}, local radio and FR-Alert",
+            "The préfet tells you whether to stay in, take iodine or leave"
+          ],
+          [
+            "Take iodine only when told, at the dose on the leaflet",
+            "It protects the thyroid only if taken at the right time"
+          ],
+          [
+            "Don't fetch children from school; avoid phone calls",
+            "Schools have their own plans, and phone lines are needed for emergencies"
+          ]
+        ],
+        [
+          0.45,
+          0.55
+        ]
+      ]
+    ],
+    "v16.grid_rules": [
+      [
+        "callout",
+        "Connecting to the house wiring",
+        [
+          "A plug-in power station with its own panels needs no permission or electrician. Anything wired into the house does.",
+          "Panels and batteries wired into the house should be fitted by {trades.electrician}. Tell {power.op} before you connect; ask your installer what applies to your system size.",
+          "Most grid-tied solar systems switch off in a power cut to protect line crews. Backup during a cut needs a system designed for it, with a changeover switch that cuts the house off from the network.",
+          "Ask for the installer's certificate and sign-off, and give a copy to your insurer."
+        ],
+        "warn"
+      ]
+    ]
+  },
+  "extras": {
+    "back.after_numbers": [
+      [
+        "small",
+        "Poison centres (24/7, call any): Paris 01 40 05 48 48; Angers 02 41 48 21 21; Bordeaux 05 56 96 40 80; Lille 0 800 59 59 59; Lyon 04 72 11 69 11; Marseille 04 91 75 25 25; Nancy 03 83 22 50 50; Toulouse 05 61 77 74 47. 116 117 (out-of-hours GP) runs in some areas only. Corsica and local distributors have other power numbers."
+      ]
+    ],
+    "v00.after_risks": [
+      [
+        "small",
+        "Forest fire danger by département is published daily in summer (Météo des forêts). Check your commune's flood, earthquake (five zones) and industrial risks at georisques.gouv.fr."
+      ]
+    ],
+    "v10.after_adult": [
+      [
+        "small",
+        "Knives and sprays: in France you can't carry a category D item (including pepper or tear-gas spray up to 100 ml) outside your home or in your car without a legitimate reason, and self-defence doesn't count. Keep knives and sprays out of bags you carry in public."
+      ]
+    ],
+    "v12.after_foraging": [
+      [
+        "small",
+        "Picking rules: ask the landowner, never pick protected plants, and take only small amounts for your own use. Local limits can apply, so ask your mairie."
+      ]
+    ]
+  }
+}

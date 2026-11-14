@@ -1,0 +1,831 @@
+{
+ "meta": {
+  "code": "de",
+  "name": "Germany",
+  "name_the": "Germany",
+  "adjective": "German",
+  "nations": [],
+  "language_note": "English is the handbook language. German is the official language and most services answer in German; the federal guide also exists in English.",
+  "checked": "November 2026",
+  "currency": {
+   "code": "EUR",
+   "single": "€{n}",
+   "range": "€{lo}-{hi}",
+   "thousands": ",",
+   "per_eur": 1
+  }
+ },
+ "strings": {
+  "emergency.numbers": "112 or 110",
+  "emergency.slash": "112 / 110",
+  "emergency.short": "112",
+  "emergency.icon": "112",
+  "emergency.card_sub": "Any phone, any network, free",
+  "power.op": "your network operator",
+  "power.op_short": "your operator",
+  "power.number": "its fault number",
+  "power.map": "your operator's outage map",
+  "power.map_where": "operator's website or app",
+  "gas.op": "your gas network operator",
+  "gas.number": "its fault line",
+  "water.op": "your water supplier",
+  "water.op_long": "your water supplier",
+  "water.number": "",
+  "water.url": "your supplier's site",
+  "poisons.name": "regional poison centre",
+  "poisons.number": "(area) 19240",
+  "poisons.hours": "24/7",
+  "crisis.line": "Crisis line 0800 111 0 111",
+  "police.name": "the police",
+  "weather.service": "Deutscher Wetterdienst",
+  "radio.national": "ARD regional radio",
+  "local.council": "your local council",
+  "local.council_cap": "Your local council",
+  "local.council_poss": "your council's",
+  "local.other_area": "another state",
+  "local.recycling": "a household recycling centre",
+  "trades.electrician": "a qualified electrician (Elektrofachkraft)",
+  "health.gp": "family doctor",
+  "health.ooh_doctor": "116 117 on-call doctor",
+  "health.ooh_service": "116 117 on-call service",
+  "address.code": "Full address",
+  "id.number_doc": "ID and insurance numbers",
+  "shop.name": "Lidl",
+  "currency.few": "a few euro",
+  "currency.coin_ref": "a €2 coin",
+  "brand.ors": "Elotrans",
+  "brand.antiseptic": "Octenisept, Betaisodona",
+  "brand.milk_powder": "Glücksklee",
+  "brand.stock_cube": "Maggi / Knorr",
+  "brand.gravy": "instant brown gravy powder",
+  "back.numbers_note": "Numbers checked November 2026. Write in {local.council}'s number above, and your local numbers (family doctor, pharmacy, vet, neighbours) in Volume 0. Länder differ: see below.",
+  "v00.cover_risks": "Germany's most likely emergencies, ranked",
+  "v00.season_label": "Every October",
+  "v00.season_text": "Winter-ready: heating fuel stocked, gutters cleared, outdoor taps drained, chimney swept, grit/salt in, car winter kit in. Test smoke and CO alarms.",
+  "v00.three_things_warmth": "<b>Warmth and light.</b> German emergencies are mostly storms, floods and power cuts. Plan for a week without power (Vols 2, 4).",
+  "v00.likely_title": "What's actually likely in Germany",
+  "v00.likely_text": "Prepare for the emergencies you're most likely to face, not the dramatic ones. Storms, heavy rain and floods are the usual causes of trouble. In July 2021 floods in the Ahr valley and western Germany cut power, water and phones for days. Long power cuts are the single most useful thing to plan for.",
+  "v00.risk_caption": "Figure 1. A rough guide for a typical household. Move the dots for your own situation (e.g. near a river, flooding moves up; on a private well, a power cut also means no water).",
+  "v00.warnings_intro": "{weather.service} (DWD) issues <b>Yellow</b>, <b>Orange</b> and <b>Red</b> weather warnings, plus a top extreme level. Treat them as triggers:",
+  "v02.intro": "Storms are a common cause of local power cuts in Germany. You often get a day or two of warning from {weather.service}, which is enough time to do everything on this page.",
+  "v02.warning_heading": "When a Yellow or Orange warning is issued",
+  "v02.priority_register": "No national priority list is known: ask your network operator, and plan with your care provider for equipment.",
+  "v02.radio_bullet": "Keep a wind-up or battery FM/DAB radio. {radio.national} and local radio give outage and road updates.",
+  "v02.high_draw": "Kettles, heaters, ovens and instant water heaters use far too much. Use stored hot drinks (flasks).",
+  "v02.solar_note": "Rough German yields, panel facing south and angled to the sun. Cloud cuts output a lot.",
+  "v02.generator_backfeed": "Never plug a generator into a wall socket or wire it to the fuse board. It can send power back down the lines to the crews. To power house circuits, have a qualified electrician fit a changeover switch.",
+  "v02.gas_smell": "A smell of gas (rotten eggs) is different: leave, then call {gas.op} on {gas.number} (112 if in danger).",
+  "v03.rural_title": "Why this matters more in the countryside",
+  "v03.rural_text": "If your home is on a private well, or in a tall building with an electric booster pump, a power cut can also be a water cut. Store water as if your taps will fail whenever the power does.",
+  "v03.rain_butt": "Fit a water butt to a downpipe with a diverter kit (€30-80). A 200 L butt can fill within a few rainy days.",
+  "v03.still_yield": "in German weather expect a few hundred millilitres a day at best.",
+  "v03.cylinder_off": "Turn off the water heater and boiler first.",
+  "v03.attic_tank": "The hot-water tank, if you have one (treat before drinking).",
+  "v04.cover_heating": "Radiators, gas and oil boilers, stoves and a proper fire",
+  "v04.solid_fuel_rules": "Burn only dry, seasoned wood in a stove: wet wood smokes, clogs the chimney and wastes heat. Check it with a cheap moisture meter; ask your chimney sweep.",
+  "v04.house_cools": "Without heating, a typical house cools towards 10-12°C within a day or two in a cold spell; newer, well-insulated homes hold heat longer. Heat people rather than the whole house.",
+  "firstaid.course_orgs": "German Red Cross (DRK), Johanniter, Malteser, ASB, or a local DLRG group",
+  "v05.aed_where": "Find your nearest AEDs now: public buildings, stations, shops and pharmacies may have one.",
+  "v05.antibiotic_creams": "Antibiotic creams are generally prescription-only. For wounds that look infected, see a pharmacist or family doctor.",
+  "v06.doctor_today": "Your family doctor, the 116 117 service, or urgent care. Problems that are getting worse, very painful, or in babies, the elderly and people with long-term illness.",
+  "v06.uti_help": "Burning or frequent passing of urine: family doctor (or 116 117)",
+  "v06.emergency_supply": "If you run low in an emergency, ask a pharmacy: since July 2026 a pharmacist can sometimes supply one pack of a long-term medicine you've been prescribed, at your own cost.",
+  "v07.flood_warning": "Sign up for NINA and {weather.service} alerts. Know your flood risk (hochwasserzentralen.de).",
+  "v07.snow_fuel": "With oil or pellets, keep the store above a third in winter; deliveries can stop.",
+  "v07.water_also_know": "The water heater's valve; how to drain the system",
+  "v07.water_off_card": "Close the main stopcock fully. If water's coming through a ceiling, switch off power to that room.",
+  "v07.drain_down_card": "Open all cold taps and flush toilets to empty the pipes. Turn off the boiler and water heater.",
+  "v08.community_title": "Know your neighbours",
+  "v08.community_text": "Ask your local authority about emergency contact points.",
+  "v08.report_text": "Suspicious activity: your local police station's normal number. Crime in progress: call 110.",
+  "v08.keysafe_std": "independently certified",
+  "v09.ladder_radio": "A battery or wind-up radio: {radio.national} and local radio carry official updates.",
+  "v09.alerts_note": "Germany sends emergency alerts to phones by Cell Broadcast (no app needed), plus apps such as NINA and KATWARN. Keep a radio too: {radio.national} and local radio carry official announcements.",
+  "v09.mesh_region": "Set the region to <b>EU_868</b> (used across Europe).",
+  "v10.cash_notes": "Mostly €5, €10 and €20 notes plus coins: nobody can change a €50 in an emergency.",
+  "v11.store_where": "Cool, dry and dark: a pantry, a cool cupboard, a dry cellar room. Not a damp shed or a hot attic.",
+  "v11.heating_fuel": "Oil tank above a quarter, or a few bags of pellets or seasoned logs",
+  "v12.sun_by_day": "By day in Germany: the sun rises roughly east, is due south around 12.15 pm in winter (1.15 pm in summer time), and sets roughly west.",
+  "maps.paper_long": "Your state survey office's 1:25,000 or 1:50,000 maps",
+  "maps.paper_short": "State survey 1:25,000 / 1:50,000 maps",
+  "v12.foraging": "Only eat a wild plant or mushroom if you're completely sure what it is. Poisonous plants look like edible ones (wild garlic can be mistaken for lily of the valley or autumn crocus). Easy, well-known options are blackberries and young nettle tops (cooked, picked with gloves). Leave mushrooms to experts. Take only small amounts, never protected plants.",
+  "v12.shellfish_check": "Before gathering, ask the coastal Land's food-safety or fisheries authority whether that stretch of coast is closed to shellfish gathering.",
+  "v12.game_risk": "Tularaemia ('rabbit fever') can occur in hares and rabbits in parts of Germany, and wild game can also carry other infections, fleas and worms. Wear gloves and cook meat right through.",
+  "v13.kids_cards": "Card games (Mau-Mau, Quartett, rummy)",
+  "v13.adult_cards": "Card games: Skat, Doppelkopf, rummy, poker.",
+  "v14.maps_backup": "Your Land, Germany, and anywhere you might travel (Section 3)",
+  "v14.maps_download": "Download your Land (or all Germany) in Organic Maps, plus anywhere you travel.",
+  "v15.cover_nuclear": "A radiation incident abroad, and what Germany's plan says",
+  "v15.intro": "Most emergencies in Germany are storms, floods and power cuts (Volumes 2-4). This volume covers the less likely ones calmly and briefly, so you know where to look and what official advice to expect.",
+  "v15.heat_intro": "Many German homes have no air conditioning, so they can get uncomfortably hot in a heatwave. Older people, babies and people with heart or lung conditions feel it most.",
+  "v15.fuel_check": "Fuel: heating oil or pellets, logs or briquettes, gas cartridges",
+  "v15.cut_off_help": "If someone needs medical help and roads are closed, call {emergency.short}: the fire brigade, aid organisations and THW have vehicles for these conditions.",
+  "v01.potatoes": "Adretta Potatoes",
+  "ref.language": "German (the federal BBK guide is also published in English and seven other languages). Services answer in German.",
+  "ref.address_system": "No address code: give the full address (street, number, town) when calling 112; it routes to the local control room. AML sends a mobile caller's position on 112. UNVERIFIED: AML for 110 by Land; what3words use.",
+  "ref.emergency_numbers": "112 fire, ambulance and rescue; 110 police (free, any phone). Mountain rescue via 112. Sea rescue: DGzRS MRCC Bremen +49 421 53 68 70, VHF 16. UNVERIFIED: 19222 national validity; DGzRS short number 124 124.",
+  "ref.emergency_text": "nora app (text chat, location, silent emergency call; one-time SMS registration); emergency fax; Tess relay. UNVERIFIED: nora in Berlin; emergency SMS and fax numbers outside Baden-Württemberg.",
+  "ref.health_line": "116 117 on-call doctor (24/7, practice finder, app); emergency pharmacy 0800 00 22833 (free), 22833 mobile. UNVERIFIED: 116 117 free of charge (KBV page states no cost); EUR 2.50 night fee.",
+  "ref.poisons": "Regional centres, mostly (area code) 19240, 24 h: Berlin 030, Bonn 0228, Freiburg 0761, Göttingen 0551, Mainz 06131, München 089; Erfurt 0361 730730. UNVERIFIED: Länder served by Bonn, Freiburg, München; 24 h Erfurt, Mainz.",
+  "ref.crisis_lines": "TelefonSeelsorge 0800 111 0 111 / 0800 111 0 222 (24/7); Nummer gegen Kummer 116 111; Elterntelefon 0800 111 0 550. UNVERIFIED: TelefonSeelsorge 116 123 (not on the federal page); no text line recorded.",
+  "ref.child_line": "Nummer gegen Kummer Kinder- und Jugendtelefon 116 111 (Mon-Sat 14:00-20:00); Medizinische Kinderschutzhotline 0800 19 210 00 (24 h).",
+  "ref.power": "No national number: 800+ network operators. Report to the network operator, not the supplier; find it on the bill, meter cabinet or vnbdigital.de. UNVERIFIED: major operators' fault numbers; any priority register.",
+  "ref.gas": "No national number: call your gas network operator's 24 h fault line; 112 if immediate danger. UNVERIFIED as a national rule (no official statement found).",
+  "ref.water": "Local supplier, no national number. Boil-water orders (Abkochanordnung) are issued and lifted by the local Gesundheitsamt.",
+  "ref.weather": "Deutscher Wetterdienst (dwd.de, WarnWetter app): yellow, orange, red and an extreme top level. UNVERIFIED: official level names and the level-4 colour (violet or dark red).",
+  "ref.public_alerts": "Cell Broadcast since 23 Feb 2023 (no app); MoWaS feeds NINA, KATWARN, radio, TV and sirens. National warning day: second Thursday of September (next 9 Sep 2027).",
+  "ref.broadcaster": "ARD regional broadcasters (BR, hr, MDR, NDR, Radio Bremen, rbb, SR, SWR, WDR), ZDF, Deutschlandradio. UNVERIFIED: regional station names and frequencies.",
+  "ref.booklet_title": "Vorsorgen für Krisen und Katastrophen",
+  "ref.booklet_url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Ratgeber-Checkliste/ratgeber-checkliste_node.html",
+  "ref.booklet_pdf": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/Fremdsprachen/ratgeber-englisch_download.pdf?__blob=publicationFile&v=8",
+  "ref.civil_protection": "BBK and THW (federal); Katastrophenschutz is a Länder and municipal task (fire brigades, ASB, DLRG, DRK, JUH, MHD).",
+  "ref.firstaid_orgs": "German Red Cross (DRK), Johanniter (JUH), Malteser (MHD), ASB, DLRG. UNVERIFIED: course offers not checked individually.",
+  "ref.aed_apps": "Regional first-responder apps (Mobile Retter, Corhelper, Katretter, Region der Lebensretter). UNVERIFIED: no national AED registry confirmed.",
+  "ref.pharmacy_rules": "Since 2 Jul 2026 s.48a AMG: pharmacist may supply one smallest pack of a long-term medicine, self-pay, with exclusions. UNVERIFIED: final EUR 5 fee; antibiotic creams assumed prescription-only.",
+  "ref.fuel_storage_law": "Garage rules are Land law. Bavaria GaStellV s.17: small garage (up to 100 m2) 20 L petrol, 200 L diesel in closed break-proof containers; cellar 20 L (fire brigade, TRGS 510). UNVERIFIED: other Länder; LPG in flats and garages.",
+  "ref.generator_rules": "UNVERIFIED: no official German source for back-feed or changeover-switch rules; printed advice is standard practice (qualified electrician, changeover switch). BBK brochure has no generator advice.",
+  "ref.radio_rules": "PMR446 446.0-446.2 MHz licence-free (Vfg. 91/2025); Freenet 149 MHz (Vfg. 45/2025); CB 27 MHz (Vfg. 21/2021); amateur needs a BNetzA exam. UNVERIFIED: PMR446 0.5 W figure; any BNetzA statement naming Baofeng.",
+  "ref.knife_law": "s.42a WaffG: no carrying one-hand-lockable knives or fixed blades over 12 cm in public without legitimate interest unless in a closed container; also s.42 (4a), s.42b, Länder zones. UNVERIFIED: spray rules, pocket knives under s.42b.",
+  "ref.outdoor_rules": "Small-quantity foraging for own use allowed (s.39 BNatSchG). Camping is Land law. Fires near forest restricted (100 m, Hessen); smoking in forests banned (all year in Hessen). UNVERIFIED: other Länder.",
+  "ref.fishing_law": "UNVERIFIED: not researched in de.md. Printed softly: most Länder need a Fischereischein plus owner or club permit; sea angling rules differ by coastal Land; Land fisheries law sets seasons and limits.",
+  "ref.shellfish": "UNVERIFIED: no German monitoring body or public map recorded. Printed: ask the coastal Land's food-safety or fisheries authority. Cooking does not destroy DSP/PSP toxins (general knowledge).",
+  "ref.trapping_law": "Bundesjagdgesetz s.19(1) nos. 8-9 (gesetze-im-internet.de): snares of any kind and devices that neither catch unhurt nor kill at once are banned. UNVERIFIED: penalties, Land variations, poaching offence.",
+  "ref.nuclear_policy": "No operating plants (last shut 15 Apr 2023). Iodine stock about 189.5 million tablets: under 45 within about 100 km, under 18 and pregnant women nationwide; take only when told. UNVERIFIED: foreign plant counts; Aachen vouchers.",
+  "ref.hazards": "Floods and heavy rain; storms; power cuts; heat; wildfire; hazardous substances; explosions. UNVERIFIED: no official national ranking found.",
+  "ref.mapping": "Official mapping is a Land task (state survey offices; Bavaria ATK25, UK50, ATK100); federal BKG coordinates. UNVERIFIED: other Länder series; official offline map app.",
+  "ref.heating": "Gas and oil heat about 73% of dwellings (BDEW 2026); heat pumps or district heating serve 77% of new dwellings; stoves common. UNVERIFIED: stock shares by fuel.",
+  "ref.community": "Katastrophenschutz-Leuchttürme (contact points opened in emergencies, e.g. Berlin); volunteer fire brigades, THW, aid organisations. UNVERIFIED: no official neighbour-check scheme.",
+  "v16.official_local": "The BBK guide <i>Vorsorgen für Krisen und Katastrophen</i> (2nd edition, 11/2025) asks households to be able to look after themselves for 10 days (3 days already helps), with 2 litres of water per person a day.",
+  "v16.latitude": "about 47-55°N",
+  "v16.rain_source": "Rounded long-term averages based on {weather.service} data. The Alps and hills get far more; the east gets least.",
+  "v16.rain_example_place": "a house near Munich, Bavaria",
+  "v16.rain_example_mm": "950",
+  "v16.dry_spells": "Rain falls all year, but summer can bring dry spells of several weeks. Size the tank to carry you through that, not through an average week.",
+  "v16.well_testing": "Owners of private wells are responsible for their water. Ask the health office (Gesundheitsamt) what applies to you, and have the water tested at an accredited lab at least once a year, after flooding, and if the taste, smell or colour changes. {local.council} can point you to a lab.",
+  "v16.main_heating": "Most homes heat with gas or oil (about three in four). Both kinds of boiler need electricity for pumps and controls, so a long power cut needs a plan for both fuel and power (Volume 2).",
+  "v16.lpg_cyl": "11 kg",
+  "v16.lpg_rules": "Rules differ by Land and building, so check with your landlord or insurer. Keep cylinders upright with the valve on top, outdoors or in a ventilated store, and never in a cellar or below ground (fire brigade guidance bars them from cellar rooms). Two or three cylinders is a sensible ceiling.",
+  "v16.petrol_limit": "20",
+  "v16.petrol_law": "Rules differ by Land, but about 20 litres of petrol in approved cans is the usual household ceiling (Volume 2, section 5)",
+  "v16.solar_jun": "5.0",
+  "v16.solar_dec": "0.6",
+  "v16.solar_winter": "At German latitudes ({v16.latitude}) a south-facing panel makes roughly a tenth of its June output in December, and a run of grey days can bring it close to nothing.",
+  "v16.rx_rules": "Prescriptions are valid for a limited time (often weeks, not months), so ask your doctor about repeat prescriptions before you run low.",
+  "v16.vitamin_d": "The German Nutrition Society (DGE) puts the intake at 20 µg (micrograms) of vitamin D a day when skin makes none, as in a winter spent indoors. Ask your doctor or pharmacist whether you need a supplement.",
+  "v16.grow_intro": "Germany's climate suits potatoes, kale, cabbage, leeks, carrots, peas, beans, onions and salad leaves. Frost can come into May in colder regions, and slugs are the main pest.",
+  "v16.seed_orgs": "Seed-saving groups such as the VEN (Verein zur Erhaltung der Nutzpflanzenvielfalt) and Dreschflegel sell and swap seed suited to local conditions.",
+  "v16.septic": "Most German homes are on the public sewer, but pumping stations need power, so drains can back up in a long outage: follow local notices. A home with its own small treatment plant should check whether it needs electricity.",
+  "v16.waste_burning": "Burning household rubbish is not allowed in Germany and gives off toxic smoke. Never burn plastic, packaging or nappies.",
+  "v16.money_help": "If income stops, contact your landlord or lender early. Free debt advice (Schuldnerberatung) is offered by welfare organisations and local authorities, and the Jobcenter or social office (Sozialamt) can help with essential costs. Ask {local.council} where to go.",
+  "v16.community_groups": "Volunteer fire brigades, sports clubs, churches, neighbourhood groups and local aid-organisation branches (DRK, THW) already link neighbours together. A long emergency is when that matters most.",
+  "v16.ref_official": "BBK 'Vorsorgen für Krisen und Katastrophen' (2nd ed. 11/2025): be able to look after yourself for 10 days (3 days already helps); 2 L water per person per day, 0.5 L of it for cooking.",
+  "v16.ref_rainfall": "UNVERIFIED: rounded annual totals from memory of DWD 1991-2020 normals, not opened: Magdeburg 500, Berlin 570, Frankfurt 640, Hamburg 780, Köln 800, München 950, Oberstdorf 1600. Check against DWD before print.",
+  "v16.ref_lpg": "UNVERIFIED: no household cylinder limit found; 11 kg size not checked. A fire-brigade leaflet (Görlitz) bars gas cylinders from cellar rooms; printed advice is standard practice.",
+  "v16.ref_rx": "UNVERIFIED: prescription validity not researched. Emergency supply: see ref.pharmacy_rules (s.48a AMG, one pack, self-pay, since 2 Jul 2026).",
+  "v16.ref_grid": "Plug-in solar: register in the Marktstammdatenregister, inverter up to 800 W, modules up to 2,000 Wp (Augsburg info sheet). UNVERIFIED: who may install; wired systems and operator notification; changeover switch.",
+  "v16.ref_well": "UNVERIFIED: no German source read. Printed advice: test at an accredited lab at least yearly and after flooding; ask the Gesundheitsamt.",
+  "v16.ref_vitd": "UNVERIFIED: DGE 20 µg a day when skin makes none (from search results, not opened). No general supplement advice printed.",
+  "v16.ref_money": "UNVERIFIED: no source read. Printed as generic: Schuldnerberatung, Jobcenter, Sozialamt.",
+  "home.fuel_shutoff": "Gas/oil shut-off",
+  "home.fuel_shutoff_short": "Fuel shut-off"
+ },
+ "rows": {
+  "emergency_rows": [
+   [
+    "Service",
+    "Number",
+    "Use it for"
+   ],
+   [
+    "<b>Emergency services</b>",
+    "<b>{emergency.numbers}</b>",
+    "112: fire, ambulance. 110: police. Any phone."
+   ],
+   [
+    "Power: {power.op}",
+    "",
+    "Power cuts, fallen lines (24/7). See your bill."
+   ],
+   [
+    "Gas: {gas.op}",
+    "",
+    "Smell of gas (24/7). Call from outside."
+   ],
+   [
+    "Water: {water.op_long}",
+    "",
+    "Water outages, burst mains, boil orders"
+   ],
+   [
+    "On-call doctor",
+    "116 117",
+    "Urgent care when practices are closed (24/7)"
+   ],
+   [
+    "Emergency pharmacy",
+    "0800 00 22833",
+    "Night and weekend duty pharmacy (free call)"
+   ],
+   [
+    "Poison centres",
+    "Area code + 19240",
+    "Poisoning advice (24/7). List below."
+   ],
+   [
+    "TelefonSeelsorge",
+    "0800 111 0 111",
+    "Anyone struggling to cope (24/7, free)"
+   ],
+   [
+    "Nummer gegen Kummer",
+    "116 111",
+    "Young people (Mon-Sat, 2-8pm)"
+   ],
+   [
+    "{local.council_cap}",
+    "",
+    "Roads, flooding, local emergency centres"
+   ],
+   [
+    "{weather.service}",
+    "dwd.de or WarnWetter app",
+    "Weather warnings"
+   ]
+  ],
+  "household_card": [
+   [
+    "Service",
+    "Number"
+   ],
+   [
+    "Power cuts",
+    ""
+   ],
+   [
+    "Gas emergency",
+    ""
+   ],
+   [
+    "Water supplier",
+    ""
+   ],
+   [
+    "116 117 on-call doctor",
+    "116 117"
+   ],
+   [
+    "Poison centre (code + 19240)",
+    ""
+   ],
+   [
+    "{local.council_cap}",
+    ""
+   ]
+  ],
+  "risk_matrix": [
+   [
+    "House fire",
+    0,
+    2
+   ],
+   [
+    "Flooding (low-lying)",
+    0,
+    2
+   ],
+   [
+    "Long outage 1-2 weeks",
+    0,
+    2
+   ],
+   [
+    "Serious injury at home",
+    1,
+    2
+   ],
+   [
+    "Storm & power cut 1-3 days",
+    1,
+    1
+   ],
+   [
+    "Heatwave",
+    2,
+    1
+   ],
+   [
+    "Boil-water order",
+    1,
+    0
+   ],
+   [
+    "Flu / tummy bug at home",
+    2,
+    0
+   ]
+  ],
+  "warning_levels": [
+   [
+    "YELLOW",
+    "#D9A441",
+    "Be aware. Check the forecast, charge everything, fill water containers, bring in loose garden items."
+   ],
+   [
+    "ORANGE",
+    "#E07B39",
+    "Be prepared. Fill the bath, move the car away from trees, check on neighbours, plan to stay in, get cash, top up fuel."
+   ],
+   [
+    "RED",
+    "#B3261E",
+    "Take action. Stay indoors, avoid travel and follow the authorities. A top extreme level means danger to life."
+   ]
+  ],
+  "shutoff_heating_rows": [
+   [
+    "Oil heating",
+    "Valve on the pipe from the tank",
+    "Check level before winter; theft risk"
+   ],
+   [
+    "District heating",
+    "Isolating valves at the house station",
+    "Ask your landlord or supplier first"
+   ]
+  ],
+  "info_sources": [
+   [
+    "Source",
+    "What you get",
+    "How"
+   ],
+   [
+    "{radio.national} (FM)",
+    "National and regional news, warnings, travel",
+    "Battery, wind-up or car radio"
+   ],
+   [
+    "Local radio (check your station)",
+    "Local roads, power, water, closures, help",
+    "FM or DAB: note the frequency"
+   ],
+   [
+    "{weather.service}",
+    "Weather and heat warnings",
+    "dwd.de, WarnWetter app, radio"
+   ],
+   [
+    "NINA and KATWARN apps",
+    "Official alerts for your area",
+    "Free apps; also Cell Broadcast"
+   ],
+   [
+    "{power.map}",
+    "Outage areas and restoration times",
+    "{power.map_where}, or call {power.number}"
+   ],
+   [
+    "{water.op}",
+    "Water outages and notices",
+    "{water.url}, or the number on your bill"
+   ],
+   [
+    "{local.council_cap}",
+    "Flooding, roads, emergency rest centres",
+    "Website, social media, local radio"
+   ]
+  ],
+  "support_lines": [
+   [
+    "Service",
+    "Contact",
+    "For"
+   ],
+   [
+    "TelefonSeelsorge",
+    "0800 111 0 111 / 0800 111 0 222 (24/7)",
+    "Anyone struggling to cope"
+   ],
+   [
+    "Nummer gegen Kummer (kids)",
+    "116 111 (Mon-Sat, 2-8pm)",
+    "Children and young people"
+   ],
+   [
+    "Nummer gegen Kummer (parents)",
+    "0800 111 0 550 (weekdays)",
+    "Parents and carers; hours vary"
+   ],
+   [
+    "Violence against women",
+    "08000 116 016 (24/7)",
+    "Women affected by violence; free"
+   ],
+   [
+    "Silbernetz",
+    "0800 470 80 90 (daily 8am-10pm)",
+    "Older people who feel lonely"
+   ],
+   [
+    "Emergency",
+    "{emergency.numbers}",
+    "If someone is in immediate danger"
+   ]
+  ],
+  "official_sources": [
+   [
+    "Source",
+    "For"
+   ],
+   [
+    "{radio.national} and local radio",
+    "Live updates in any national or local emergency"
+   ],
+   [
+    "BBK (bbk.bund.de) and NINA",
+    "Federal civil protection: warnings, the preparedness guide and checklists"
+   ],
+   [
+    "{weather.service} (dwd.de)",
+    "Weather and heat warnings"
+   ],
+   [
+    "jodblockade.de",
+    "Official information on iodine tablets in a radiation incident"
+   ],
+   [
+    "Health office (Gesundheitsamt)",
+    "Boil-water orders and local health notices"
+   ],
+   [
+    "{local.council_cap}",
+    "Roads, flooding, local emergency centres"
+   ],
+   [
+    "Cell Broadcast",
+    "Alerts sent to phones in the danger area, no app needed (since 2023)"
+   ]
+  ],
+  "v16.rainfall": [
+   [
+    "Weather station",
+    "Rain a year (mm)"
+   ],
+   [
+    "Magdeburg (east)",
+    "500"
+   ],
+   [
+    "Berlin",
+    "570"
+   ],
+   [
+    "Frankfurt (Hesse)",
+    "640"
+   ],
+   [
+    "Hamburg (north)",
+    "780"
+   ],
+   [
+    "Cologne (Rhineland)",
+    "800"
+   ],
+   [
+    "Munich (Bavaria)",
+    "950"
+   ],
+   [
+    "Oberstdorf (Alps)",
+    "1600"
+   ]
+  ],
+  "v16.grow_calendar": [
+   [
+    "Crop",
+    "Sow or plant",
+    "Harvest"
+   ],
+   [
+    "Salad leaves",
+    "3-9",
+    "5-10"
+   ],
+   [
+    "Radishes",
+    "3-9",
+    "4-10"
+   ],
+   [
+    "Peas",
+    "3-6",
+    "6-9"
+   ],
+   [
+    "Early potatoes",
+    "3-4",
+    "6-8"
+   ],
+   [
+    "Maincrop potatoes",
+    "4-5",
+    "9-10"
+   ],
+   [
+    "Onions (sets)",
+    "3-4",
+    "7-8"
+   ],
+   [
+    "Carrots",
+    "3-7",
+    "6-11"
+   ],
+   [
+    "Chard",
+    "4-7",
+    "7-11"
+   ],
+   [
+    "Kale",
+    "5-7",
+    "10-3"
+   ],
+   [
+    "Leeks",
+    "3-5",
+    "9-3"
+   ],
+   [
+    "Parsley, chives",
+    "3-6",
+    "5-11"
+   ]
+  ]
+ },
+ "blocks": {
+  "v00.training": [
+   [
+    "callout",
+    "Training worth doing",
+    [
+     "A first-aid course (German Red Cross, Johanniter, Malteser, ASB, or your workplace).",
+     "A CPR session: wiederbelebung.de explains chest compressions.",
+     "Ask if your area has a smartphone first-responder scheme (e.g. Mobile Retter) and join if trained."
+    ],
+    "info"
+   ]
+  ],
+  "v02.fuel_storage": [
+   [
+    "h2",
+    "Storing fuel legally and safely"
+   ],
+   [
+    "table",
+    [
+     [
+      "Fuel",
+      "What the rules allow at home",
+      "How to keep it"
+     ],
+     [
+      "Petrol for engines (generator, mower, car)",
+      "Set by each Land. Bavaria, for example, allows up to 20 litres in a small garage (up to 100 m²). About 20 litres in a cellar. None in the living space.",
+      "Approved, UN-marked or reserve canisters (tightly closed, break-proof), in a garage or shed away from the house and anything that sparks. Add fuel stabiliser; untreated petrol goes stale in about 6 months."
+     ],
+     [
+      "Diesel",
+      "Bavaria allows up to 200 litres in a small garage. Other Länder differ; check yours.",
+      "Approved diesel cans, cool and dry. Keeps about a year. Harder to ignite, but keep amounts sensible."
+     ],
+     [
+      "Heating oil",
+      "Your oil tank.",
+      "Keep the tank above a quarter full in winter (Volume 4)."
+     ],
+     [
+      "Gas cylinders and cartridges",
+      "Not allowed in cellar rooms (fire brigade guidance). No other household limit found; keep it modest.",
+      "Upright, outdoors or in a ventilated shed, out of the sun. Never in a cellar."
+     ]
+    ],
+    [
+     0.2,
+     0.38,
+     0.42
+    ]
+   ],
+   [
+    "small",
+    "Garage limits are Land law (Bavaria's GaStellV § 17 is the example); the cellar limit comes from fire-brigade guidance. Check your Land's garage regulation or ask your local fire brigade. 10-20 litres in proper cans is enough for home use."
+   ]
+  ],
+  "v03.water_notices": [
+   [
+    "h2",
+    "Water notices from {water.op}"
+   ],
+   [
+    "table",
+    [
+     [
+      "Notice",
+      "What it means",
+      "What to do"
+     ],
+     [
+      "<b>Boil-water order</b> (Abkochanordnung)",
+      "Water may contain germs",
+      "Bring to a rolling boil and let it cool for 10 minutes. Use it for drinking, teeth, baby formula, washing raw food and ice. Showering is fine; keep it off open wounds."
+     ],
+     [
+      "<b>Supply cut or low pressure</b>",
+      "Water is off or weak",
+      "Follow your supplier's notices for emergency water points, and use your stored water (Volume 3)."
+     ]
+    ],
+    [
+     0.24,
+     0.28,
+     0.48
+    ]
+   ],
+   [
+    "small",
+    "Boil-water orders come from the local health office (Gesundheitsamt) via your supplier, and are lifted by the same office. Check {water.url}, local radio or NINA, or call the number on your bill."
+   ]
+  ],
+  "v04.heating_system": [
+   [
+    "h2",
+    "Gas boilers (and oil boilers)"
+   ],
+   [
+    "h3",
+    "Boiler stopped and showing a fault"
+   ],
+   [
+    "steps",
+    [
+     "Check the obvious: is the timer on, the thermostat turned up, and is there power? Most boilers need mains electricity, so a power cut stops them.",
+     "Look at the pressure gauge. Most boilers need about 1-1.5 bar when cold, and may shut down if it is lower (check your manual).",
+     "Press the reset button <b>once</b>. The boiler should try to restart within a minute.",
+     "If it shuts down again, wait 15 minutes and try <b>one</b> more time. If it still won't run, stop and call a qualified heating engineer. Don't open the casing yourself."
+    ]
+   ],
+   [
+    "h3",
+    "Boiler stops in freezing weather"
+   ],
+   [
+    "p",
+    "A common cause is a frozen condensate pipe: the plastic drain pipe from the bottom of a condensing boiler, often running outside. Pour warm (not boiling) water over the frozen section, then press reset once. If it still won't restart, or you can't reach the pipe safely, call your engineer."
+   ],
+   [
+    "p",
+    "Heat pump or district heating? Both depend on mains power for pumps and controls, so a power cut stops them. Ask your landlord or supplier what to do."
+   ],
+   [
+    "callout",
+    "If you use oil or pellets",
+    [
+     "Never let the tank or store fall below a quarter. Order before a cold spell; delivery waits can stretch to a week or two in winter.",
+     "Don't keep pressing reset on an oil boiler: repeated resets pump unburnt oil into the boiler. After running dry, the fuel line may need bleeding by an engineer.",
+     "Have the boiler serviced every year, and ask your chimney sweep about the flue."
+    ],
+    "tip"
+   ]
+  ],
+  "v09.radio_rules": [
+   [
+    "callout",
+    "Baofeng-type radios: what the rules say",
+    [
+     "Radios like the Baofeng UV-5R are amateur (ham) radios. They can tune 446 MHz and other bands, but that doesn't make them licence-free.",
+     "PMR446 (446.0-446.2 MHz) is licence-free only for approved handhelds with a built-in antenna and low power. A Baofeng-type radio with a detachable antenna and higher power doesn't meet that, so transmitting on PMR446 or Freenet with one isn't lawful.",
+     "Freenet (149 MHz) and CB (27 MHz) are separate licence-free bands with their own equipment and power rules.",
+     "Amateur bands need an exam from the Bundesnetzagentur (BNetzA) and a personal call sign; a beginner class exists.",
+     "Listening is fine. Use your Baofeng to monitor PMR446 and marine channels."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fire_law": [
+   [
+    "callout",
+    "Fire safety & the law",
+    [
+     "Only light fires where it's allowed and safe: a fire pit in your own garden, or a proper stove. Rules are set by each Land: fires near forest (in some within 100 m) are restricted or banned.",
+     "Clear a 2 m circle, keep water nearby, never leave it, and put it out completely: drown, stir, drown again.",
+     "In high wildfire danger, bans widen. Smoking in forests is banned (all year in Hessen)."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fish_law": [
+   [
+    "callout",
+    "Licences and rules in Germany",
+    [
+     "<b>Licence</b>: most Länder require a state fishing licence (Fischereischein), usually after a course and exam. Tourist licences and exceptions vary by Land, and a licence alone doesn't give you the right to fish a water.",
+     "<b>Permit</b>: most waters belong to someone. You need a permit (Erlaubnisschein) from the owner or the angling club. They set close seasons, minimum sizes, bag limits and catch-and-release rules.",
+     "<b>Sea angling</b>: rules differ between the North Sea and Baltic coastal Länder; some need no licence, others do. Ask the Land's fisheries authority before you fish.",
+     "Check your Land's fisheries website and the club's rules for the current seasons, sizes and limits before you fish. Don't sell what you catch."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.trap_law": [
+   [
+    "callout",
+    "Traps and snares: the law in Germany",
+    [
+     "The Federal Hunting Act (Bundesjagdgesetz, § 19) bans snares of any kind that can catch game, and catching devices that neither catch unhurt nor kill at once. Don't make, buy or set them. Land rules can add to this.",
+     "Taking wild game is the right of licensed hunters and the hunting rights holder; doing so without it can count as poaching.",
+     "The lawful routes to wild game are licensed hunting (Jagdschein) or buying from a hunter or registered dealer."
+    ],
+    "danger"
+   ]
+  ],
+  "v15.nuclear": [
+   [
+    "h1",
+    "1. A nuclear or radiological incident abroad"
+   ],
+   [
+    "side",
+    "hz-radio",
+    [
+     [
+      "p",
+      "Germany shut its last nuclear power stations in April 2023, but reactors still run in neighbouring countries, including Belgium (Tihange), France (Cattenom) and Switzerland (Beznau, Leibstadt). An accident there is very unlikely, but wind can carry material across a border."
+     ],
+     [
+      "p",
+      "The federal and state authorities hold a large stock of iodine tablets. In an incident they would give them only to those at risk: people under 45 within about 100 km of the accident, and children, teenagers under 18 and pregnant women nationwide. Some border areas have local arrangements; ask your local authority."
+     ]
+    ],
+    0.3
+   ],
+   [
+    "table",
+    [
+     [
+      "What to do",
+      "Why"
+     ],
+     [
+      "Go indoors, close windows and doors, and switch off ventilation. Stay in an inner room or the cellar",
+      "BBK: as deep inside as possible and away from windows protects best"
+     ],
+     [
+      "Follow {radio.national}, NINA, Cell Broadcast alerts and jodblockade.de",
+      "Official advice will say what applies where you live, and for how long"
+     ],
+     [
+      "Take iodine tablets only when the authorities say so",
+      "They protect only the thyroid, not against other radioactive material. People over 45 are generally not given them"
+     ],
+     [
+      "Don't use ordinary iodine supplements",
+      "They are far too weak to help and can cause harm"
+     ]
+    ],
+    [
+     0.45,
+     0.55
+    ]
+   ]
+  ],
+  "v16.grid_rules": [
+   [
+    "callout",
+    "Connecting to the house wiring",
+    [
+     "A plug-in solar set (inverter up to 800 W) is registered online in the Marktstammdatenregister and plugs into a normal outlet. Check the current rules before you buy. Anything wired into the house needs more.",
+     "Panels and batteries wired into the house must be fitted by {trades.electrician}, and {power.op} told before you connect. Ask them for the size limits and forms.",
+     "Most grid-tied solar systems switch off in a power cut to protect line crews. Backup during a cut needs a system designed for it, with a changeover switch that cuts the house off from the network.",
+     "Ask for the installer's sign-off and give a copy to your insurer."
+    ],
+    "warn"
+   ]
+  ]
+ },
+ "extras": {
+  "back.after_numbers": [
+   [
+    "small",
+    "Poison centres (24 h, area code first): Berlin 030 19240, Bonn 0228 19240, Erfurt 0361 730730, Freiburg 0761 19240, Göttingen 0551 19240, Mainz 06131 19240, München 089 19240. Use the one for your Land. Power and gas: the fault numbers are on your bill."
+   ]
+  ],
+  "v00.after_risks": [],
+  "v10.after_adult": [
+   [
+    "small",
+    "Knives and sprays: carrying a one-hand-lockable knife or a fixed blade over 12 cm in public is banned without a legitimate reason, unless it is in a closed container. Event, long-distance transport and local weapon-free zone bans can cover other knives too. Animal-defence spray is for animals; using it on people can be a crime. Keep sharp tools in a closed bag."
+   ]
+  ],
+  "v12.after_foraging": []
+ }
+}

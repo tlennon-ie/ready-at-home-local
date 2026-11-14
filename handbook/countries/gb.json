@@ -1,0 +1,842 @@
+{
+  "meta": {
+    "code": "gb",
+    "name": "United Kingdom",
+    "name_the": "the United Kingdom",
+    "adjective": "British",
+    "nations": [
+      "England",
+      "Scotland",
+      "Wales",
+      "Northern Ireland"
+    ],
+    "language_note": "English is the handbook language. Welsh is also an official language in Wales; services answer in English.",
+    "checked": "November 2026",
+    "currency": {
+      "code": "GBP",
+      "single": "£{n}",
+      "range": "£{lo}-{hi}",
+      "thousands": ",",
+      "per_eur": 0.85
+    }
+  },
+  "strings": {
+    "emergency.numbers": "999 or 112",
+    "emergency.slash": "999 / 112",
+    "emergency.short": "999",
+    "emergency.icon": "999",
+    "emergency.card_sub": "Any phone, any network, free",
+    "power.op": "your network operator",
+    "power.op_short": "the operator",
+    "power.number": "105",
+    "power.map": "your operator's outage map",
+    "power.map_where": "powercut105.com",
+    "gas.op": "National Gas Emergency Service",
+    "gas.number": "0800 111 999",
+    "water.op": "your water company",
+    "water.op_long": "Your water company",
+    "water.number": "",
+    "water.url": "your company's website",
+    "poisons.name": "NHS helpline",
+    "poisons.number": "111",
+    "poisons.hours": "24/7",
+    "crisis.line": "Samaritans 116 123",
+    "police.name": "the police",
+    "weather.service": "Met Office",
+    "radio.national": "BBC Radio 4",
+    "local.council": "your local council",
+    "local.council_cap": "Your local council",
+    "local.council_poss": "your council's",
+    "local.other_area": "another area",
+    "local.recycling": "your local recycling centre",
+    "trades.electrician": "a registered electrician (e.g. NICEIC, NAPIT)",
+    "health.gp": "GP",
+    "health.ooh_doctor": "out-of-hours doctor",
+    "health.ooh_service": "out-of-hours service",
+    "address.code": "Postcode",
+    "id.number_doc": "NI and NHS numbers",
+    "shop.name": "Tesco",
+    "currency.few": "a few pounds",
+    "currency.coin_ref": "a £2 coin",
+    "brand.ors": "Dioralyte",
+    "brand.antiseptic": "Savlon, Germolene",
+    "brand.milk_powder": "Marvel",
+    "brand.stock_cube": "Oxo / Knorr",
+    "brand.gravy": "Bisto Gravy Granules",
+    "back.numbers_note": "Numbers checked November 2026. Write in {local.council}'s number above, and your local numbers (GP, pharmacy, vet, neighbours) in Volume 0. Nations differ: see below.",
+    "home.fuel_shutoff": "Heating fuel valve",
+    "home.fuel_shutoff_short": "Fuel valve",
+    "v00.cover_risks": "The UK's most likely emergencies, ranked",
+    "v00.season_label": "Every October",
+    "v00.season_text": "Winter-ready: heating fuel stocked, boiler serviced, gutters cleared, outdoor taps lagged, chimney swept, grit/salt in, car winter kit in the boot.",
+    "v00.three_things_warmth": "<b>Warmth and light.</b> Storms and floods can cut power for days. Plan for at least 3 days without it (Vols 2, 4).",
+    "v00.likely_title": "What's actually likely in the UK",
+    "v00.likely_text": "Prepare for the emergencies you're most likely to face, not the dramatic ones. In January 2025 Storm Éowyn brought down power lines across Northern Ireland and Scotland and left many homes without electricity, some for days. Storms, floods, heatwaves and power cuts are far likelier than anything dramatic, and the Be Ready campaign (2026) says to plan for 3 days at home.",
+    "v00.risk_caption": "Figure 1. A rough guide for a typical household. Move the dots for your own situation (e.g. if you're on a private well, a power cut also means no water).",
+    "v00.warnings_intro": "{weather.service} issues <b>Yellow</b>, <b>Amber</b> and <b>Red</b> weather warnings. Treat them as triggers:",
+    "v02.intro": "Storms are the most common cause of long power cuts in the UK. You often get several days' warning from {weather.service}, which is enough time to do everything on this page.",
+    "v02.warning_heading": "When a Yellow or Amber warning is issued",
+    "v02.priority_register": "Join the free Priority Services Register (ask your supplier or network operator).",
+    "v02.radio_bullet": "Keep a wind-up or battery FM/DAB radio. {radio.national} and local radio give outage and road updates.",
+    "v02.high_draw": "Kettles, heaters, ovens and immersion heaters use far too much. Use gas or stored hot drinks (flasks).",
+    "v02.solar_note": "Rough UK yields, panel facing south and angled to the sun. Cloud cuts output a lot.",
+    "v02.generator_backfeed": "Never plug a generator into a wall socket or wire it to the fuse board. It can send power back down the lines to network crews. To power house circuits, have a registered electrician fit a changeover switch.",
+    "v02.gas_smell": "A smell of gas (rotten eggs) is different: leave and call {gas.op} on {gas.number} from outside.",
+    "v03.rural_title": "Why this matters more in rural areas",
+    "v03.rural_text": "If your home is on a private well or spring, or a pump boosts your supply, a power cut can also be a water cut. Electric showers and pressure pumps stop too. Store water as if your taps will fail whenever the power does.",
+    "v03.rain_butt": "Fit a water butt to a downpipe with a diverter kit (£20-40). A 200 L butt can fill after a day or two of steady rain.",
+    "v03.still_yield": "in British weather expect a few hundred millilitres a day at best.",
+    "v03.cylinder_off": "Turn off the immersion and boiler first.",
+    "v03.attic_tank": "The cold water tank in the loft (treat before drinking).",
+    "v04.cover_heating": "Radiators, boilers, stoves and lighting a proper fire",
+    "v04.solid_fuel_rules": "Rules on smoky fuel and wet wood vary by nation, and smoke control areas limit what you can burn. Buy wood marked 'Ready to Burn' or check it with a cheap moisture meter.",
+    "v04.house_cools": "Without heating, a typical British house cools to about 10-12°C within a day or two in winter. That's chilly but manageable if you heat people rather than the whole house.",
+    "firstaid.course_orgs": "British Red Cross, St John Ambulance, St Andrew's First Aid (Scotland) or your workplace",
+    "v05.aed_where": "Find your nearest AEDs now: shops, leisure centres and halls often have one. The Circuit lists many.",
+    "v05.antibiotic_creams": "Antibiotic creams (e.g. fusidic acid) are usually prescription-only in the UK. For wounds that look infected, see a pharmacist or GP.",
+    "v06.doctor_today": "Your GP, NHS 111 or an urgent care centre. Problems that are getting worse, very painful, or in babies, the elderly and people with long-term illness.",
+    "v06.uti_help": "Burning or frequent passing of urine: pharmacist or GP",
+    "v06.emergency_supply": "If you're running low in an emergency, ask any pharmacy: pharmacists can often give an emergency supply of a medicine you've had before, usually up to 30 days. You may have to pay.",
+    "v07.flood_warning": "Sign up for flood warnings and {weather.service} alerts. Check your flood risk on your nation's map.",
+    "v07.snow_fuel": "Keep heating oil or LPG above a third in winter; deliveries may stop in bad weather.",
+    "v07.water_also_know": "The loft tank's outlet valve; how to drain the system",
+    "v07.water_off_card": "Close the stopcock fully. If water's coming through a ceiling, also close the valve under the loft tank.",
+    "v07.drain_down_card": "Open all cold taps and flush toilets to empty the pipes. Turn off the boiler and immersion heater.",
+    "v08.community_title": "Neighbourhood Watch",
+    "v08.community_text": "Join your local Neighbourhood Watch or community group.",
+    "v08.report_text": "Suspicious activity: police on 101. Crime in progress: {emergency.short}.",
+    "v08.keysafe_std": "Sold Secure or LPS 1175",
+    "v09.ladder_radio": "A battery or wind-up FM radio: {radio.national} and local radio carry official updates.",
+    "v09.alerts_note": "UK Emergency Alerts can reach your phone, even on silent, if danger is nearby. No sign-up needed. They are for life-threatening situations only, so keep a radio too ({radio.national}, local radio).",
+    "v09.mesh_region": "Set the region to <b>EU_868</b> (also used in the UK).",
+    "v10.cash_notes": "Mostly £5, £10 and £20 notes plus coins: nobody can change a £50 in an emergency.",
+    "v11.store_where": "Cool, dry and dark: a cupboard, under the stairs, a spare room. Not a damp shed or a hot loft.",
+    "v11.heating_fuel": "Oil or LPG tank above a quarter, a few bags of smokeless fuel or seasoned logs",
+    "v12.sun_by_day": "By day in Britain: the sun rises roughly east, is due south around midday in winter (about 1 pm in summer time), and sets roughly west.",
+    "maps.paper_long": "Ordnance Survey (Great Britain) Explorer 1:25,000, Landranger 1:50,000",
+    "maps.paper_short": "OS Explorer 1:25,000 / Landranger 1:50,000",
+    "v12.foraging": "Only eat a wild plant or mushroom if you're completely sure what it is. Several poisonous plants grow in the UK and look like edible ones (e.g. hemlock water dropwort, lords-and-ladies). Easy, well-known options are blackberries (late summer) and young nettle tops (cooked like spinach, picked with gloves). Leave wild mushrooms to experts.",
+    "v12.shellfish_check": "Before gathering, check for shellfish toxin warnings from the Food Standards Agency (Food Standards Scotland in Scotland) and your local council.",
+    "v12.game_risk": "Tularaemia ('rabbit fever'), a risk from hares and rabbits in parts of Europe, is not found in Britain, but wild rabbits and hares here can still carry other infections, fleas and worms.",
+    "v13.kids_cards": "Card games (snap, Go Fish, rummy)",
+    "v13.adult_cards": "Card games: rummy, whist, cribbage, poker.",
+    "v14.maps_backup": "Your area, the UK, and anywhere you might travel (Section 3)",
+    "v14.maps_download": "Download your nation in Organic Maps (check its size first), plus anywhere you travel.",
+    "v15.cover_nuclear": "A radiation incident, and what UK advice says",
+    "v15.intro": "Most emergencies in the UK are storms, floods and power cuts (Volumes 2-4). This volume covers the less likely ones calmly and briefly, so you know where to look and what official advice to expect.",
+    "v15.heat_intro": "British homes are built to keep heat in, so they can get uncomfortably hot in a heatwave. Older people, babies and people with heart or lung conditions feel it most.",
+    "v15.fuel_check": "Fuel: oil or LPG above a quarter, logs or briquettes, gas cartridges",
+    "v15.cut_off_help": "If someone needs medical help and roads are closed, call {emergency.short}: the emergency services and local rescue teams have vehicles for these conditions.",
+    "v01.potatoes": "Maris Piper Potatoes",
+    "ref.language": "English (Welsh also official in Wales).",
+    "ref.address_system": "Postcode plus house number or name identifies an address; give it when calling 999. Advanced Mobile Location (AML) sends a mobile caller's position automatically; some ambulance services also use what3words.",
+    "ref.emergency_numbers": "999 and 112 (both free, any phone). Ask for police, fire, ambulance or coastguard. UNVERIFIED: mountain rescue is reached via 999, ask for Police (search title only).",
+    "ref.emergency_text": "emergencySMS: register by texting REGISTER to 999 and replying YES. Relay UK: dial 18000. 999 BSL video relay needs no registration.",
+    "ref.health_line": "NHS 111 (England), NHS 24 on 111 (Scotland), NHS 111 Wales. Northern Ireland has no 111: phone the GP out-of-hours service for your Trust area.",
+    "ref.poisons": "Public: NHS 111 (England, Scotland, Wales) or GP (Northern Ireland). The National Poisons Information Service is for health professionals. 999 if life-threatening.",
+    "ref.crisis_lines": "Samaritans 116 123 (24/7); Shout: text SHOUT to 85258 (24/7); Breathing Space (Scotland) 0800 83 85 87; Lifeline (NI) 0808 808 8000 (24/7).",
+    "ref.child_line": "Childline 0800 1111 (24/7).",
+    "ref.power": "105 (free; England, Scotland, Wales; connects to your network operator). Northern Ireland: NIE Networks 03457 643 643.",
+    "ref.gas": "National Gas Emergency Service 0800 111 999 (24h, free; also suspected carbon monoxide). Northern Ireland: 0800 002 001 (24h).",
+    "ref.water": "Regional water companies (England, Wales); Scottish Water 0800 0778 778; NI Water Waterline 03457 440 088. UNVERIFIED: national boil-water notice procedure.",
+    "ref.weather": "Met Office: Yellow, Amber, Red warnings. UKHSA Weather-Health Alerts (England only): Heat 1 June-30 September, Cold 1 November-30 March.",
+    "ref.public_alerts": "UK Emergency Alerts (cell broadcast); national tests 23 April 2023 and 7 September 2025. UNVERIFIED: whether any public siren system exists.",
+    "ref.broadcaster": "BBC Radio 4 (FM) and BBC local radio; Radio 4 long wave closed 27 June 2026. UNVERIFIED: BBC designated-emergency-broadcaster role.",
+    "ref.booklet_title": "Be Ready",
+    "ref.booklet_url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/",
+    "ref.booklet_pdf": "https://beready.campaign.gov.uk/wp-content/uploads/sites/252/2026/10/Be-Ready-Checklist_English.pdf",
+    "ref.civil_protection": "Cabinet Office Resilience Directorate; Ready Scotland; Welsh Government; nidirect in Northern Ireland. UNVERIFIED: local resilience forum structure.",
+    "ref.firstaid_orgs": "British Red Cross, St John Ambulance, St John Scotland, St Andrew's First Aid. UNVERIFIED: names from search results only.",
+    "ref.aed_apps": "The Circuit (British Heart Foundation) is the national defibrillator register used by ambulance services. UNVERIFIED: public AED finder and GoodSAM status.",
+    "ref.pharmacy_rules": "Emergency supply at the patient's request: up to 30 days (5 days for most controlled drugs; none for Schedule 1-3 except phenobarbital), Human Medicines Regulations 2012 reg 225. UNVERIFIED: paracetamol pack limits.",
+    "ref.fuel_storage_law": "Petroleum (Consolidation) Regulations 2014 (GB): up to 30 L petrol without notification (plastic cans 10 L, metal 20 L, demountable tank 30 L); 30-275 L notify the Petroleum Enforcement Authority; over 275 L licence. UNVERIFIED: diesel, LPG, NI.",
+    "ref.generator_rules": "UNVERIFIED: no official UK source found. Printed advice: never back-feed the house wiring; changeover switch fitted by a registered electrician.",
+    "ref.radio_rules": "PMR446 licence-exempt (UK IR2030): 446.0-446.2 MHz, 0.5 W ERP, mobile only. CB licence-exempt. Amateur bands need an Ofcom licence (RSGB Foundation exam 35.50 GBP). UNVERIFIED: any Ofcom statement on Baofeng-type radios.",
+    "ref.knife_law": "England and Wales: folding pocketknife under 3 inches (7.62 cm), not a lock knife, up to 4 years. Scotland 1995 Act s49: up to 5 years. Sprays: Firearms Act 1968 s5(1)(b); NI Order 2004 art 45(1)(f). UNVERIFIED: Northern Ireland knife-carry law.",
+    "ref.outdoor_rules": "Scotland: Outdoor Access Code (permit areas in Loch Lomond and the Trossachs). England and Wales: landowner permission for wild camping (Dartmoor exception, Supreme Court May 2025). UNVERIFIED: Northern Ireland; rainwater-harvesting rules.",
+    "ref.fishing_law": "England and Wales: rod licence (13+, junior free) for salmon, trout, freshwater fish and eels, plus owner or club permission. Scotland: no rod licence, permission only. Northern Ireland: licence and permit. UNVERIFIED: sea angling and bass limits.",
+    "ref.shellfish": "UNVERIFIED: warnings from the Food Standards Agency, Food Standards Scotland and councils (not checked in review). Algal toxins are not destroyed by cooking.",
+    "ref.trapping_law": "Snares banned in Wales (17 October 2023) and Scotland (25 November 2024). England: free-running fox and rabbit snares, inspected every 24 h. NI: legal under the Snares Order (NI) 2015. Sources: campaign sites; UNVERIFIED against legislation.",
+    "ref.nuclear_policy": "Operating stations: Heysham 1 and Hartlepool, Heysham 2 and Torness (forecast to March 2030), Sizewell B. REPPIR 2019: iodine pre-issued only inside the detailed planning zone. UKHSA: go in, stay in, tune in.",
+    "ref.hazards": "Flooding; storms and severe weather; heatwaves; low temperatures and snow; national power outage; water supply interruption; pandemic; cyber attack (National Risk Register 2026 guide).",
+    "ref.mapping": "Ordnance Survey (Great Britain only): Explorer 1:25,000, Landranger 1:50,000. UNVERIFIED: OSNI for Northern Ireland.",
+    "ref.heating": "Mains gas central heating in roughly three quarters of homes, then electric, oil (more common in rural areas and Northern Ireland), heat pumps and solid fuel. UK-wide figures unconfirmed.",
+    "ref.community": "Neighbourhood Watch (England, Wales), Neighbourhood Watch Scotland, Ready Scotland community guides, volunteer flood wardens in England. UNVERIFIED: search titles only.",
+    "v16.official_local": "The UK Government's <i>Be Ready</i> campaign (and Ready Scotland) suggests a kit for 3 days, with 3 litres of drinking water per person a day.",
+    "v16.latitude": "about 50-59°N",
+    "v16.rain_source": "{weather.service} 1991-2020 station averages. Hills and the north and west get far more; the east and south-east get least.",
+    "v16.rain_example_place": "a house near Cardiff, South Wales",
+    "v16.rain_example_mm": "1203",
+    "v16.dry_spells": "Rain falls all year, but spring and summer can bring two or three weeks with little useful rain. Size the tank to carry you through that, not through an average week.",
+    "v16.well_testing": "A private well, spring or borehole is not treated by a water company, so you are responsible for it. Have it tested for germs at least once a year, after flooding, and straight away if the taste, smell or colour changes. {local.council} can advise on testing and point you to a lab.",
+    "v16.main_heating": "Most homes heat with a gas boiler, and many rural homes use oil or LPG. Almost all boilers need electricity to run (Volume 2), so a long power cut needs a plan for both fuel and power.",
+    "v16.lpg_cyl": "13 kg",
+    "v16.lpg_rules": "There is no simple household limit on gas cylinders that fits every home, so check with your insurer or landlord. Keep them upright with the valve on top, outdoors or in a ventilated store, and never below ground (cellar, basement or pit). Two or three cylinders is a sensible ceiling.",
+    "v16.petrol_limit": "30",
+    "v16.petrol_law": "British rules let a household keep up to 30 litres of petrol in suitable containers (Volume 2, section 5)",
+    "v16.solar_jun": "4.5",
+    "v16.solar_dec": "0.5",
+    "v16.solar_winter": "At British latitudes ({v16.latitude}) a south-facing panel makes roughly a fifth or less of its June output in December, and a run of grey days can bring it close to nothing.",
+    "v16.rx_rules": "NHS repeat prescriptions are usually supplied about a month at a time, so order early and keep a few days' spare.",
+    "v16.vitamin_d": "UK health advice is that adults and children should consider a daily 10 µg (micrograms) vitamin D supplement in autumn and winter, and some groups need one all year. Ask your pharmacist or GP.",
+    "v16.grow_intro": "Britain's mild, damp climate suits potatoes, kale, cabbage, leeks, peas, beans, onions and salad leaves. Last frosts come in April or May (later in the north and uplands), and slugs are the main pest.",
+    "v16.seed_orgs": "Garden Organic's Heritage Seed Library, allotment societies and local seed swaps share seed suited to British conditions.",
+    "v16.septic": "Many rural homes have a septic tank. A gravity-fed tank keeps working in a power cut; one with a pump or a treatment unit needs electricity. Find out which you have. On mains drains, pumping stations can fail in a long outage.",
+    "v16.waste_burning": "Burning household rubbish gives off toxic smoke and can break local pollution rules. Never burn plastic, packaging or nappies.",
+    "v16.money_help": "If income stops, contact your lender or landlord early, and get free, confidential debt advice from MoneyHelper, Citizens Advice or StepChange (look up their current numbers). Your council's local welfare help may cover an essential cost you can't meet.",
+    "v16.community_groups": "Neighbourhood Watch, parish and community councils, churches and halls, sports clubs and Men's Sheds already link neighbours together. A long emergency is when that matters most.",
+    "v16.ref_official": "Be Ready (GOV.UK, launched October 2026): kit for 3 days, 3 L drinking water per person per day. Ready Scotland: 3 days' food and water.",
+    "v16.ref_rainfall": "Met Office 1991-2020 station annual totals: Cambridge NIAB 559 mm, Heathrow about 615, Oxford 682, Edinburgh RBG 728, Cardiff Bute Park 1,203, Capel Curig 2,697.",
+    "v16.ref_lpg": "UNVERIFIED: no household cylinder limit found for the UK; 13 kg propane size not checked. Printed advice is standard practice: upright, outdoors or ventilated, never below ground.",
+    "v16.ref_rx": "UNVERIFIED: typical NHS prescription length and repeat dispensing by nation not checked. Emergency supply: up to 30 days (ref.pharmacy_rules).",
+    "v16.ref_grid": "UNVERIFIED: not researched. Printed advice is generic: registered electrician, tell the network operator before connecting, changeover switch for standby.",
+    "v16.ref_well": "UNVERIFIED: not researched. Private water supplies are regulated by local councils; testing frequency varies by nation.",
+    "v16.ref_vitd": "UNVERIFIED: not researched. Commonly cited NHS advice: 10 micrograms daily in autumn and winter, all year for some groups.",
+    "v16.ref_money": "UNVERIFIED: not researched. Free debt advice (MoneyHelper, Citizens Advice, StepChange) and council local welfare help; no numbers printed."
+  },
+  "rows": {
+    "emergency_rows": [
+      [
+        "Service",
+        "Number",
+        "Use it for"
+      ],
+      [
+        "<b>Emergency services</b>",
+        "<b>{emergency.numbers}</b>",
+        "Police, ambulance, fire, coastguard. Works from any phone, any network."
+      ],
+      [
+        "Power cuts",
+        "{power.number}",
+        "Free, 24/7. Connects to your network operator."
+      ],
+      [
+        "Gas emergency",
+        "{gas.number}",
+        "Smell of gas or CO (24/7). Call from outside."
+      ],
+      [
+        "{water.op_long}",
+        "",
+        "Outages, burst mains, notices (see your bill)"
+      ],
+      [
+        "NHS 111",
+        "111",
+        "Urgent health and poisons advice, 24/7 (not NI)"
+      ],
+      [
+        "Samaritans",
+        "116 123",
+        "Anyone struggling to cope (24/7)"
+      ],
+      [
+        "Shout",
+        "Text SHOUT to 85258",
+        "Free text support (24/7)"
+      ],
+      [
+        "Childline",
+        "0800 1111",
+        "Children and young people under 19 (24/7)"
+      ],
+      [
+        "Police (not urgent)",
+        "101",
+        "Reporting a crime that isn't an emergency"
+      ],
+      [
+        "{local.council_cap}",
+        "",
+        "Roads, flooding, local emergency centres"
+      ],
+      [
+        "{weather.service}",
+        "metoffice.gov.uk or app",
+        "Weather warnings"
+      ]
+    ],
+    "household_card": [
+      [
+        "Service",
+        "Number"
+      ],
+      [
+        "Power cuts",
+        "{power.number}"
+      ],
+      [
+        "Gas emergency",
+        "{gas.number}"
+      ],
+      [
+        "{water.op_long}",
+        ""
+      ],
+      [
+        "NHS 111",
+        "111"
+      ],
+      [
+        "Police (not urgent)",
+        "101"
+      ],
+      [
+        "{local.council_cap}",
+        ""
+      ]
+    ],
+    "risk_matrix": [
+      [
+        "House fire",
+        0,
+        2
+      ],
+      [
+        "Flooding (flood-risk area)",
+        1,
+        2
+      ],
+      [
+        "Long outage 1-2 weeks",
+        0,
+        2
+      ],
+      [
+        "Serious injury at home",
+        1,
+        2
+      ],
+      [
+        "Snow & ice, cut off",
+        1,
+        1
+      ],
+      [
+        "Heatwave",
+        1,
+        1
+      ],
+      [
+        "Storm & power cut 1-3 days",
+        2,
+        1
+      ],
+      [
+        "Boil-water notice",
+        1,
+        0
+      ],
+      [
+        "Flu / tummy bug at home",
+        2,
+        0
+      ]
+    ],
+    "warning_levels": [
+      [
+        "YELLOW",
+        "#D9A441",
+        "Be aware. Check the forecast, charge everything, fill water containers, bring in loose garden items."
+      ],
+      [
+        "AMBER",
+        "#E07B39",
+        "Be prepared. Fill the bath, move the car away from trees, check on neighbours, plan to stay in, get cash, top up fuel."
+      ],
+      [
+        "RED",
+        "#B3261E",
+        "Take action. Stay indoors. Don't travel unless your life depends on it. Follow instructions from the emergency services and your council."
+      ]
+    ],
+    "shutoff_heating_rows": [
+      [
+        "Oil heating",
+        "Fire valve on the pipe from the tank",
+        "Check level before winter; theft risk"
+      ]
+    ],
+    "info_sources": [
+      [
+        "Source",
+        "What you get",
+        "How"
+      ],
+      [
+        "{radio.national} (FM)",
+        "National news, warnings, travel",
+        "Battery, wind-up or car radio"
+      ],
+      [
+        "Local radio (e.g. BBC Radio Bristol)",
+        "Local roads, power, water, closures, help",
+        "FM or DAB: note your station's frequency"
+      ],
+      [
+        "{weather.service}",
+        "Weather warnings",
+        "metoffice.gov.uk, app, radio bulletins"
+      ],
+      [
+        "Your operator's outage map",
+        "Outage areas and restoration times",
+        "{power.map_where}, or call {power.number}"
+      ],
+      [
+        "Your water company",
+        "Water outages and notices",
+        "Website, app or the number on your bill"
+      ],
+      [
+        "{local.council_cap}",
+        "Flooding, roads, emergency rest centres",
+        "Website, social media, local radio"
+      ]
+    ],
+    "support_lines": [
+      [
+        "Service",
+        "Contact",
+        "For"
+      ],
+      [
+        "Samaritans",
+        "116 123 (24/7)",
+        "Anyone struggling to cope"
+      ],
+      [
+        "Shout",
+        "Text SHOUT to 85258 (24/7)",
+        "Text support for any issue"
+      ],
+      [
+        "Childline",
+        "0800 1111 (24/7)",
+        "Children and young people under 19"
+      ],
+      [
+        "Breathing Space (Scotland)",
+        "0800 83 85 87",
+        "Free support, evenings and weekends"
+      ],
+      [
+        "Lifeline (Northern Ireland)",
+        "0808 808 8000 (24/7)",
+        "Free crisis support"
+      ],
+      [
+        "Emergency",
+        "{emergency.numbers}",
+        "If someone is in immediate danger"
+      ]
+    ],
+    "official_sources": [
+      [
+        "Source",
+        "For"
+      ],
+      [
+        "{radio.national} and local radio",
+        "Live updates in any national or local emergency"
+      ],
+      [
+        "GOV.UK Be Ready",
+        "Government emergency advice and kit checklist (Ready Scotland in Scotland)"
+      ],
+      [
+        "{weather.service} (metoffice.gov.uk)",
+        "Weather warnings"
+      ],
+      [
+        "UKHSA (gov.uk)",
+        "Radiation emergencies and Weather-Health Alerts (England)"
+      ],
+      [
+        "NHS services",
+        "Health advice and outbreaks (NHS inform in Scotland)"
+      ],
+      [
+        "{local.council_cap}",
+        "Roads, flooding, local emergency centres"
+      ],
+      [
+        "Mobile phone alerts",
+        "UK Emergency Alerts reach compatible phones in a danger area, even on silent"
+      ]
+    ],
+    "v16.rainfall": [
+      [
+        "Weather station",
+        "Rain a year (mm)"
+      ],
+      [
+        "Cambridge (East Anglia)",
+        "559"
+      ],
+      [
+        "Heathrow (London)",
+        "615"
+      ],
+      [
+        "Oxford (Oxfordshire)",
+        "682"
+      ],
+      [
+        "Edinburgh (Scotland)",
+        "728"
+      ],
+      [
+        "Cardiff (South Wales)",
+        "1203"
+      ],
+      [
+        "Capel Curig (Snowdonia)",
+        "2697"
+      ]
+    ],
+    "v16.grow_calendar": [
+      [
+        "Crop",
+        "Sow or plant",
+        "Harvest"
+      ],
+      [
+        "Salad leaves",
+        "3-9",
+        "4-10"
+      ],
+      [
+        "Radishes",
+        "3-9",
+        "4-10"
+      ],
+      [
+        "Peas",
+        "3-6",
+        "6-9"
+      ],
+      [
+        "Early potatoes",
+        "3-4",
+        "6-9"
+      ],
+      [
+        "Maincrop potatoes",
+        "4-4",
+        "9-10"
+      ],
+      [
+        "Onions (sets)",
+        "3-4",
+        "7-8"
+      ],
+      [
+        "Carrots",
+        "4-7",
+        "7-11"
+      ],
+      [
+        "Chard",
+        "4-7",
+        "7-2"
+      ],
+      [
+        "Kale",
+        "3-6",
+        "8-4"
+      ],
+      [
+        "Leeks",
+        "3-4",
+        "9-3"
+      ],
+      [
+        "Parsley, chives",
+        "3-6",
+        "5-11"
+      ]
+    ]
+  },
+  "blocks": {
+    "v00.training": [
+      [
+        "callout",
+        "Training worth doing",
+        [
+          "A first-aid course (British Red Cross, St John Ambulance, St Andrew's First Aid in Scotland, or your workplace).",
+          "A CPR and defibrillator session: ask your council or local groups about free ones.",
+          "Find out if your area has a community first responder group, or join one."
+        ],
+        "info"
+      ]
+    ],
+    "v02.fuel_storage": [
+      [
+        "h2",
+        "Storing fuel legally and safely"
+      ],
+      [
+        "table",
+        [
+          [
+            "Fuel",
+            "What the rules allow at home",
+            "How to keep it"
+          ],
+          [
+            "Petrol for engines (generator, mower, car)",
+            "Up to 30 litres without telling anyone. Tell your Petroleum Enforcement Authority in writing for 30-275 litres; over 275 needs a licence.",
+            "Suitable cans: plastic up to 10 litres each, metal up to 20 litres each, or one demountable tank up to 30 litres. Keep them in a shed or detached garage, not in the living area, away from anything that sparks. Untreated petrol goes stale in about 6 months."
+          ],
+          [
+            "Diesel",
+            "Less strict (harder to ignite), but use sensible amounts and check with your insurer.",
+            "Approved diesel cans, cool and dry. Keeps about a year."
+          ],
+          [
+            "Heating oil",
+            "Your oil tank.",
+            "Keep the tank above a quarter full in winter (Volume 4)."
+          ],
+          [
+            "Gas cylinders and cartridges",
+            "No simple household limit, but keep it modest and check with your insurer or landlord.",
+            "Upright, outdoors or in a ventilated shed, out of the sun. Never in a cellar."
+          ]
+        ],
+        [
+          0.2,
+          0.38,
+          0.42
+        ]
+      ],
+      [
+        "small",
+        "Petrol rules: Petroleum (Consolidation) Regulations 2014 (Great Britain), as summarised by the Health and Safety Executive. Northern Ireland has its own rules: check yours."
+      ]
+    ],
+    "v03.water_notices": [
+      [
+        "h2",
+        "Water notices from {water.op}"
+      ],
+      [
+        "table",
+        [
+          [
+            "Notice",
+            "What it means",
+            "What to do"
+          ],
+          [
+            "<b>Boil water notice</b>",
+            "Water may contain germs",
+            "Boil before drinking, brushing teeth, making ice or preparing food. Fine for washing and flushing."
+          ],
+          [
+            "<b>Do not drink notice</b>",
+            "Not safe to drink, even if boiled",
+            "Use bottled water for drinking and food. Follow the notice's advice on washing."
+          ],
+          [
+            "<b>Supply cut or low pressure</b>",
+            "Water is off or weak",
+            "Your company may set up bottled water points. Priority Services Register customers get extra help."
+          ]
+        ],
+        [
+          0.22,
+          0.3,
+          0.48
+        ]
+      ],
+      [
+        "small",
+        "Names and wording vary a little between companies. Check {water.url} or call the number on your bill. Scottish Water: 0800 0778 778."
+      ]
+    ],
+    "v04.heating_system": [
+      [
+        "h2",
+        "Gas boilers (and oil boilers)"
+      ],
+      [
+        "h3",
+        "Boiler stopped and showing a fault"
+      ],
+      [
+        "steps",
+        [
+          "Check the obvious: is the timer on, the thermostat turned up, and is there power? Most boilers need mains electricity, so a power cut stops them.",
+          "Look at the pressure gauge. Most boilers need about 1-1.5 bar when cold, and may shut down if it is lower (check your manual).",
+          "Press the reset button <b>once</b>. The boiler should try to restart within a minute.",
+          "If it shuts down again, wait 15 minutes and try <b>one</b> more time. If it still won't run, stop and call a Gas Safe registered engineer (an OFTEC-registered technician for oil). Don't open the casing yourself."
+        ]
+      ],
+      [
+        "h3",
+        "Boiler stops in freezing weather"
+      ],
+      [
+        "p",
+        "A common cause is a frozen condensate pipe: the plastic drain pipe from the bottom of a condensing boiler, often running outside. Pour warm (not boiling) water over the frozen section, then press reset once. If the boiler still won't restart, or you can't reach the pipe safely, call your engineer."
+      ],
+      [
+        "p",
+        "Cold radiators or weak heating? Bleeding the radiators and checking the pressure are covered earlier in this section."
+      ],
+      [
+        "callout",
+        "If you use oil or LPG",
+        [
+          "Never let the tank fall below a quarter. Order before a cold spell; delivery waits can stretch to a week or two in winter.",
+          "Don't keep pressing reset on an oil boiler: repeated resets pump unburnt oil into the boiler. After running dry, the fuel line may need bleeding by an engineer.",
+          "Have the boiler serviced every year, and fit a lock to the tank cap."
+        ],
+        "tip"
+      ]
+    ],
+    "v09.radio_rules": [
+      [
+        "callout",
+        "Baofeng-type radios: what the rules say",
+        [
+          "Radios like the Baofeng UV-5R or UV-16 are amateur (ham) radios. They can tune 446 MHz, but that doesn't make them licence-free.",
+          "PMR446 is licence-free only for compliant equipment: 446.0-446.2 MHz, no more than 0.5 W, hand-held use. Baofeng-type radios are generally not approved for it, so check Ofcom's rules before you transmit.",
+          "Transmitting on amateur bands needs an Ofcom amateur licence. You pass the Foundation exam (about £36); the licence itself is free. Local radio clubs help beginners.",
+          "CB radio (27 MHz) is licence-free if the equipment meets the rules, and must not interfere with other users.",
+          "Listening is fine. Use your Baofeng to monitor PMR446, marine and amateur channels."
+        ],
+        "warn"
+      ]
+    ],
+    "v12.fire_law": [
+      [
+        "callout",
+        "Fire safety & the law",
+        [
+          "Only light fires where it's allowed and safe: a fire pit in your own garden, or a proper fireplace or stove. Never on peat or in dry heath: fire can burn underground and flare up later.",
+          "Clear a 2 m circle, keep water nearby, never leave it, and put it out completely: drown, stir, drown again.",
+          "In the countryside, light fires only where signs allow. Report an unattended fire on 999."
+        ],
+        "warn"
+      ]
+    ],
+    "v12.fish_law": [
+      [
+        "callout",
+        "Licences and rules in the UK",
+        [
+          "<b>Rod licence</b>: in England and Wales you need one to fish for salmon, trout, freshwater fish or eels (under-13s don't, and 13-16s get a free junior licence). It doesn't give you the right to fish a water: you also need the owner's or club's permission. Scotland has no rod licence but you still need permission; Northern Ireland has its own licence and permit.",
+          "<b>Permits and rules</b>: most waters belong to someone or to an angling club. Close seasons, size and bag limits, and catch-and-release rules apply on many waters.",
+          "<b>Sea angling from the shore</b> is generally free and needs no licence. Some species, such as bass, have size and daily limits that change, so check first.",
+          "Check gov.uk or your nation's fisheries body for the current rules before you fish. Selling rod-caught fish is generally illegal."
+        ],
+        "warn"
+      ]
+    ],
+    "v12.trap_law": [
+      [
+        "callout",
+        "Traps and snares: the law in the UK",
+        [
+          "<b>Wales (since 17 October 2023) and Scotland (since 25 November 2024) have banned snares.</b> Using one is a criminal offence.",
+          "England and Northern Ireland still allow free-running fox and rabbit snares set by the landowner or with their permission and checked at least every 24 hours. Self-locking snares are illegal, and snares can catch pets and protected animals such as badgers.",
+          "This book gives no snaring how-to. The lawful routes to wild game are licensed hunting or buying from a registered dealer."
+        ],
+        "warn"
+      ]
+    ],
+    "v15.nuclear": [
+      [
+        "h1",
+        "1. A nuclear or radiological incident"
+      ],
+      [
+        "side",
+        "hz-radio",
+        [
+          [
+            "p",
+            "The UK has operating nuclear power stations at Heysham (Lancashire), Hartlepool, Torness (East Lothian) and Sizewell B (Suffolk), and other sites that hold nuclear material. An incident is very unlikely, and each site has a detailed emergency plan run with the local council."
+          ],
+          [
+            "p",
+            "Only people inside the small planning zone around a site (a few kilometres) are given iodine tablets in advance and kept informed by their council. UKHSA's advice for everyone is <b>go in, stay in, tune in</b>: go indoors, close doors and windows, and listen to {radio.national} or local radio. Don't leave unless told to."
+          ]
+        ],
+        0.3
+      ],
+      [
+        "table",
+        [
+          [
+            "What to do",
+            "Why"
+          ],
+          [
+            "Go in, stay in, tune in",
+            "Staying indoors with doors, windows and vents closed is the main protection"
+          ],
+          [
+            "Follow {radio.national}, local radio and gov.uk",
+            "Official advice will say what to do in your area and for how long"
+          ],
+          [
+            "Take iodine tablets only when told, and only the ones supplied",
+            "One dose protects for about 24 hours. Iodised salt or other supplements are no substitute"
+          ],
+          [
+            "Don't leave unless told to",
+            "If evacuation is needed, the authorities will organise it"
+          ]
+        ],
+        [
+          0.45,
+          0.55
+        ]
+      ]
+    ],
+    "v16.grid_rules": [
+      [
+        "callout",
+        "Connecting to the house wiring",
+        [
+          "A plug-in power station with its own panels needs no permission or electrician. Anything wired into the house does.",
+          "Panels and batteries wired into the house should be fitted by {trades.electrician}. Tell {power.op} before you connect; ask your installer how this works for your system size.",
+          "Most grid-tied solar systems switch off in a power cut to protect line crews. Backup during a cut needs a system designed for it, with a changeover switch that cuts the house off from the network.",
+          "Ask for the installer's certificate and sign-off, and give a copy to your insurer."
+        ],
+        "warn"
+      ]
+    ]
+  },
+  "extras": {
+    "back.after_numbers": [
+      [
+        "small",
+        "Scotland: NHS 24 on 111. Wales: NHS 111 Wales. Northern Ireland: no 111 (call your GP out-of-hours service); power cuts 03457 643 643; gas 0800 002 001; water 03457 440 088."
+      ]
+    ],
+    "v00.after_risks": [
+      [
+        "small",
+        "Flood warnings come from the Environment Agency (England), SEPA (Scotland) and Natural Resources Wales; Floodline 0345 988 1188 covers all three. Northern Ireland has no warning sign-up: check the nidirect flood maps."
+      ]
+    ],
+    "v10.after_adult": [
+      [
+        "small",
+        "Knives and sprays: in Great Britain it is illegal to carry most knives in public without good reason (a folding pocketknife with a blade under 3 inches that doesn't lock is the usual exception), and pepper and CS sprays are prohibited weapons across the UK. Northern Ireland knife law differs, so check yours. Keep fixed or locking blades at home, not in a bag you carry in public."
+      ]
+    ],
+    "v12.after_foraging": [
+      [
+        "small",
+        "Picking rules: ask the landowner, never pick protected plants, don't dig up roots, and take only small amounts for your own use."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "info.readyathome.app",
+      "sha256_cert_fingerprints": [
+        "REPLACE_WITH_PLAY_APP_SIGNING_SHA256 (Play Console > Test and release > App integrity > App signing key certificate)",
+        "REPLACE_WITH_UPLOAD_KEY_SHA256 (optional: lets sideloaded builds you sign yourself open full-screen too)"
+      ]
+    }
+  }
+]

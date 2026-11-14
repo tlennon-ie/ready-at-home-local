@@ -1,0 +1,860 @@
+{
+ "meta": {
+  "code": "at",
+  "name": "Austria",
+  "name_the": "Austria",
+  "adjective": "Austrian",
+  "nations": [],
+  "language_note": "German is the official language and the language of most services and official advice. English may not be available.",
+  "checked": "November 2026",
+  "currency": {
+   "code": "EUR",
+   "single": "€{n}",
+   "range": "€{lo}-{hi}",
+   "thousands": ",",
+   "per_eur": 1
+  }
+ },
+ "strings": {
+  "emergency.numbers": "112",
+  "emergency.slash": "112",
+  "emergency.short": "112",
+  "emergency.icon": "112",
+  "emergency.card_sub": "Any phone, any network, free",
+  "power.op": "your network operator",
+  "power.op_short": "the operator",
+  "power.number": "its fault line",
+  "power.map": "your operator's outage page",
+  "power.map_where": "operator's website",
+  "gas.op": "the gas emergency line",
+  "gas.number": "128",
+  "water.op": "your water supplier",
+  "water.op_long": "Your water supplier",
+  "water.number": "",
+  "water.url": "your supplier's website",
+  "poisons.name": "Poisons Information Centre",
+  "poisons.number": "01 406 43 43",
+  "poisons.hours": "24/7",
+  "crisis.line": "Telefonseelsorge 142",
+  "police.name": "the police",
+  "weather.service": "GeoSphere Austria",
+  "radio.national": "ORF radio",
+  "local.council": "your municipality",
+  "local.council_cap": "Your municipality",
+  "local.council_poss": "your municipality's",
+  "local.other_area": "another Land",
+  "local.recycling": "a recycling centre",
+  "trades.electrician": "a licensed electrical contractor",
+  "health.gp": "GP",
+  "health.ooh_doctor": "on-call doctor (141)",
+  "health.ooh_service": "on-call doctor service",
+  "address.code": "Municipality",
+  "id.number_doc": "social insurance numbers",
+  "shop.name": "Spar",
+  "currency.few": "a few euro",
+  "currency.coin_ref": "a €2 coin",
+  "brand.ors": "ORS sachets",
+  "brand.antiseptic": "ask your pharmacist",
+  "brand.milk_powder": "milk powder",
+  "brand.stock_cube": "Maggi / Knorr",
+  "brand.gravy": "instant gravy powder",
+  "back.numbers_note": "Numbers checked November 2026. Write in {local.council}'s number above, and your own local numbers (GP, on-call doctor, pharmacy, vet, neighbours) in Volume 0.",
+  "home.fuel_shutoff": "Heating shut-off",
+  "home.fuel_shutoff_short": "Heating shut-off",
+  "v00.cover_risks": "Austria's most likely emergencies, ranked",
+  "v00.season_label": "Every October",
+  "v00.season_text": "Winter-ready: heating fuel or firewood stocked, gutters cleared, outdoor taps drained, chimney swept, winter tyres on, shovel and grit in.",
+  "v00.three_things_warmth": "<b>Warmth and light.</b> Austrian emergencies are storms, snow and blackouts. Plan for 10-14 days without power (Vols 2, 4).",
+  "v00.likely_title": "What's actually likely in Austria",
+  "v00.likely_text": "Prepare for the emergencies you're most likely to face, not the dramatic ones. In Austria that means severe weather: storms, heavy rain and floods (major floods hit in 2002, 2005 and 2013), snow and ice, and avalanches in the mountains. The government also asks every household to be ready for a blackout, a long power cut.",
+  "v00.risk_caption": "Figure 1. A rough guide for a typical Austrian household. Move the dots for your own situation (e.g. on a private well, a power cut also means no water).",
+  "v00.warnings_intro": "{weather.service} issues <b>Yellow</b>, <b>Orange</b> and <b>Red</b> weather warnings. Treat them as triggers:",
+  "v02.intro": "Storms and heavy snow often cause power cuts in Austria. You usually get a day or more of warning from {weather.service}, which is enough to do everything on this page.",
+  "v02.warning_heading": "When a Yellow or Orange warning is issued",
+  "v02.priority_register": "Ask your network operator whether it keeps a register for people who depend on medical equipment.",
+  "v02.radio_bullet": "Keep a wind-up or battery radio. In a blackout {radio.national} broadcasts emergency information around the clock.",
+  "v02.high_draw": "Kettles, heaters and ovens use far too much. Use a camping stove or stored hot drinks (flasks).",
+  "v02.solar_note": "Rough yields for Austria, panel facing south and angled to the sun. Cloud cuts output a lot.",
+  "v02.generator_backfeed": "Never plug a generator into a wall socket or wire it to the fuse board. It can send power back down the lines to network crews. To power house circuits, have a licensed electrical contractor fit a changeover switch.",
+  "v02.gas_smell": "A smell of gas (rotten eggs) is different: leave and call {gas.op} on {gas.number} from outside.",
+  "v03.rural_title": "Why this matters more in the country",
+  "v03.rural_text": "If your house is on a private well or spring with an electric pump, a power cut is also a water cut. Pressure pumps, electric water heaters and many boilers stop too. Store water as if your taps will fail whenever the power does.",
+  "v03.rain_butt": "Fit a rain barrel to a downpipe with a diverter kit (€30-60). A 200 L barrel can fill after a day or two of steady rain.",
+  "v03.still_yield": "expect a few hundred millilitres a day at best.",
+  "v03.cylinder_off": "Switch off the water heater first.",
+  "v03.attic_tank": "The hot water tank (let it cool, treat before drinking).",
+  "v04.cover_heating": "Radiators, boilers, tiled stoves and lighting a fire",
+  "v04.solid_fuel_rules": "Burn only dry, untreated wood: it burns hotter and cleaner. Check it with a cheap moisture meter. Rules on burning vary by Land, so ask your chimney sweep.",
+  "v04.house_cools": "Without heating, a house can cool to about 10-12°C within a day or two in winter. That's chilly but manageable if you heat people rather than the whole house.",
+  "firstaid.course_orgs": "Red Cross, Arbeiter-Samariter-Bund, Johanniter, or Malteser",
+  "v05.aed_where": "Find out now where your nearest AEDs are: ask your municipality, a pharmacy or the Red Cross.",
+  "v05.antibiotic_creams": "Antibiotic creams may need a prescription. For wounds that look infected, see a pharmacist or doctor.",
+  "v06.doctor_today": "Your GP, the on-call doctor (141) or an outpatient clinic. Problems that are getting worse, very painful, or in babies, the elderly and people with long-term illness.",
+  "v06.uti_help": "Burning or frequent passing of urine: GP, or 1450 out of hours",
+  "v06.emergency_supply": "If you're running low in an emergency, ask a pharmacy: in special emergencies it may give out prescription medicines without a prescription, in the smallest pack.",
+  "v07.flood_warning": "Follow {weather.service} and municipal warnings. Check your flood risk on hora.gv.at.",
+  "v07.snow_fuel": "Keep heating fuel and firewood stocked in winter; deliveries may stop in bad weather.",
+  "v07.water_also_know": "The main valve at the water meter; how to drain the system",
+  "v07.water_off_card": "Close the main valve (by the water meter). If water comes through a ceiling, turn the power off there.",
+  "v07.drain_down_card": "Open all cold taps and flush toilets to empty the pipes. Switch off the boiler and water heater.",
+  "v08.community_title": "Neighbourhood help",
+  "v08.community_text": "Join Team Österreich (Red Cross, Ö3) as a neighbourhood helper.",
+  "v08.report_text": "Suspicious activity: your local police station. Crime in progress: 133 or {emergency.short}.",
+  "v08.keysafe_std": "a recognised security rating",
+  "v09.ladder_radio": "A battery or wind-up radio: {radio.national} and local radio carry official updates.",
+  "v09.alerts_note": "Austria has AT-Alert, emergency alerts sent to phones in the affected area with no app or sign-up. Sirens (Volume 15) and {radio.national} are the backup when phones or networks fail.",
+  "v09.mesh_region": "Set the region to <b>EU_868</b> (the European setting).",
+  "v10.cash_notes": "Mostly €5, €10 and €20 notes plus coins: nobody can change a €50 in an emergency.",
+  "v11.store_where": "Cool, dry and dark: a pantry, a dry cellar, a spare room. Not a damp shed or a hot attic.",
+  "v11.heating_fuel": "Heating fuel or pellets topped up, firewood stacked dry, spare gas cartridges",
+  "v12.sun_by_day": "By day in Austria: the sun rises roughly east, is due south around midday in winter (about 1 pm in summer time), and sets roughly west.",
+  "maps.paper_long": "BEV (federal survey office) Austrian Map ÖK50, 1:50,000",
+  "maps.paper_short": "BEV Austrian Map ÖK50 1:50,000",
+  "v12.foraging": "Only eat a wild plant or mushroom if you're completely sure what it is. Poisonous plants look like edible ones (lily of the valley and autumn crocus can be mistaken for wild garlic). Easy, well-known options are blackberries (late summer) and young nettle tops (cooked like spinach, picked with gloves). Leave wild mushrooms to experts.",
+  "v12.shellfish_check": "Austria is landlocked. Anywhere else, check the local authority's shellfish biotoxin warnings and closures for that bay before gathering.",
+  "v12.game_risk": "Tularaemia ('rabbit fever') occurs in parts of Europe, and wild rabbits and hares can also carry other infections, fleas and worms, so wear gloves and wash well.",
+  "v13.kids_cards": "Card games (Uno, rummy, Schnapsen)",
+  "v13.adult_cards": "Card games: Schnapsen, Tarock, rummy, poker.",
+  "v14.maps_backup": "Your Land, Austria, and anywhere you might travel (Section 3)",
+  "v14.maps_download": "Download all of Austria in Organic Maps (check the size first), plus anywhere you travel.",
+  "v15.cover_nuclear": "A radiation incident nearby, and what the plan says",
+  "v15.intro": "Most emergencies in Austria are storms, floods, snow and power cuts (Volumes 2-4). This volume covers the less likely ones calmly and briefly, so you know where to look and what official advice to expect.",
+  "v15.heat_intro": "Homes built to keep heat in can get uncomfortably hot in a heatwave, especially top-floor flats. Older people, babies and people with heart or lung conditions feel it most.",
+  "v15.fuel_check": "Fuel: heating fuel or firewood stocked, gas cartridges",
+  "v15.cut_off_help": "If someone needs medical help and roads are closed, call {emergency.short}: the emergency services and volunteer fire brigades have vehicles for these conditions.",
+  "v01.potatoes": "floury potatoes",
+  "ref.language": "German (official). Services and official advice are mostly in German. UNVERIFIED: regional minority languages (Croatian, Slovene, Hungarian) not checked.",
+  "ref.address_system": "No postcode-style address code: give street, house number and municipality when calling 112. DEC112 app sends location. AML: Android since 2016 (EENA); UNVERIFIED: nationwide coverage, iPhone AML.",
+  "ref.emergency_numbers": "112 (free, any phone, works without PIN). Also 122 fire, 133 police, 144 ambulance, 140 mountain rescue, 141 on-call doctor, 128 gas. Regional alarm centres 130 or 122 by Land.",
+  "ref.emergency_text": "Police SMS/fax 0800 133 133 for deaf and speech-impaired users; DEC112 app (text chat, silent emergency call to police). E-mail gehoerlosennotruf@polizei.gv.at.",
+  "ref.health_line": "1450 (24/7 nurse-led health advice, free, nationwide); 141 on-call doctor. UNVERIFIED: 1450 app/video; role of 116 117 and SMD 050 141; 1455 Apothekenruf not confirmed as current.",
+  "ref.poisons": "Vergiftungsinformationszentrale (VIZ) 01 406 43 43, 24/7, Vienna, open to the public.",
+  "ref.crisis_lines": "Telefonseelsorge 142 (24 h, free); Ö3 Kummernummer 116 123 (daily 16:00-24:00); Rat auf Draht 147; Frauenhelpline 0800 222 555 (24/7). UNVERIFIED: any SMS crisis line; page dated Aug 2023.",
+  "ref.child_line": "Rat auf Draht 147 (24/7, anonymous); Kindernotruf 0800 567 567 (24 h).",
+  "ref.power": "No national number. Wiener Netze 0800 500 600; TINETZ (Tirol) +43 50708-123; Vorarlberg +43 5574 9020-189. UNVERIFIED: other operators (NÖ, OÖ, Salzburg, Stmk, Ktn, Bgld); reporting rule; priority register; outage maps.",
+  "ref.gas": "Gasnotruf 128 (national, 24/7). UNVERIFIED: official 'smell of gas' household instructions.",
+  "ref.water": "Municipal or regional suppliers; no national number. UNVERIFIED: boil-water notice names and procedure, supplier outage pages.",
+  "ref.weather": "GeoSphere Austria (formerly ZAMG), 4-level scale, yellow/orange/red issued. UNVERIFIED: official colour definitions, public warnings URL (warnungen.zamg.at in use), green level.",
+  "ref.public_alerts": "AT-Alert cell broadcast (Android 11+, iOS 17.4+; no sign-up); 8,300+ sirens; weekly test Saturday 12:00 (not Vienna); nationwide test first Saturday in October. UNVERIFIED: official AT-Alert go-live date (press: 5 Oct 2024).",
+  "ref.broadcaster": "ORF (round-the-clock emergency radio in a blackout; regional Ö2 stations; ORF-G s.5(6) airtime duty). UNVERIFIED: regional FM frequencies.",
+  "ref.booklet_title": "Der krisenfeste Haushalt (Zivilschutzverband)",
+  "ref.booklet_url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500329",
+  "ref.booklet_pdf": "",
+  "ref.civil_protection": "Federal Ministry of the Interior (BMI) and Bundeswarnzentrale; Landeswarnzentralen; Österreichischer Zivilschutzverband. UNVERIFIED: SKKM role.",
+  "ref.firstaid_orgs": "Austrian Red Cross, Arbeiter-Samariter-Bund, Johanniter, Malteser. Red Cross basic course 16 h.",
+  "ref.aed_apps": "Team Österreich Lebensretter app (Red Cross/Ö3, volunteers 18+). UNVERIFIED: no national AED registry or map found.",
+  "ref.pharmacy_rules": "Pharmacies may dispense prescription-only medicines without a prescription in special emergencies, smallest pack only. UNVERIFIED: repeat prescriptions, OTC pack limits, antibiotic creams.",
+  "ref.fuel_storage_law": "UNVERIFIED: household petrol limits are set by Land fire-police and building law; none found. VbF 2023 covers commercial storage only. 20 L in approved cans used as a cautious pack figure, not a legal limit.",
+  "ref.generator_rules": "Connection to house wiring only by a specialist firm; notify the network operator and fit a 3-position changeover switch (Landwirtschaftskammer Kärnten source only).",
+  "ref.radio_rules": "UNVERIFIED: PMR446 and CB legal basis in Austria. Amateur radio needs a licence (Fernmeldebüro). Unauthorised radio use is an offence (TKG 2021): fine ceiling EUR 4,000 per WKO, 5,000 per statute text; sets can be seized.",
+  "ref.knife_law": "UNVERIFIED: no nationwide knife-carrying ban found as of Nov 2026 (non-official sources); local Waffenverbotszonen under s.36b SPG. Pepper spray is a weapon under the Waffengesetz, banned under 18.",
+  "ref.outdoor_rules": "Wild camping banned in Tirol, Wien, Kärnten, Niederösterreich; conditional in Steiermark, Salzburg; municipal in OÖ, Vorarlberg; fines up to EUR 14,500 in protected areas (non-official). UNVERIFIED: forest-fire rules, mushroom limits, rainwater.",
+  "ref.fishing_law": "UNVERIFIED: not researched. Fishing law is set by each Land; the printed text only says to expect a permit from the owner or club and possibly a licence, and to check locally.",
+  "ref.shellfish": "Austria is landlocked; the printed text only refers readers to the authority at the bay they visit.",
+  "ref.trapping_law": "UNVERIFIED: not researched. Hunting law is set by each Land; printed text says only that taking game without a licence and hunting right is poaching and that snares and traps should be treated as illegal.",
+  "ref.nuclear_policy": "No operating nuclear plants; nine facilities within 200 km (BMLUK). Shelter up to about 2 days, no taping; iodine free under 18, pregnant, breastfeeding; 18-40 low price; over 40 not advised. UNVERIFIED: plant names, distances.",
+  "ref.hazards": "Blackout; storms, heavy rain and floods; snow, ice and avalanches; heat; radiological incident nearby. UNVERIFIED: official national risk ranking, wildfire, earthquake.",
+  "ref.mapping": "BEV: Austrian Map online (1:50,000 and others, free). UNVERIFIED: printed ÖK50 availability, offline app, Alpine Club maps.",
+  "ref.heating": "Biomass (wood, pellets) over 30%, gas 28%, oil 18%, district heating and heat pumps (Statistik Austria 2017/18, old). UNVERIFIED: newer figures.",
+  "ref.community": "Team Österreich (Red Cross, Ö3) volunteer helpers; OÖ Selbsthilfebasen; volunteer fire brigades. UNVERIFIED: any official neighbour-check scheme.",
+  "v16.official_local": "The Zivilschutzverband's <i>Der krisenfeste Haushalt</i> and the federal blackout page ask for 10-14 days of food and about 2.5 litres of drinking water per person a day.",
+  "v16.latitude": "about 46-49°N",
+  "v16.rain_source": "Approximate long-term station averages; ask {weather.service} for your place. The Alps and the north-west edge get far more; the east gets less.",
+  "v16.rain_example_place": "a house near Linz, Upper Austria",
+  "v16.rain_example_mm": "830",
+  "v16.dry_spells": "Rain falls through the year, but dry spells of several weeks happen, especially in summer in the east and in cold, clear winter weather. Size the tank to carry you through those, not through an average week.",
+  "v16.well_testing": "A private well or spring is your own responsibility. Have the water tested by an accredited lab at least once a year for germs, after flooding, and straight away if the taste, smell or colour changes. {local.council} can point you to a lab.",
+  "v16.main_heating": "Many Austrian homes heat with wood or pellets, gas, oil, district heating or a heat pump. Most central heating needs electricity (Volume 2), so a long power cut needs a plan for both fuel and power. Tiled and wood stoves work without it.",
+  "v16.lpg_cyl": "11 kg",
+  "v16.lpg_rules": "Household limits for gas cylinders depend on your Land and your insurer, so ask your gas supplier or chimney sweep. As a rule: upright with the valve on top, outdoors or in a ventilated store, never below ground (cellar or pit). Two or three cylinders is a sensible ceiling for a home.",
+  "v16.petrol_limit": "20",
+  "v16.petrol_law": "Household petrol limits are set by each Land; 20 litres in approved cans is a cautious ceiling (Volume 2, section 5)",
+  "v16.solar_jun": "5.0",
+  "v16.solar_dec": "0.8",
+  "v16.solar_winter": "At Austrian latitudes ({v16.latitude}) a south-facing panel makes roughly a sixth or less of its June output in December, and a run of grey or snowy days can bring it close to nothing.",
+  "v16.rx_rules": "A prescription is generally valid for 12 months, with the first dispensing within a month of issue, but a health-insurance prescription is valid for one month.",
+  "v16.vitamin_d": "Little winter sun can lower vitamin D in a long emergency. Ask your GP or pharmacist whether a daily supplement makes sense for you, especially for babies, older people and anyone who stays indoors.",
+  "v16.grow_intro": "Austria's climate suits potatoes, kale, cabbage, leeks, peas, beans, onions and salad leaves. Frost can come into May, more so in valleys and the mountains, and slugs are a common pest.",
+  "v16.seed_orgs": "Seed-saving societies such as Arche Noah sell traditional seed suited to Austrian conditions and run courses.",
+  "v16.septic": "Many rural homes have a septic tank or small treatment plant. A gravity-fed tank keeps working in a power cut; one with a pump or aerator needs electricity. Find out which you have.",
+  "v16.waste_burning": "Burning household rubbish is not allowed in most places and gives off toxic smoke. Never burn plastic, packaging or nappies.",
+  "v16.money_help": "If income stops, contact your lender or landlord early. Free, independent debt advice (Schuldenberatung) is offered in each Land: ask your municipality for the local office. Social services at your municipality or district office may help with essential costs you can't meet.",
+  "v16.community_groups": "Volunteer fire brigades, Red Cross groups, parishes, sports clubs and village associations already link neighbours together. A long emergency is when that matters most.",
+  "v16.ref_official": "Federal blackout page (BMI, Feb 2026): stock for at least 10-14 days; ÖZSV: 14 days; water 2.5 L per person per day (21 L drinks per person for 14 days).",
+  "v16.ref_rainfall": "UNVERIFIED: station annual totals are rounded estimates from general knowledge (Neusiedl ~580 to Bregenz ~1500 mm); not taken from the research notes. Replace with GeoSphere normals.",
+  "v16.ref_lpg": "UNVERIFIED: no Austrian household cylinder limit found; 11 kg cylinder size not confirmed. Generic safety advice only.",
+  "v16.ref_rx": "Prescription valid 12 months (first dispensing within one month), Kassen prescription one month (oesterreich.gv.at, Jul 2026). Emergency dispensing without prescription: smallest pack. UNVERIFIED: repeat-prescription mechanics.",
+  "v16.ref_grid": "UNVERIFIED: no Austrian size limit or notification form found. Generator source: network operator to be notified, licensed contractor, 3-position changeover switch.",
+  "v16.ref_well": "UNVERIFIED: not researched; yearly testing is general advice, not an Austrian rule.",
+  "v16.ref_vitd": "UNVERIFIED: not researched; generic advice to ask a GP or pharmacist.",
+  "v16.ref_money": "UNVERIFIED: not researched. Schuldenberatung (free debt advice) and municipal social services named generically; no numbers printed."
+ },
+ "rows": {
+  "emergency_rows": [
+   [
+    "Service",
+    "Number",
+    "Use it for"
+   ],
+   [
+    "<b>Emergency services</b>",
+    "<b>{emergency.numbers}</b>",
+    "Ambulance 144, fire 122, police 133, mountain rescue 140. Any phone, free."
+   ],
+   [
+    "Power cuts",
+    "",
+    "Your network operator's 24/7 fault line (on your bill or its website)"
+   ],
+   [
+    "Gas emergency",
+    "{gas.number}",
+    "Smell of gas (24/7). Call from outside the house."
+   ],
+   [
+    "{water.op_long}",
+    "{water.number}",
+    "Water outages, burst mains, notices (see your bill)"
+   ],
+   [
+    "Health advice (1450)",
+    "1450",
+    "Nurse-led advice, 24/7. Serious or life-threatening: 144."
+   ],
+   [
+    "On-call doctor",
+    "141",
+    "When your GP is closed: nights, weekends, holidays"
+   ],
+   [
+    "Poisons Information Centre",
+    "{poisons.number}",
+    "Advice if someone has swallowed or touched something harmful (24/7)"
+   ],
+   [
+    "Telefonseelsorge",
+    "142",
+    "Anyone struggling to cope (24/7, free)"
+   ],
+   [
+    "Rat auf Draht",
+    "147",
+    "Children and young people (24/7, free, anonymous)"
+   ],
+   [
+    "{local.council_cap}",
+    "",
+    "Roads, flooding, local emergency centres"
+   ],
+   [
+    "{weather.service}",
+    "geosphere.at",
+    "Weather warnings"
+   ]
+  ],
+  "household_card": [
+   [
+    "Service",
+    "Number"
+   ],
+   [
+    "Power cuts",
+    ""
+   ],
+   [
+    "Gas emergency",
+    "{gas.number}"
+   ],
+   [
+    "{water.op_long}",
+    ""
+   ],
+   [
+    "Health advice",
+    "1450"
+   ],
+   [
+    "Poisons Information Centre",
+    "{poisons.number}"
+   ],
+   [
+    "{local.council_cap}",
+    ""
+   ]
+  ],
+  "risk_matrix": [
+   [
+    "House fire",
+    0,
+    2
+   ],
+   [
+    "Flooding (near water)",
+    0,
+    2
+   ],
+   [
+    "Avalanche (mountains)",
+    0,
+    2
+   ],
+   [
+    "Long outage 1-2 weeks",
+    1,
+    2
+   ],
+   [
+    "Serious injury at home",
+    1,
+    2
+   ],
+   [
+    "Snow & ice, cut off",
+    1,
+    1
+   ],
+   [
+    "Storm & power cut 1-3 days",
+    2,
+    1
+   ],
+   [
+    "Flu / tummy bug at home",
+    2,
+    0
+   ],
+   [
+    "Heatwave",
+    2,
+    0
+   ]
+  ],
+  "warning_levels": [
+   [
+    "YELLOW",
+    "#D9A441",
+    "Be aware. Check the forecast, charge everything, fill water containers, bring in loose garden items."
+   ],
+   [
+    "ORANGE",
+    "#E07B39",
+    "Be prepared. Fill the bath, move the car away from trees, check on neighbours, plan to stay in, get cash, top up fuel."
+   ],
+   [
+    "RED",
+    "#B3261E",
+    "Take action. Stay indoors. Don't travel unless your life depends on it. Follow instructions from the authorities and fire brigade."
+   ]
+  ],
+  "shutoff_heating_rows": [
+   [
+    "Heating",
+    "Boiler isolator switch; fuel supply valve",
+    "Check fuel stock before winter"
+   ]
+  ],
+  "info_sources": [
+   [
+    "Source",
+    "What you get",
+    "How"
+   ],
+   [
+    "{radio.national} (FM)",
+    "National news, warnings, travel",
+    "Battery, wind-up or car radio"
+   ],
+   [
+    "Regional radio (e.g. Radio Tirol)",
+    "Local roads, power, water, closures",
+    "FM: note your regional station"
+   ],
+   [
+    "{weather.service}",
+    "Weather warnings",
+    "geosphere.at, radio bulletins"
+   ],
+   [
+    "{power.map}",
+    "Outage areas and restoration times",
+    "{power.map_where}"
+   ],
+   [
+    "{water.op}",
+    "Water outages and notices",
+    "{water.url}, or your bill"
+   ],
+   [
+    "{local.council_cap}",
+    "Flooding, roads, emergency rest centres",
+    "Website, notices, local radio"
+   ]
+  ],
+  "support_lines": [
+   [
+    "Service",
+    "Contact",
+    "For"
+   ],
+   [
+    "Telefonseelsorge",
+    "142 (24/7, free)",
+    "Anyone struggling to cope"
+   ],
+   [
+    "Ö3 Kummernummer",
+    "116 123 (daily 4pm-midnight)",
+    "Emotional support, free and anonymous"
+   ],
+   [
+    "Rat auf Draht",
+    "147 (24/7)",
+    "Children and young people"
+   ],
+   [
+    "Frauenhelpline",
+    "0800 222 555 (24/7)",
+    "Violence against women, free, anonymous"
+   ],
+   [
+    "Health advice",
+    "1450 (24/7)",
+    "Nurse-led advice on symptoms"
+   ],
+   [
+    "Emergency",
+    "{emergency.numbers}",
+    "If someone is in immediate danger"
+   ]
+  ],
+  "official_sources": [
+   [
+    "Source",
+    "For"
+   ],
+   [
+    "{radio.national} and local radio",
+    "Live updates in any emergency; round-the-clock emergency radio in a blackout"
+   ],
+   [
+    "oesterreich.gv.at",
+    "Federal guidance on blackouts, sirens and radiation emergencies"
+   ],
+   [
+    "Zivilschutzverband (ÖZSV)",
+    "Household stock guides and blackout brochures"
+   ],
+   [
+    "{weather.service}",
+    "Weather warnings"
+   ],
+   [
+    "mb.strahlenschutz.gv.at",
+    "Daily radiation readings from public monitoring stations"
+   ],
+   [
+    "{local.council_cap}",
+    "Roads, flooding, local emergency centres"
+   ],
+   [
+    "Phone alerts (AT-Alert)",
+    "Emergency alerts sent to phones in the warned area; no app or sign-up"
+   ]
+  ],
+  "v16.rainfall": [
+   [
+    "Weather station",
+    "Rain a year (mm)"
+   ],
+   [
+    "Neusiedl (Burgenland)",
+    "580"
+   ],
+   [
+    "Vienna (Wien)",
+    "620"
+   ],
+   [
+    "Linz (Upper Austria)",
+    "830"
+   ],
+   [
+    "Graz (Styria)",
+    "850"
+   ],
+   [
+    "Innsbruck (Tyrol)",
+    "890"
+   ],
+   [
+    "Klagenfurt (Carinthia)",
+    "910"
+   ],
+   [
+    "Salzburg",
+    "1200"
+   ],
+   [
+    "Bregenz (Vorarlberg)",
+    "1500"
+   ]
+  ],
+  "v16.grow_calendar": [
+   [
+    "Crop",
+    "Sow or plant",
+    "Harvest"
+   ],
+   [
+    "Salad leaves",
+    "3-9",
+    "4-10"
+   ],
+   [
+    "Radishes",
+    "3-9",
+    "4-10"
+   ],
+   [
+    "Peas",
+    "3-6",
+    "6-9"
+   ],
+   [
+    "Early potatoes",
+    "4-5",
+    "7-9"
+   ],
+   [
+    "Maincrop potatoes",
+    "4-5",
+    "9-10"
+   ],
+   [
+    "Onions (sets)",
+    "3-4",
+    "7-9"
+   ],
+   [
+    "Carrots",
+    "4-7",
+    "7-11"
+   ],
+   [
+    "Chard",
+    "4-7",
+    "7-11"
+   ],
+   [
+    "Kale",
+    "5-7",
+    "10-2"
+   ],
+   [
+    "Leeks",
+    "3-5",
+    "9-3"
+   ],
+   [
+    "Parsley, chives",
+    "3-6",
+    "5-11"
+   ]
+  ]
+ },
+ "blocks": {
+  "v00.training": [
+   [
+    "callout",
+    "Training worth doing",
+    [
+     "A first-aid course (Red Cross, Arbeiter-Samariter-Bund, Johanniter or Malteser).",
+     "A short CPR course: the Red Cross offers a 4-hour resuscitation course.",
+     "Adults with first-aid training can join the Team Österreich Lebensretter app, which alerts volunteers to a nearby cardiac arrest."
+    ],
+    "info"
+   ]
+  ],
+  "v02.fuel_storage": [
+   [
+    "h2",
+    "Storing fuel legally and safely"
+   ],
+   [
+    "table",
+    [
+     [
+      "Fuel",
+      "What the rules allow at home",
+      "How to keep it"
+     ],
+     [
+      "Petrol for engines (generator, mower, car)",
+      "Household limits are set by each Land's fire-safety and building rules and differ. Ask your fire brigade or municipality. Keep only a small amount, about 20 litres.",
+      "Approved petrol cans (UN-marked), in a shed or detached garage away from the house and anything that sparks. Never in a stairwell, hallway or escape route. Petrol goes stale in about 6 months."
+     ],
+     [
+      "Diesel",
+      "Less strict (harder to ignite), but the same Land rules apply. Keep sensible amounts.",
+      "Approved diesel cans, cool and dry. Keeps about a year."
+     ],
+     [
+      "Heating oil and other heating fuel",
+      "Your tank or store, under Land rules.",
+      "Keep the tank above a quarter full in winter (Volume 4)."
+     ],
+     [
+      "Gas cylinders and cartridges",
+      "Check your Land's rules and your gas supplier. Keep it modest.",
+      "Upright, outdoors or in a ventilated shed, out of the sun. Never in a cellar."
+     ]
+    ],
+    [
+     0.2,
+     0.38,
+     0.42
+    ]
+   ],
+   [
+    "small",
+    "Fuel storage at home is regulated by each Land (fire-police and building law), not by one national rule, so limits differ. Check with your municipality or fire brigade. 20 litres in proper cans is a cautious amount for home use."
+   ]
+  ],
+  "v03.water_notices": [
+   [
+    "h2",
+    "Water notices from {water.op}"
+   ],
+   [
+    "table",
+    [
+     [
+      "Notice",
+      "What it means",
+      "What to do"
+     ],
+     [
+      "<b>Boil notice (Abkochgebot)</b>",
+      "Water may contain germs",
+      "Boil before drinking, brushing teeth, making ice or preparing food. Fine for washing and flushing."
+     ],
+     [
+      "<b>Do not drink</b>",
+      "Not safe to drink even if boiled",
+      "Use bottled water for drinking and food. Usually fine for washing and flushing."
+     ],
+     [
+      "<b>Other restrictions</b>",
+      "Wording differs by supplier",
+      "Follow the instructions in the notice. If unsure, use bottled water."
+     ]
+    ],
+    [
+     0.22,
+     0.3,
+     0.48
+    ]
+   ],
+   [
+    "small",
+    "Notices come from your supplier or municipality (website, notice, loudspeaker or radio). Check {water.url} or your bill for the number to call."
+   ]
+  ],
+  "v04.heating_system": [
+   [
+    "h2",
+    "Central heating: boilers, pellets, gas and oil"
+   ],
+   [
+    "side",
+    "ht-oilboiler",
+    [
+     [
+      "h3",
+      "Boiler stopped and a fault light is on (lockout)"
+     ],
+     [
+      "steps",
+      [
+       "Check the obvious: is the timer on, the thermostat turned up, and is there fuel (oil, pellets) or gas supply?",
+       "If your system has a pressure gauge, check it is in the green range in your manual; top up only as the manual shows.",
+       "Press the reset button <b>once</b>. The burner should try to start within a minute.",
+       "If it locks out again, wait 15 minutes and try <b>one</b> more time. If it still won't run, stop and call your heating installer or service technician. Repeated resets can be dangerous."
+      ]
+     ]
+    ],
+    0.32
+   ],
+   [
+    "side",
+    "ht-stove",
+    [
+     [
+      "h3",
+      "Power cut: what still works"
+     ],
+     [
+      "steps",
+      [
+       "Most central heating needs electricity for pumps, controls and ignition, so expect it to stop.",
+       "Tiled stoves and wood stoves work without power. Light them as normal with the flue open.",
+       "Never use a barbecue, gas hob or camping stove to heat a room. Carbon monoxide has no smell.",
+       "After power returns, let the system restart on its own. If it doesn't, check the isolator switch and fuel supply before trying a reset."
+      ]
+     ]
+    ],
+    0.32
+   ],
+   [
+    "callout",
+    "Avoid running out",
+    [
+     "Keep fuel above a quarter, or two weeks of pellets or logs. Order before a cold spell; deliveries can stop in bad weather.",
+     "Store logs and pellets dry, and keep a few days of fuel inside.",
+     "Have the system serviced every year and the flue checked by your chimney sweep."
+    ],
+    "tip"
+   ]
+  ],
+  "v09.radio_rules": [
+   [
+    "callout",
+    "Baofeng-type radios: what the rules actually say",
+    [
+     "Cheap radios like the Baofeng UV-5R are not licence-free just because they can tune 446 MHz. Many ignore EU standards, can be set to amateur or emergency-service frequencies and exceed power limits.",
+     "PMR446 is a licence-free EU band, but only for approved radios with a fixed aerial and about 0.5 W. A Baofeng has a removable aerial and far more power, so don't transmit on PMR446 with it. Check current rules before you rely on any radio.",
+     "Operating an unauthorised radio is an offence: the telecoms authority can seize the set and fines run to several thousand euros.",
+     "Transmitting on amateur bands needs a licence from the telecoms authority (an exam). Local radio clubs help you get started.",
+     "Receiving amateur and PMR channels is normally fine. Never use emergency-service frequencies."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fire_law": [
+   [
+    "callout",
+    "Fire safety & the law",
+    [
+     "Only light fires where it's allowed and safe: a fire pit in your own garden, or a proper fireplace or stove. Open fires in or near forests are restricted, and wildfire bans can apply in dry weather: ask your municipality.",
+     "Clear a 2 m circle, keep water nearby, never leave it, and put it out completely: drown, stir, drown again.",
+     "Burning garden waste is restricted by Land and local rules. Check before you burn anything."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fish_law": [
+   [
+    "callout",
+    "Licences and rules in Austria",
+    [
+     "Fishing rights belong to the owner of a water or a leaseholder, and the rules are set by each Land. Expect to need the owner's or angling club's permit (day ticket) and, in many Länder, a fishing licence or card. A licence alone gives no right to fish a water.",
+     "Close seasons, minimum sizes and bag limits apply to most species, and some waters are catch-and-release only. Protected and rare fish must be released unharmed.",
+     "Austria has no coast. Rules for sea fishing apply only abroad, so check them where you go.",
+     "Before you fish, ask the owner, the club or your Land's fisheries association for the current rules. Rules change."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.trap_law": [
+   [
+    "callout",
+    "Traps and snares: the law in Austria",
+    [
+     "Hunting rights in Austria belong to landowners or hunting leaseholders, and hunting law is set by each Land. Taking wild game without a hunting licence and the right to hunt is poaching, an offence.",
+     "Snares, leg-hold and glue traps are banned or tightly restricted. Treat them as illegal: they injure pets, children and protected animals.",
+     "The lawful routes to wild game are licensed hunting or buying from a registered dealer."
+    ],
+    "danger"
+   ]
+  ],
+  "v15.nuclear": [
+   [
+    "h1",
+    "1. A nuclear or radiological incident nearby"
+   ],
+   [
+    "side",
+    "hz-radio",
+    [
+     [
+      "p",
+      "Austria has no operating nuclear power stations, but nine nuclear facilities lie within 200 km of its borders. The concern is an accident at a plant in a neighbouring country, with radioactive material carried here by the wind."
+     ],
+     [
+      "p",
+      "Radiation monitors across Austria give early warning, and sirens and AT-Alert would announce an incident. Federal advice is to be ready to stay indoors, typically up to two days. Iodine tablets are free from pharmacies for under-18s, pregnant and breastfeeding women, and cheap for adults under 40. Take them only when the authorities tell you to."
+     ]
+    ],
+    0.3
+   ],
+   [
+    "table",
+    [
+     [
+      "What to do",
+      "Why"
+     ],
+     [
+      "Go indoors when the siren sounds (1-minute rising and falling tone) and stay until the all-clear",
+      "Keeps you out of the radioactive air while it passes. Stay away from windows, close windows and doors, switch off ventilation. You don't need to tape gaps."
+     ],
+     [
+      "Follow {radio.national}, oesterreich.gv.at and AT-Alert",
+      "Official advice says which regions and groups are affected"
+     ],
+     [
+      "Take iodine tablets only when told. Over-40s should not take them",
+      "They protect only the thyroid, work best shortly before the cloud arrives, and carry risks for older adults"
+     ],
+     [
+      "Don't eat fresh garden fruit or vegetables; stop collecting rainwater",
+      "Fallout can settle on them. Public water supplies are safe."
+     ]
+    ],
+    [
+     0.45,
+     0.55
+    ]
+   ]
+  ],
+  "v16.grid_rules": [
+   [
+    "callout",
+    "Connecting to the house wiring",
+    [
+     "A plug-in power station with its own panels needs no permission or electrician. Anything wired into the house does.",
+     "Panels and batteries wired into the house must be fitted by {trades.electrician}. Tell {power.op} before you connect: the rules and size limits differ, so ask first.",
+     "Most grid-tied solar systems switch off in a power cut to protect line crews. Backup during a cut needs a system designed for it, with a changeover switch that cuts the house off from the network.",
+     "Ask for the battery's certificate and the installer's sign-off, and give a copy to your insurer."
+    ],
+    "warn"
+   ]
+  ]
+ },
+ "extras": {
+  "back.after_numbers": [
+   [
+    "small",
+    "Power cuts, if you can't find your bill: Wien 0800 500 600 (Wiener Netze), Tirol +43 50708-123 (TINETZ), Vorarlberg +43 5574 9020-189. Deaf or speech-impaired: SMS 0800 133 133 to the police, or the DEC112 app."
+   ]
+  ],
+  "v00.after_risks": [
+   [
+    "small",
+    "Rules, flood levels and avalanche bulletins are run by each Land. Check your address on hora.gv.at for flood risk, and your Land's avalanche service (lawine.at) before mountain trips."
+   ]
+  ],
+  "v10.after_adult": [
+   [
+    "small",
+    "Knives and sprays: pepper spray is a weapon under Austrian law, banned for under-18s, and for genuine self-defence only. As far as is known there is no nationwide knife-carrying ban, but local weapon-ban zones exist and the law may change: check before you carry. Keep knives at home, not in a bag you carry in public."
+   ]
+  ],
+  "v12.after_foraging": [
+   [
+    "small",
+    "Picking rules and wild camping: mushroom and berry limits and camping rules differ by Land and landowner (wild camping is banned in several Länder, with fines up to €14,500 in protected areas). Ask locally first."
+   ]
+  ]
+ }
+}

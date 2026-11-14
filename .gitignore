@@ -1,0 +1,17 @@
+# private household data (never commit)
+profile.local.json
+plans/
+library/
+.env
+.env.*
+*.keystore
+*.pem
+*.key
+
+# build output and caches
+handbook/out/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store

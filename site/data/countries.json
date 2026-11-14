@@ -1,0 +1,63 @@
+[
+ {
+  "code": "ie",
+  "name": "Ireland",
+  "ready": true
+ },
+ {
+  "code": "gb",
+  "name": "United Kingdom",
+  "nations": [
+   "England",
+   "Scotland",
+   "Wales",
+   "Northern Ireland"
+  ],
+  "ready": true
+ },
+ {
+  "code": "fr",
+  "name": "France",
+  "ready": true
+ },
+ {
+  "code": "de",
+  "name": "Germany",
+  "ready": true
+ },
+ {
+  "code": "pl",
+  "name": "Poland",
+  "ready": true
+ },
+ {
+  "code": "at",
+  "name": "Austria",
+  "ready": true
+ },
+ {
+  "code": "ch",
+  "name": "Switzerland",
+  "ready": true
+ },
+ {
+  "code": "nl",
+  "name": "Netherlands",
+  "ready": true
+ },
+ {
+  "code": "es",
+  "name": "Spain",
+  "ready": true
+ },
+ {
+  "code": "pt",
+  "name": "Portugal",
+  "nations": [
+   "Mainland Portugal",
+   "Azores",
+   "Madeira"
+  ],
+  "ready": true
+ }
+]

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ready at Home</title>
+<meta name="description" content="A free household emergency handbook for Ireland. 17 volumes on first aid, power cuts, water, heat, food and planning, plus an offline app with maps, libraries and tools.">
+<meta name="theme-color" content="#a8431f">
+<meta property="og:title" content="Ready at Home: a free household emergency handbook">
+<meta property="og:description" content="17 practical volumes for Irish households, free to read, print and share. Works offline.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ready at Home">
+<meta property="og:image" content="https://readyathome.info/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ready at Home: a free household emergency handbook for Ireland">
+<meta property="og:url" content="https://readyathome.info/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px; }
+  .nav { display: flex; align-items: center; gap: 12px; padding: 14px 0; }
+  .nav .brand { display: flex; gap: 10px; align-items: center; font-weight: 800; font-size: 1.1rem; color: var(--ink); text-decoration: none; flex: 1; }
+  .nav .brand img { width: 32px; height: 32px; border-radius: 8px; }
+  .nav a.l { color: var(--ink); text-decoration: none; font-weight: 600; font-size: .95rem; }
+  @media (max-width: 560px) { .nav a.l { display: none; } }
+  .hero { display: grid; gap: 28px; align-items: center; padding: 28px 0 40px; }
+  @media (min-width: 860px) { .hero { grid-template-columns: 1.1fr 1fr; padding: 48px 0 64px; } }
+  .hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.02; letter-spacing: -.03em; margin: 0 0 .35em; }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero p.lead { font-size: 1.15rem; color: var(--muted); margin: 0 0 1.4em; max-width: 34em; }
+  .cta { display: flex; gap: 10px; flex-wrap: wrap; }
+  .collage { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .collage img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; border-radius: 16px; border: 1px solid var(--line); }
+  .collage img:first-child { grid-row: span 2; aspect-ratio: auto; height: 100%; object-fit: cover; }
+  .facts { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 1.4em; font-size: .9rem; color: var(--muted); }
+  .facts b { color: var(--ink); display: block; font-size: 1.25rem; }
+  section.band { padding: 44px 0; border-top: 1px solid var(--line); }
+  section.band h2 { font-size: clamp(1.5rem, 3.5vw, 2.1rem); margin: 0 0 .3em; letter-spacing: -.02em; }
+  section.band > .wrap > p.sub { color: var(--muted); margin: 0 0 1.6em; max-width: 42em; }
+  .vols { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+  .vol { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+  .vol .bar { height: 8px; }
+  .vol .thumb { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #fff; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+  .vol .in { padding: 14px; flex: 1; display: flex; flex-direction: column; }
+  .vol small { color: var(--muted); font-weight: 700; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
+  .vol h3 { margin: .2em 0 .25em; font-size: 1.08rem; }
+  .vol p { margin: 0 0 .8em; font-size: .88rem; color: var(--muted); flex: 1; }
+  .vol .a { display: flex; gap: 6px; }
+  .feat { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .feat div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .feat .ico { color: var(--accent); width: 28px; height: 28px; }
+  .feat h3 { margin: .4em 0 .25em; font-size: 1.05rem; } .feat p { margin: 0; font-size: .92rem; color: var(--muted); }
+  .tipbox { background: var(--ink); color: var(--paper); border-radius: 18px; padding: 26px; display: grid; gap: 14px; }
+  @media (min-width: 760px) { .tipbox { grid-template-columns: 1fr auto; align-items: center; } }
+  .tipbox p { margin: 0; opacity: .85; }
+  .tipbox .btn { background: var(--accent); color: #fff; }
+  .get { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+  .get .opt { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; }
+  .get .opt.free { border-color: var(--accent); }
+  .get .opt small { color: var(--muted); font-weight: 700; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
+  .get .opt h3 { margin: .2em 0 .3em; font-size: 1.15rem; }
+  .get .opt p { margin: 0 0 1em; font-size: .92rem; color: var(--muted); flex: 1; }
+  #get .note { margin: 1.4em 0 0; font-size: .88rem; color: var(--muted); max-width: 52em; }
+  #get .note a { color: var(--ink); }
+  section.band h2.sm { font-size: 1.3rem; margin: 2.2em 0 .3em; }
+  footer { padding: 30px 0 60px; border-top: 1px solid var(--line); font-size: .88rem; color: var(--muted); }
+  footer .links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="/"><img src="/icons/icon-192.png" alt="">Ready at Home</a>
+    <a class="l" href="#get">Get the book</a><a class="l" href="#volumes">Handbook</a><a class="l" href="#cards">Cards</a><a class="l" href="#app">App</a><a class="l" href="/app/#/digital">Digital prep</a>
+    <button type="button" class="ccbtn" id="ccbtn" aria-haspopup="dialog" aria-label="Country edition: Ireland. Change country" title="Edition: Ireland" hidden>IE &#9662;</button>
+    <a class="btn small" href="/app/">Open the app</a>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Calm, practical help for when the <em>lights go out</em>.</h1>
+      <p class="lead">Ready at Home is a free household emergency handbook for <span data-ed-name>Ireland</span>: power cuts, storms, water, heat, first aid, food and planning. Read it here, print it, or keep it on your phone where it works with no signal.</p>
+      <div class="cta">
+        <a class="btn" href="/pdf/Ready-at-Home-Complete-Binder.pdf" download data-ico="dl">Download the binder (PDF)</a>
+        <a class="btn ghost" href="/app/" data-ico="phone">Open the offline app</a>
+        <a class="btn ghost" href="#get" data-ico="book">Buy the book</a>
+      </div>
+      <div class="facts"><span><b>17</b>volumes</span><span><b>180</b>pages</span><span><b>Free</b>to print &amp; share</span><span><b>Offline</b>once opened</span></div>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <img src="/img/ht-warmroom.jpg" alt="">
+      <img src="/img/fa-kit.jpg" alt="">
+      <img src="/img/st-shelf.jpg" alt="">
+    </div>
+  </section>
+</div>
+
+<section class="band" id="get"><div class="wrap">
+  <h2>Choose how you read it</h2>
+  <p class="sub">The handbook is free to read, download and print. If you would rather have it on your shelf or on a Kindle, the book edition collects all 17 volumes plus a Country Guide for ten European countries in one place.</p>
+  <div class="get">
+    <div class="opt free"><small>Free</small><h3>Download the PDF</h3><p>The complete binder for <span data-ed-name>Ireland</span> as a PDF. Print it at home, save it to your phone, share it.</p>
+      <div><a class="btn" href="/pdf/Ready-at-Home-Complete-Binder.pdf" download data-ico="dl">Download the binder (PDF)</a></div></div>
+    <div class="opt"><small>Printed copy</small><h3>Paperback</h3><p>A4, full colour, 244 pages. The Europe edition: every volume and the Country Guide for Ireland, the UK, France, Germany, Poland, Austria, Switzerland, the Netherlands, Spain and Portugal.</p>
+      <div><a class="btn" id="buy-paperback" href="https://www.amazon.com/dp/B0HRK7X4DX" target="_blank" rel="noopener" data-ico="book">Buy on Amazon</a></div></div>
+    <div class="opt"><small>eBook</small><h3>Kindle edition</h3><p>The same Europe edition for Kindle, phone or tablet. Searchable, with the checklists and country numbers in one file.</p>
+      <div><a class="btn" id="buy-ebook" href="https://www.amazon.com/dp/B0HRJFDN77" target="_blank" rel="noopener" data-ico="phone">Buy on Amazon</a></div></div>
+  </div>
+  <p class="note" id="stores">Other Amazon stores (paperback links): <a data-asin="B0HRK7X4DX" data-tld="com" href="https://www.amazon.com/dp/B0HRK7X4DX" target="_blank" rel="noopener">USA</a>, <a data-asin="B0HRK7X4DX" data-tld="co.uk" href="https://www.amazon.co.uk/dp/B0HRK7X4DX" target="_blank" rel="noopener">UK</a>, <a data-asin="B0HRK7X4DX" data-tld="ie" href="https://www.amazon.ie/dp/B0HRK7X4DX" target="_blank" rel="noopener">Ireland</a>, <a data-asin="B0HRK7X4DX" data-tld="de" href="https://www.amazon.de/dp/B0HRK7X4DX" target="_blank" rel="noopener">Germany</a>, <a data-asin="B0HRK7X4DX" data-tld="fr" href="https://www.amazon.fr/dp/B0HRK7X4DX" target="_blank" rel="noopener">France</a>, <a data-asin="B0HRK7X4DX" data-tld="es" href="https://www.amazon.es/dp/B0HRK7X4DX" target="_blank" rel="noopener">Spain</a>, <a data-asin="B0HRK7X4DX" data-tld="it" href="https://www.amazon.it/dp/B0HRK7X4DX" target="_blank" rel="noopener">Italy</a>, <a data-asin="B0HRK7X4DX" data-tld="nl" href="https://www.amazon.nl/dp/B0HRK7X4DX" target="_blank" rel="noopener">Netherlands</a>, <a data-asin="B0HRK7X4DX" data-tld="pl" href="https://www.amazon.pl/dp/B0HRK7X4DX" target="_blank" rel="noopener">Poland</a>, <a data-asin="B0HRK7X4DX" data-tld="se" href="https://www.amazon.se/dp/B0HRK7X4DX" target="_blank" rel="noopener">Sweden</a>, <a data-asin="B0HRK7X4DX" data-tld="com.be" href="https://www.amazon.com.be/dp/B0HRK7X4DX" target="_blank" rel="noopener">Belgium</a>, <a data-asin="B0HRK7X4DX" data-tld="ca" href="https://www.amazon.ca/dp/B0HRK7X4DX" target="_blank" rel="noopener">Canada</a>, <a data-asin="B0HRK7X4DX" data-tld="com.au" href="https://www.amazon.com.au/dp/B0HRK7X4DX" target="_blank" rel="noopener">Australia</a>. The eBook is sold in the same stores. Buying the book helps keep the free version free. The free PDFs stay free either way.</p>
+</div></section>
+
+<section class="band" id="volumes"><div class="wrap">
+  <h2>The handbook</h2>
+  <p class="sub">Start with Volume 0, then dip into whatever fits your home. Every volume can be read on screen or downloaded as a print-ready PDF.</p>
+  <p class="edline" id="edline" hidden>Edition: <b data-ed-label>Ireland</b> · <button type="button" class="linkish" data-pick-country>Change country</button></p>
+  <div class="vols"><!--VOLS--><article class="vol"><div class="bar" style="background:#3A3F44"></div><img class="thumb" src="/img/ht-warmroom.jpg" alt="" loading="lazy"><div class="in"><small>Volume 0</small><h3>Start Here</h3><p>Household plan &amp; emergency numbers</p><div class="a"><a class="btn small" href="/app/#/read/0">Read</a><a class="btn small ghost" href="/pdf/RAH-00-Start-Here.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#2F5D46"></div><img class="thumb" src="/img/fd-dehydrator.jpg" alt="" loading="lazy"><div class="in"><small>Volume 1</small><h3>Just Add Water</h3><p>Home-dehydrated emergency meals</p><div class="a"><a class="btn small" href="/app/#/pdf/1">Read</a><a class="btn small ghost" href="/pdf/RAH-01-Just-Add-Water.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#1F4E79"></div><img class="thumb" src="/img/pw-station.jpg" alt="" loading="lazy"><div class="in"><small>Volume 2</small><h3>Power Cuts &amp; Storms</h3><p>Getting through long outages</p><div class="a"><a class="btn small" href="/app/#/read/2">Read</a><a class="btn small ghost" href="/pdf/RAH-02-Power-Cuts-and-Storms.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#1C7C8C"></div><img class="thumb" src="/img/wt-barrels.jpg" alt="" loading="lazy"><div class="in"><small>Volume 3</small><h3>Water &amp; Sanitation</h3><p>Storing, treating, toilets</p><div class="a"><a class="btn small" href="/app/#/read/3">Read</a><a class="btn small ghost" href="/pdf/RAH-03-Water-and-Sanitation.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#A8462F"></div><img class="thumb" src="/img/ht-stove.jpg" alt="" loading="lazy"><div class="in"><small>Volume 4</small><h3>Cooking &amp; Warmth</h3><p>Without mains power</p><div class="a"><a class="btn small" href="/app/#/read/4">Read</a><a class="btn small ghost" href="/pdf/RAH-04-Cooking-and-Warmth.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#B3261E"></div><img class="thumb" src="/img/fa-kit.jpg" alt="" loading="lazy"><div class="in"><small>Volume 5</small><h3>First Aid</h3><p>Step-by-step emergency care</p><div class="a"><a class="btn small" href="/app/#/read/5">Read</a><a class="btn small ghost" href="/pdf/RAH-05-First-Aid.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#7B3A6B"></div><img class="thumb" src="/img/sy-thermo.jpg" alt="" loading="lazy"><div class="in"><small>Volume 6</small><h3>Symptoms &amp; Home Care</h3><p>Red flags, minor illness, medicines</p><div class="a"><a class="btn small" href="/app/#/read/6">Read</a><a class="btn small ghost" href="/pdf/RAH-06-Symptoms-and-Home-Care.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#4D5A63"></div><img class="thumb" src="/img/hs-stopcock.jpg" alt="" loading="lazy"><div class="in"><small>Volume 7</small><h3>Home Systems &amp; Repairs</h3><p>Shut-offs, leaks, storm damage, floods</p><div class="a"><a class="btn small" href="/app/#/read/7">Read</a><a class="btn small ghost" href="/pdf/RAH-07-Home-Systems-and-Repairs.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#C0561C"></div><img class="thumb" src="/img/fs-extinguisher.jpg" alt="" loading="lazy"><div class="in"><small>Volume 8</small><h3>Fire Safety &amp; Security</h3><p>Alarms, escape plans, extinguishers</p><div class="a"><a class="btn small" href="/app/#/read/8">Read</a><a class="btn small ghost" href="/pdf/RAH-08-Fire-Safety-and-Security.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#3D5A80"></div><img class="thumb" src="/img/cm-radio.jpg" alt="" loading="lazy"><div class="in"><small>Volume 9</small><h3>Communications</h3><p>Family plan, radios, signals</p><div class="a"><a class="btn small" href="/app/#/read/9">Read</a><a class="btn small ghost" href="/pdf/RAH-09-Communications.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#6E7A1E"></div><img class="thumb" src="/img/gb-gymbag.jpg" alt="" loading="lazy"><div class="in"><small>Volume 10</small><h3>Grab Bags &amp; Kits</h3><p>72-hour, car, child &amp; pet kits</p><div class="a"><a class="btn small" href="/app/#/read/10">Read</a><a class="btn small ghost" href="/pdf/RAH-10-Grab-Bags-and-Kits.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#8A6A2F"></div><img class="thumb" src="/img/st-shelf.jpg" alt="" loading="lazy"><div class="in"><small>Volume 11</small><h3>Pantry &amp; Stockpile</h3><p>A 30-day food store you rotate</p><div class="a"><a class="btn small" href="/app/#/read/11">Read</a><a class="btn small ghost" href="/pdf/RAH-11-Pantry-and-Stockpile.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#3F6B47"></div><img class="thumb" src="/img/of-firekit.jpg" alt="" loading="lazy"><div class="in"><small>Volume 12</small><h3>Outdoor Skills</h3><p>Fire, shelter, knots, navigation</p><div class="a"><a class="btn small" href="/app/#/read/12">Read</a><a class="btn small ghost" href="/pdf/RAH-12-Outdoor-Skills.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#A3456F"></div><img class="thumb" src="/img/kd-fort.jpg" alt="" loading="lazy"><div class="in"><small>Volume 13</small><h3>Kids, Morale &amp; Wellbeing</h3><p>Keeping people okay</p><div class="a"><a class="btn small" href="/app/#/read/13">Read</a><a class="btn small ghost" href="/pdf/RAH-13-Kids-Morale-and-Wellbeing.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#365C72"></div><img class="thumb" src="/img/ok-server.jpg" alt="" loading="lazy"><div class="in"><small>Volume 14</small><h3>Offline Knowledge &amp; Media</h3><p>Libraries, maps &amp; media without internet</p><div class="a"><a class="btn small" href="/app/#/read/14">Read</a><a class="btn small ghost" href="/pdf/RAH-14-Offline-Knowledge-and-Media.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#5E4B7A"></div><img class="thumb" src="/img/hz-radio.jpg" alt="" loading="lazy"><div class="in"><small>Volume 15</small><h3>Other Emergencies</h3><p>Radiation, chemicals, heat, illness, cut off</p><div class="a"><a class="btn small" href="/app/#/read/15">Read</a><a class="btn small ghost" href="/pdf/RAH-15-Other-Emergencies.pdf" download>PDF</a></div></div></article><article class="vol"><div class="bar" style="background:#5C2E3E"></div><img class="thumb" src="/img/wt-rainbutt.jpg" alt="" loading="lazy"><div class="in"><small>Volume 16</small><h3>The Long Haul</h3><p>3 months and beyond (optional Level 4)</p><div class="a"><a class="btn small" href="/app/#/read/16">Read</a><a class="btn small ghost" href="/pdf/RAH-16-The-Long-Haul.pdf" download>PDF</a></div></div></article><!--/VOLS--></div>
+  <h2 class="sm" id="cards">Printable cards</h2>
+  <p class="sub">Single pages to print and keep on the fridge, in the first-aid kit or in the car.</p>
+  <div class="vols">
+    <article class="vol"><div class="bar" style="background:#B3261E"></div><img class="thumb" src="/img/fa-cpr.jpg" alt="" loading="lazy"><div class="in"><h3>CPR</h3><p>Hands-only CPR, step by step</p><div class="a"><a class="btn small" href="/app/#/pdf/card/CPR">View</a><a class="btn small ghost" href="/pdf/RAH-Card-CPR.pdf" download>PDF</a></div></div></article>
+    <article class="vol"><div class="bar" style="background:#A8462F"></div><img class="thumb" src="/img/fa-backblows.jpg" alt="" loading="lazy"><div class="in"><h3>Choking</h3><p>Back blows and abdominal thrusts</p><div class="a"><a class="btn small" href="/app/#/pdf/card/Choking">View</a><a class="btn small ghost" href="/pdf/RAH-Card-Choking.pdf" download>PDF</a></div></div></article>
+    <article class="vol"><div class="bar" style="background:#1C7C8C"></div><img class="thumb" src="/img/fa-recovery.jpg" alt="" loading="lazy"><div class="in"><h3>Recovery position</h3><p>For someone breathing but not responding</p><div class="a"><a class="btn small" href="/app/#/pdf/card/Recovery-Position">View</a><a class="btn small ghost" href="/pdf/RAH-Card-Recovery-Position.pdf" download>PDF</a></div></div></article>
+    <article class="vol"><div class="bar" style="background:#3A3F44"></div><img class="thumb" src="/img/hs-board.jpg" alt="" loading="lazy"><div class="in"><h3>Household plan</h3><p>Fill in and keep on the fridge</p><div class="a"><a class="btn small" href="/app/#/pdf/card/Household-Plan">View</a><a class="btn small ghost" href="/pdf/RAH-Card-Household-Plan.pdf" download>PDF</a></div></div></article>
+  </div>
+</div></section>
+
+<section class="band" id="app"><div class="wrap">
+  <h2>An app that works with no signal</h2>
+  <p class="sub">Open <a href="/app/">readyathome.info/app</a> on any phone, tablet or computer and add it to your home screen. Everything is saved on the device, and nothing you type leaves it.</p>
+  <div class="feat">
+    <div><span data-ico="book"></span><h3>The whole handbook</h3><p>All volumes with pictures and search, readable offline, plus the PDFs.</p></div>
+    <div><span data-ico="phone"></span><h3>Emergency numbers</h3><p>Tap to call 112, ESB, gas, water and support lines. Read out your GPS location.</p></div>
+    <div><span data-ico="map"></span><h3>Offline maps</h3><p>How to save any country or region so navigation works without mobile data.</p></div>
+    <div><span data-ico="library"></span><h3>Offline library</h3><p>Curated free downloads: medical guides, Wikipedia, repair, education, sacred texts, music.</p></div>
+    <div><span data-ico="chip"></span><h3>Digital prep &amp; local AI</h3><p>Ready-made download packages and how to run an AI model on your own phone.</p></div>
+    <div><span data-ico="heart"></span><h3>Wellbeing</h3><p>Guided box breathing, a 10-minute movement routine and calm practices.</p></div>
+    <div><span data-ico="tools"></span><h3>Tools</h3><p>Screen torch and SOS signal, whistle, compass and a water calculator.</p></div>
+    <div><span data-ico="plan"></span><h3>Household plan</h3><p>Meeting points, shut-off valves and kit expiry dates, kept on your device.</p></div>
+  </div>
+  <p style="margin-top:1.4em"><a class="btn" href="/app/">Open the app</a></p>
+</div></section>
+
+<section class="band" id="tip" hidden><div class="wrap">
+  <div class="tipbox"><div><h2 style="color:inherit;margin:0 0 .3em">Free, and staying free</h2><p id="tiptext"></p></div><a class="btn" id="tiplink" href="#" target="_blank" rel="noopener">Leave a tip</a></div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b>Ready at Home</b> is general guidance for households, not official advice. In an emergency call <a href="tel:112">112</a> or 999 and follow the emergency services, the HSE, Met Éireann and your county council.</p>
+  <p id="ed"></p>
+  <p class="links"><a href="https://readyathome.info" target="_blank" rel="noopener">readyathome.info</a><a href="https://github.com/tlennon-ie/ready-at-home-local/issues" target="_blank" rel="noopener">Report a mistake on GitHub</a><a href="/privacy">Privacy</a><a id="fb" href="#" hidden>Report a mistake or suggest something</a></p>
+</div></footer>
+
+<script src="/assets/config.js"></script>
+<script src="/assets/edition.js"></script>
+<script>
+(function () {
+  var C = window.RAH_CONFIG || {};
+  var P = {
+    dl: '<path d="M12 4v11M7 10l5 5 5-5"/><path d="M5 20h14"/>',
+    phone: '<path d="M5 3h4l2 5-2.5 1.5a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/>',
+    book: '<path d="M4 4h6a3 3 0 013 3v13a2 2 0 00-2-2H4z"/><path d="M20 4h-6a3 3 0 00-3 3"/><path d="M20 4v14h-7"/>',
+    map: '<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
+    library: '<rect x="3" y="4" width="4" height="16" rx="1"/><rect x="9" y="4" width="4" height="16" rx="1"/><path d="M15.5 5.2l3.9-1 3.6 14.7-3.9 1z"/>',
+    chip: '<rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/>',
+    heart: '<path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/>',
+    tools: '<path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/>',
+    plan: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3"/><path d="M9 11h6M9 15h4"/>',
+    cross: '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>',
+    shield: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>'
+  };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  document.querySelectorAll("[data-ico]").forEach(function (el) {
+    el.insertAdjacentHTML("afterbegin", '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">' + (P[el.dataset.ico] || "") + "</svg>");
+  });
+  var twa = false;
+  try { twa = document.referrer.indexOf("android-app://info.readyathome.app") === 0 || /[?&]src=twa\b/.test(location.search); if (twa) localStorage.setItem("rah-twa", "1"); else twa = localStorage.getItem("rah-twa") === "1"; } catch (e) {}
+  if (C.tipUrl && !twa) {
+    document.getElementById("tip").hidden = false;
+    document.getElementById("tiptext").textContent = C.tipText || "";
+    document.getElementById("tiplink").href = C.tipUrl;
+  }
+  var setFooter = function (label) {
+    document.getElementById("ed").innerHTML = (C.edition ? esc(C.edition) + " · " : "") + (label ? "Edition: " + esc(label) + " · " : "") + 'Free to print and share (<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener license">CC BY-NC 4.0</a>).';
+  };
+  setFooter("");
+  /* Country edition (assets/edition.js). Without JavaScript the page stays on the Irish edition and its /pdf/ links. */
+  var STORE = { ie: "ie", gb: "co.uk", fr: "fr", de: "de", at: "de", ch: "de", nl: "nl", es: "es", pt: "es", pl: "pl" };
+  var setStore = function (code) {
+    var tld = STORE[code] || "com";
+    [["buy-paperback", "B0HRK7X4DX"], ["buy-ebook", "B0HRJFDN77"]].forEach(function (p) {
+      var a = document.getElementById(p[0]); if (a) a.href = "https://www." + "amazon." + tld + "/dp/" + p[1];
+    });
+  };
+  var ED = window.RAH_EDITION;
+  if (ED) {
+    var applyEdition = function (e) {
+      var label = ED.label(e);
+      document.querySelectorAll('a[href^="/pdf/"]').forEach(function (a) {
+        var orig = a.getAttribute("data-pdf") || a.getAttribute("href"), m = orig.match(/^\/pdf\/(?:[a-z]{2}\/)?([^\/]+\.pdf)$/);
+        if (!m) return;
+        a.setAttribute("data-pdf", orig);
+        a.setAttribute("href", "/pdf/" + e.code + "/" + m[1]);
+      });
+      document.querySelectorAll("[data-ed-name]").forEach(function (el) { el.textContent = e.name; });
+      document.querySelectorAll("[data-ed-label]").forEach(function (el) { el.textContent = label; });
+      var b = document.getElementById("ccbtn");
+      b.textContent = e.code.toUpperCase() + " \u25BE";
+      b.setAttribute("aria-label", "Country edition: " + label + ". Change country");
+      b.title = "Edition: " + label;
+      b.hidden = false;
+      document.getElementById("edline").hidden = false;
+      document.documentElement.setAttribute("data-edition", e.code);
+      setStore(e.code);
+      setFooter(label);
+    };
+    applyEdition(ED.current());
+    document.getElementById("ccbtn").addEventListener("click", function () { ED.openPicker(this); });
+    document.addEventListener("click", function (ev) { var t = ev.target.closest && ev.target.closest("[data-pick-country]"); if (t) { ev.preventDefault(); ED.openPicker(t); } });
+    addEventListener("rah:edition", function (ev) { applyEdition(ev.detail.edition); });
+    ED.resolve().then(function (e) {
+      applyEdition(e);
+      if (e.note) { var nav = document.querySelector("header.nav"); ED.mountNote(e.note, nav.parentNode, nav.nextSibling); }
+    });
+  }
+  if (C.contactEmail) {
+    var fb = document.getElementById("fb");
+    fb.href = "mailto:" + C.contactEmail + "?subject=" + encodeURIComponent("Ready at Home: feedback") + "&body=" + encodeURIComponent("Page: " + location.href + "\n\nWhat I noticed or would suggest:\n\n");
+    fb.hidden = false;
+  }
+  try { var t = localStorage.getItem("rah-theme"); t = t && JSON.parse(t); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  if ("serviceWorker" in navigator) addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
+})();
+</script>
+</body>
+</html>

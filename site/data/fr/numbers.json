@@ -1,0 +1,57 @@
+[
+ [
+  "Emergency services",
+  "112 (15/17/18)",
+  "15 medical, 17 police, 18 fire; 114 SMS/video"
+ ],
+ [
+  "Enedis",
+  "09 72 67 50 XX",
+  "Power cuts, fallen lines (24/7). XX = département"
+ ],
+ [
+  "GRDF",
+  "0 800 47 33 33",
+  "Smell of gas (24/7). Call from outside the house."
+ ],
+ [
+  "Your water operator",
+  "",
+  "Water outages, burst mains (number on your bill)"
+ ],
+ [
+  "Duty pharmacy",
+  "32 37",
+  "Open pharmacy at night and Sundays (€0.35/min)"
+ ],
+ [
+  "Urgent doctor",
+  "15 (116 117 in some areas)",
+  "Medical advice, out-of-hours doctor"
+ ],
+ [
+  "Poison centre (any of 8)",
+  "01 40 05 48 48",
+  "Swallowed or touched something harmful (24/7)"
+ ],
+ [
+  "Suicide prevention",
+  "31 14",
+  "Anyone struggling to cope (24/7, free)"
+ ],
+ [
+  "Children in danger",
+  "119",
+  "Children and worried adults (24/7, free)"
+ ],
+ [
+  "Your mairie",
+  "",
+  "Roads, flooding, local emergency centres"
+ ],
+ [
+  "Météo-France",
+  "vigilance.meteofrance.fr",
+  "Weather warnings (vigilance)"
+ ]
+]

@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "code": "pl",
+  "name": "Poland",
+  "name_the": "Poland",
+  "adjective": "Polish",
+  "nations": [],
+  "language_note": "English is the handbook language. Polish is the official language; expect Polish when you call 112. The NFZ patient line also helps in English.",
+  "checked": "November 2026",
+  "currency": {
+   "code": "PLN",
+   "single": "{n} zł",
+   "range": "{lo}-{hi} zł",
+   "thousands": " ",
+   "per_eur": 4.25
+  }
+ },
+ "strings": {
+  "emergency.numbers": "112",
+  "emergency.slash": "112",
+  "emergency.short": "112",
+  "emergency.icon": "112",
+  "emergency.card_sub": "Any phone, any network, free",
+  "power.op": "your network operator",
+  "power.op_short": "your operator",
+  "power.number": "991",
+  "power.map": "your operator's outage map",
+  "power.map_where": "operator's site or app",
+  "gas.op": "the gas emergency service",
+  "gas.number": "992",
+  "water.op": "your water company",
+  "water.op_long": "Water and sewage emergency",
+  "water.number": "994",
+  "water.url": "your gmina's website",
+  "poisons.name": "emergency services",
+  "poisons.number": "112 or 999",
+  "poisons.hours": "24/7",
+  "crisis.line": "Crisis line 116 123",
+  "police.name": "police",
+  "weather.service": "IMGW-PIB",
+  "radio.national": "Polskie Radio",
+  "local.council": "your gmina office",
+  "local.council_cap": "Your gmina office",
+  "local.council_poss": "your gmina's",
+  "local.other_area": "another region",
+  "local.recycling": "your gmina's waste point",
+  "trades.electrician": "a qualified, licensed electrician",
+  "health.gp": "family doctor",
+  "health.ooh_doctor": "night and holiday doctor",
+  "health.ooh_service": "night and holiday care",
+  "address.code": "Town / gmina",
+  "id.number_doc": "PESEL numbers",
+  "shop.name": "Biedronka",
+  "currency.few": "a few złoty",
+  "currency.coin_ref": "a 5 zł coin",
+  "brand.ors": "Gastrolit",
+  "brand.antiseptic": "Octenisept, Sudocrem",
+  "brand.milk_powder": "Mlekovita",
+  "brand.stock_cube": "Knorr / Maggi",
+  "brand.gravy": "instant gravy powder",
+  "back.numbers_note": "Numbers checked November 2026. Write in {local.council}'s number above (the gmina is your local council) and your own local numbers (family doctor, pharmacy, vet, neighbours) in Volume 0.",
+  "home.fuel_shutoff": "Heating shut-off",
+  "home.fuel_shutoff_short": "Heating valve",
+  "v00.cover_risks": "Poland's most likely emergencies, ranked",
+  "v00.season_label": "Every October",
+  "v00.season_text": "Winter-ready: coal, wood or gas stocked, chimney and flue checked, CO detector tested, gutters cleared, car winter kit in the boot.",
+  "v00.three_things_warmth": "<b>Warmth and light.</b> Storms and winter outages are likely; blackouts can last days. Plan for that (Vols 2, 4).",
+  "v00.likely_title": "What's actually likely in Poland",
+  "v00.likely_text": "Prepare for the emergencies you're most likely to face, not the dramatic ones. In September 2024 floods hit Lower Silesia and Opole, and storms are a common cause of mass power cuts. Poland's official Safety Handbook asks every household to keep food and water for at least 3 days and warns that a blackout may last several days.",
+  "v00.risk_caption": "Figure 1. A rough guide for a typical household. Move the dots for your own situation (e.g. if you're on a private well, a power cut also means no water).",
+  "v00.warnings_intro": "{weather.service} issues <b>Yellow</b>, <b>Orange</b> and <b>Red</b> weather warnings (degrees 1-3). Treat them as triggers:",
+  "v02.intro": "Storms are the most common cause of long power cuts in Poland. {weather.service} warnings usually give you some time to prepare, which is enough to do everything on this page.",
+  "v02.warning_heading": "When a Yellow or Orange warning is issued",
+  "v02.priority_register": "Ask your supplier and network operator whether they keep a register for medical-equipment users.",
+  "v02.radio_bullet": "Keep a wind-up or battery radio, ideally with long wave. {radio.national} and regional stations give official updates.",
+  "v02.high_draw": "Kettles, heaters, ovens and electric water heaters use far too much. Use gas or flasks.",
+  "v02.solar_note": "Rough yields for Poland, panel facing south and angled to the sun. Cloud cuts output a lot.",
+  "v02.generator_backfeed": "Never plug a generator into a wall socket or wire it to the fuse board. It can send power back down the lines to repair crews. To power house circuits, have {trades.electrician} fit a changeover switch.",
+  "v02.gas_smell": "A smell of gas (rotten eggs) is different: leave and call {gas.op} on {gas.number} from outside.",
+  "v03.rural_title": "Why this matters more in rural Poland",
+  "v03.rural_text": "If your house is on a private well or relies on an electric pump, a power cut is also a water cut. Electric water heaters, pressure pumps and many boilers stop too. Store water as if your taps will fail whenever the power does.",
+  "v03.rain_butt": "Fit a water butt to a downpipe with a diverter kit (130-250 zł). A 200 L butt can fill after a day or two of steady rain.",
+  "v03.still_yield": "in Polish weather expect a few hundred millilitres a day at best.",
+  "v03.cylinder_off": "Turn off the water heater and boiler first.",
+  "v03.attic_tank": "The hot water tank or a clean toilet cistern (treat first).",
+  "v04.cover_heating": "Radiators, boilers, stoves and lighting a proper fire",
+  "v04.solid_fuel_rules": "Rules on solid fuels and old stoves differ by region, so check with {local.council}. Burn only dry, seasoned wood or good-quality fuel, and never rubbish.",
+  "v04.house_cools": "Without heating, a typical home cools over a day or two in winter, and faster in an old or uninsulated building. That's manageable if you heat people rather than the whole house.",
+  "firstaid.course_orgs": "Polish Red Cross (PCK), Volunteer Fire Brigades (OSP), or a local first aid course",
+  "v05.aed_where": "Find your nearest AEDs now; the free Pierwszy Ratownik app shows many on a map.",
+  "v05.antibiotic_creams": "Ask a pharmacist before using antibiotic creams. For wounds that look infected, see a pharmacist or family doctor.",
+  "v06.doctor_today": "Your family doctor, night and holiday care, or the emergency department (SOR). For worsening or very painful problems, babies, older people and long-term illness.",
+  "v06.uti_help": "Burning or frequent passing of urine: family doctor or night care",
+  "v06.emergency_supply": "If you run low in an emergency, ask a pharmacy: a pharmacist can issue a prescription (recepta farmaceutyczna) when your health is at risk. Pack limits and cost vary, so ask.",
+  "v07.flood_warning": "Get the RSO app and check {weather.service} warnings. Know your flood risk (wody.isok.gov.pl).",
+  "v07.snow_fuel": "Keep coal, wood or gas stocked through winter; deliveries may stop in bad weather.",
+  "v07.water_also_know": "Where the main valve is; how to drain the system",
+  "v07.water_off_card": "Close the main water valve fully. If water is coming through a ceiling, also switch off power to that area.",
+  "v07.drain_down_card": "Open all cold taps and flush toilets to empty the pipes. Turn off the boiler and water heater.",
+  "v08.community_title": "Know your neighbours",
+  "v08.community_text": "Agree with neighbours how you'll check on each other.",
+  "v08.report_text": "Crime in progress: {emergency.short} or 997. For anything else, contact your local police station.",
+  "v08.keysafe_std": "independently security-rated",
+  "v09.ladder_radio": "A battery or wind-up radio: {radio.national} and its regional stations carry official updates.",
+  "v09.alerts_note": "Alert RCB sends a free text to every phone in an area when life or health is under direct threat, and you can't opt out. Cell broadcast is planned for 2027, so keep a radio too ({radio.national}).",
+  "v09.mesh_region": "Set the region to <b>EU_868</b> (the setting for Poland).",
+  "v10.cash_notes": "Mostly 10, 20 and 50 zł notes plus coins: nobody can change a 200 zł note in an emergency.",
+  "v11.store_where": "Cool, dry and dark: a pantry, a dry cellar, a spare room. Not a damp shed or a hot attic.",
+  "v11.heating_fuel": "Coal or dry logs stocked, if you heat with solid fuel",
+  "v12.sun_by_day": "By day in Poland: the sun rises roughly east, is due south around 11.30 am-12 noon in winter (12.30-1 pm in summer time), and sets roughly west.",
+  "maps.paper_long": "GUGiK (national mapping office) topographic maps 1:25,000 / 1:50,000",
+  "maps.paper_short": "GUGiK topographic maps 1:25,000 / 1:50,000",
+  "v12.foraging": "Only eat a wild plant or mushroom if you're completely sure what it is. Deadly species such as the death cap look like edible mushrooms. Easy, well-known options are blackberries (late summer) and young nettle tops (cooked like spinach, picked with gloves). Leave wild mushrooms to experts.",
+  "v12.shellfish_check": "Before gathering, ask the local authority or sanitary inspectorate (Sanepid) about any shellfish or algae warning for that coast.",
+  "v12.game_risk": "Tularaemia ('rabbit fever') is a risk from hares and rabbits in much of Europe, so assume it could occur here too; wild game can also carry other infections, fleas and worms.",
+  "v13.kids_cards": "Card games (snap, rummy, Piotruś)",
+  "v13.adult_cards": "Card games: tysiąc, rummy, bridge, poker for matches.",
+  "v14.maps_backup": "Your region, Poland, and anywhere you might travel (Section 3)",
+  "v14.maps_download": "Download Poland in Organic Maps (check its size first), plus anywhere you travel.",
+  "v15.cover_nuclear": "Radiation incidents, and what the authorities advise",
+  "v15.intro": "Most emergencies in Poland are storms, floods and power cuts (Volumes 2-4). This volume covers the less likely ones calmly and briefly, so you know where to look and what official advice to expect.",
+  "v15.heat_intro": "Many Polish homes can get uncomfortably hot in a heatwave, especially top-floor flats. Older people, babies and people with heart or lung conditions feel it most.",
+  "v15.fuel_check": "Fuel: coal or logs in, gas cylinder or cartridges",
+  "v15.cut_off_help": "If someone needs medical help and roads are closed, call {emergency.short}: the emergency services and the fire brigades (PSP and OSP) have vehicles for these conditions.",
+  "v01.potatoes": "Vineta Potatoes",
+  "ref.language": "Polish. English Safety Handbook exists; NFZ patient line helps in English, Ukrainian and Russian. Expect Polish on 112 (UNVERIFIED: English-speaking operators).",
+  "ref.address_system": "No address code to read out: give street, number and town. AML for 112 is not live (press, Jan 2025: about 2027). UNVERIFIED: whether services use what3words.",
+  "ref.emergency_numbers": "112 general (17 CPR centres); 997 police, 998 fire, 999 ambulance, 986 municipal police, 987 voivodeship crisis centre; 985 mountain/sea rescue, TOPR +48 601 100 300; water rescue 601 100 100 (not a free state line).",
+  "ref.emergency_text": "SMS to 112 not live (press, May 2025). Alarm112 app for deaf and hard-of-hearing (UNVERIFIED: current registration steps; source c.2017). NFZ line has sign-language video chat.",
+  "ref.health_line": "TIP (NFZ) 800 190 590, free, 24/7, information not triage. Night and holiday care Mon-Fri 18:00-08:00 and public holidays (UNVERIFIED: weekend cover). SOR without referral.",
+  "ref.poisons": "UNVERIFIED: public poison-centre numbers and hours not confirmed (centres in Gdańsk, Kraków, Poznań, Warsaw). Pack says call 112 or 999 and go to an SOR.",
+  "ref.crisis_lines": "116 123 (emotional crisis, 24/7 per Ministry of Health); Centrum Wsparcia 800 70 22 22 (adults, 24/7); addiction 800 199 990 (16:00-21:00 daily). UNVERIFIED: 116 123 hours on operator page.",
+  "ref.child_line": "116 111 (Fundacja Dajemy Dzieciom Siłę; hours not stated); Ombudsman for Children 800 12 12 12. Niebieska Linia 800 120 002: 24 h per gov.pl pages, UNVERIFIED by operator.",
+  "ref.power": "991 national power-fault number (free; not part of 112). DSOs: PGE, Tauron, Enea, Energa, Stoen (Warsaw). UNVERIFIED: DSO areas and own apps/maps, priority register for medical users.",
+  "ref.gas": "992 national gas emergency number.",
+  "ref.water": "994 water and sewage emergency; 993 district heating. UNVERIFIED: national boil-water notice procedure and notice names (notices issued locally by water company or Sanepid).",
+  "ref.weather": "IMGW-PIB: degrees 1-3 = Yellow, Orange, Red; hydrological warnings also in 3 degrees (hydro.imgw.pl). UNVERIFIED: IMGW's own criteria page not read (county-office summary used).",
+  "ref.public_alerts": "Alert RCB SMS via operators (free, no opt-out, county minimum); RSO app; sirens (3 min rising/falling = alarm, 3 min steady = all clear). Cell broadcast planned by late 2027 (press). Alert RCB in mObywatel: UNVERIFIED if live.",
+  "ref.broadcaster": "Polskie Radio and regional stations; Program 1 on 225 kHz long wave (UNVERIFIED: whether it continues); RSO on TVP teletext 190 and TVP Regionalna 430. UNVERIFIED: designated emergency broadcaster.",
+  "ref.booklet_title": "Poradnik bezpieczeństwa (Safety Handbook)",
+  "ref.booklet_url": "https://www.gov.pl/poradnikbezpieczenstwa",
+  "ref.booklet_pdf": "https://www.gov.pl/attachment/a49ade17-3be5-4b55-b862-6dc4188d2d1b",
+  "ref.civil_protection": "MSWiA, RCB, State Fire Service (PSP), Volunteer Fire Brigades (OSP); Civil Defence Corps under the Act of 5 Dec 2024 (in force 1 Jan 2025).",
+  "ref.firstaid_orgs": "Polish Red Cross (PCK); Volunteer Fire Brigades association (ZOSP RP).",
+  "ref.aed_apps": "Pierwszy Ratownik app (ZOSP RP with PZU; press, Mar 2026; 8,500+ AEDs). UNVERIFIED: official national AED registry.",
+  "ref.pharmacy_rules": "A pharmacist may issue a prescription (recepta farmaceutyczna) for any medicine when health is at risk. UNVERIFIED: pack limits, excluded drugs, payment; prescription status of antibiotic creams.",
+  "ref.fuel_storage_law": "Fire-protection regulation of 7 June 2010 (Dz.U. 2023 poz. 822) s.8, s.11: attached garage up to 100 m2 20 L petrol or 60 L diesel; freestanding non-combustible 200 L. UNVERIFIED: later amendments, car-transport limits (press).",
+  "ref.generator_rules": "UNVERIFIED: no official Polish source on back-feed or changeover switches. Printed advice is general safety practice; the Safety Handbook only says consider a generator.",
+  "ref.radio_rules": "CB licence-free (Dz.U. 2022 poz. 567). UNVERIFIED: PMR446 licence-free (annexes unreadable; 2021 press). Amateur needs UKE permit and exam. UKE found all seven Baofeng models used non-compliant frequencies.",
+  "ref.knife_law": "UNVERIFIED: pocket knives are not 'broń biała' and no blade-length rule; Petty Offences Code art. 50a (intent circumstances; penalty from a 2015 commentary). Pepper spray needs no permit (art. 11 pkt 6).",
+  "ref.outdoor_rules": "No fires in forests or within 100 m of the edge except marked places; wild camping only in 'Zanocuj w lesie' areas (9 people, 2 nights). UNVERIFIED: rainwater-harvesting rules; ban on burning household rubbish.",
+  "ref.fishing_law": "UNVERIFIED: not researched. Printed text assumes an angling card (karta wędkarska) plus a permit for the water, with seasons and limits; Baltic rules differ. Needs a Polish reviewer.",
+  "ref.shellfish": "UNVERIFIED: no Polish public shellfish-toxin map found; printed text sends readers to the local authority or Sanepid. Cooking does not destroy algal toxins.",
+  "ref.trapping_law": "UNVERIFIED: Polish hunting and snare law not researched. Pack uses the banned-snares template (no how-to) and says hunting is generally limited to licensed hunters. Needs a Polish reviewer.",
+  "ref.nuclear_policy": "No operating nuclear plant (general knowledge; UNVERIFIED: MARIA reactor, planned plants). Iodine not pre-distributed: gmina points, take only when announced, ideally within 2 h (voivodeship offices, 2022-23).",
+  "ref.hazards": "Floods; storms and long power cuts; prolonged blackout; air attack and military threats; heatwaves, snow and frost; industrial accidents.",
+  "ref.mapping": "GUGiK (geoportal.gov.pl): 1:10,000, 1:25,000, 1:50,000 and 1:100,000 series; paid orders via PZGiK. No official offline map app found.",
+  "ref.heating": "District heating about 40%, hard coal about 37%, wood about 29%, electricity 5% (GUS 2018, overlapping; gas share not given). UNVERIFIED: newer data.",
+  "ref.community": "Volunteer Fire Brigades (OSP), Polish Red Cross, Civil Defence Corps. UNVERIFIED: official neighbour-check schemes.",
+  "v16.official_local": "Poland's <i>Safety Handbook</i> (<i>Poradnik bezpieczeństwa</i>, 2025) asks households to keep supplies for at least 3 days, with 3 litres of drinking water per person a day.",
+  "v16.latitude": "about 49-55°N",
+  "v16.rain_source": "Approximate long-term annual averages, rounded. Mountains get far more; the central lowlands get less. Check {weather.service} for your town.",
+  "v16.rain_example_place": "a house near Kraków, Lesser Poland",
+  "v16.rain_example_mm": "700",
+  "v16.dry_spells": "Rain falls through the year but unevenly, and summers can bring dry spells of a few weeks. Size the tank to carry you through that, not through an average week.",
+  "v16.well_testing": "Test a private well for germs at least once a year, after floods or heavy rain, and straight away if the taste, smell or colour changes. {local.council} or the sanitary inspectorate (Sanepid) can tell you where to get it tested.",
+  "v16.main_heating": "Heating varies: about four in ten homes use district heating, and many burn coal or wood. Some boilers and pumps need electricity, so a long power cut needs a plan for both fuel and power (Volume 2).",
+  "v16.lpg_cyl": "11 kg",
+  "v16.lpg_rules": "Fire-brigade advice is to connect no more than two cylinders (up to 11 kg each) in a flat and keep no spares indoors. Keep cylinders upright, never below ground level (cellar), below 35°C and away from sparks and heat. Two is a sensible ceiling for a flat.",
+  "v16.petrol_limit": "20",
+  "v16.petrol_law": "Polish fire rules allow about 20 litres of petrol in a garage attached to the house, more in a detached one (Volume 2, section 5)",
+  "v16.solar_jun": "4.8",
+  "v16.solar_dec": "0.4",
+  "v16.solar_winter": "At Polish latitudes ({v16.latitude}) a south-facing panel makes a tenth or less of its June output in December, and a run of grey days can bring it close to nothing.",
+  "v16.rx_rules": "Prescription validity and repeat-dispensing rules vary by medicine, so ask your pharmacist how long yours is valid and plan repeats ahead.",
+  "v16.vitamin_d": "Winter sun is weak in Poland. Health advice in northern Europe is to take a vitamin D supplement in the darker months; ask your pharmacist or family doctor which dose suits you, especially for babies and older adults.",
+  "v16.grow_intro": "Poland's climate suits potatoes, cabbage, kale, leeks, beetroot, carrots, peas, beans, onions and salad leaves. Frost can come into May, and slugs and aphids are common pests.",
+  "v16.seed_orgs": "Allotment garden associations (ogródki działkowe) and local seed swaps are good sources of seed suited to your area.",
+  "v16.septic": "Homes without mains sewers use a septic tank (szambo) or a small home treatment plant. A simple tank keeps working in a power cut; a plant with a pump or aerator needs electricity. Find out which you have.",
+  "v16.waste_burning": "Burning household rubbish is not allowed and gives off toxic smoke. Never burn plastic, packaging or nappies.",
+  "v16.money_help": "If income stops, contact your lender or landlord early, and ask your gmina's social welfare centre (ośrodek pomocy społecznej, OPS) about help with essential costs. Free legal and debt advice exists in many places: ask {local.council}.",
+  "v16.community_groups": "Volunteer fire brigades (OSP), parishes, village councils (sołectwa), Red Cross groups and allotment associations already link neighbours together. A long emergency is when that matters most.",
+  "v16.ref_official": "Safety Handbook (2025, all households): at least 3 days of supplies, 3 L water per person per day.",
+  "v16.ref_rainfall": "UNVERIFIED: rounded approximate annual totals from general knowledge, not from the research notes. Replace with IMGW-PIB 1991-2020 normals before print.",
+  "v16.ref_lpg": "Fire-brigade advice pages (not the regulation): max two 11 kg cylinders connected in a flat, no spares, not below ground, below 35 C, 1 m from sparks, 1.5 m from stoves, hose max 3 m. UNVERIFIED against the regulation.",
+  "v16.ref_rx": "UNVERIFIED: prescription validity and repeat rules not researched; printed text tells readers to ask a pharmacist.",
+  "v16.ref_grid": "UNVERIFIED: no Polish grid-connection rules researched (operator notification, size limit, standards). Solar yields 4.8 June / 0.4 December kWh per kW are general-knowledge estimates.",
+  "v16.ref_well": "UNVERIFIED: national well-testing advice not researched; printed advice is generic (yearly, after floods or changes).",
+  "v16.ref_vitd": "UNVERIFIED: Polish vitamin D guidance not researched; printed text is generic and refers readers to a pharmacist or family doctor.",
+  "v16.ref_money": "UNVERIFIED: not researched. OPS (gmina social welfare centre) named from general knowledge; no debt-advice service or number adopted."
+ },
+ "rows": {
+  "emergency_rows": [
+   [
+    "Service",
+    "Number",
+    "Use it for"
+   ],
+   [
+    "<b>Emergency services</b>",
+    "<b>{emergency.numbers}</b>",
+    "Ambulance, police, fire. 997, 998, 999 also work. Any phone, free."
+   ],
+   [
+    "Power cuts and faults",
+    "{power.number}",
+    "Power cuts, fallen or damaged lines (24/7)"
+   ],
+   [
+    "Gas emergency",
+    "{gas.number}",
+    "Smell of gas (24/7). Call from outside the house."
+   ],
+   [
+    "{water.op_long}",
+    "{water.number}",
+    "Water outages and burst mains. District heating faults: 993"
+   ],
+   [
+    "Patient information (NFZ)",
+    "800 190 590",
+    "Finds night care, emergency departments, duty pharmacy (24/7)"
+   ],
+   [
+    "Poisoning",
+    "{poisons.number}",
+    "If someone is unwell, call. Otherwise go to an emergency department (SOR)"
+   ],
+   [
+    "Emotional crisis line",
+    "116 123",
+    "Anyone struggling to cope (24/7)"
+   ],
+   [
+    "Child & youth helpline",
+    "116 111",
+    "Children and young people. Free and anonymous"
+   ],
+   [
+    "Niebieska Linia",
+    "800 120 002",
+    "Domestic violence support. Check hours"
+   ],
+   [
+    "{local.council_cap}",
+    "",
+    "Shelters, roads, flooding, local emergency centres"
+   ],
+   [
+    "{weather.service}",
+    "hydro.imgw.pl, RSO app",
+    "Weather and flood warnings"
+   ]
+  ],
+  "household_card": [
+   [
+    "Service",
+    "Number"
+   ],
+   [
+    "Power cuts and faults",
+    "{power.number}"
+   ],
+   [
+    "Gas emergency",
+    "{gas.number}"
+   ],
+   [
+    "{water.op_long}",
+    "{water.number}"
+   ],
+   [
+    "Patient information (NFZ)",
+    "800 190 590"
+   ],
+   [
+    "Poisoning",
+    "{poisons.number}"
+   ],
+   [
+    "{local.council_cap}",
+    ""
+   ]
+  ],
+  "risk_matrix": [
+   [
+    "House fire",
+    0,
+    2
+   ],
+   [
+    "Flooding",
+    1,
+    2
+   ],
+   [
+    "Long outage 1-2 weeks",
+    1,
+    2
+   ],
+   [
+    "Serious injury at home",
+    1,
+    2
+   ],
+   [
+    "Snow, frost & cold",
+    1,
+    1
+   ],
+   [
+    "Storm & power cut 1-3 days",
+    2,
+    1
+   ],
+   [
+    "Boil-water notice",
+    1,
+    0
+   ],
+   [
+    "Flu / tummy bug at home",
+    2,
+    0
+   ]
+  ],
+  "warning_levels": [
+   [
+    "YELLOW",
+    "#D9A441",
+    "Be aware. Check the forecast, charge everything, fill water containers, bring in loose garden items."
+   ],
+   [
+    "ORANGE",
+    "#E07B39",
+    "Be prepared. Fill the bath, move the car away from trees, check on neighbours, plan to stay in, get cash, top up fuel."
+   ],
+   [
+    "RED",
+    "#B3261E",
+    "Take action. Stay indoors. Don't travel unless your life depends on it. Follow instructions from the authorities."
+   ]
+  ],
+  "shutoff_heating_rows": [
+   [
+    "Heating (boiler)",
+    "Isolation valve or switch at the boiler",
+    "District heating fault: call 993"
+   ]
+  ],
+  "info_sources": [
+   [
+    "Source",
+    "What you get",
+    "How"
+   ],
+   [
+    "{radio.national} (and regional stations)",
+    "National news and official warnings",
+    "Battery, wind-up or car radio"
+   ],
+   [
+    "Regional radio (e.g. Radio Lublin)",
+    "Local roads, power, water, closures",
+    "Radio"
+   ],
+   [
+    "{weather.service}",
+    "Weather and flood warnings",
+    "hydro.imgw.pl, RSO app, radio"
+   ],
+   [
+    "RSO app and Alert RCB",
+    "Official warnings for your area",
+    "RSO app, TVP teletext 190"
+   ],
+   [
+    "{power.map}",
+    "Outage areas and restoration times",
+    "{power.map_where}"
+   ],
+   [
+    "{water.op}",
+    "Water outages and notices",
+    "{water.url}, {water.number}"
+   ],
+   [
+    "{local.council_cap}",
+    "Flooding, roads, shelters, rest centres",
+    "Website, social media, local radio"
+   ]
+  ],
+  "support_lines": [
+   [
+    "Service",
+    "Contact",
+    "For"
+   ],
+   [
+    "Emotional crisis line",
+    "116 123 (24/7)",
+    "Anyone struggling to cope"
+   ],
+   [
+    "Adult Support Centre (Itaka)",
+    "800 70 22 22 (24/7)",
+    "Adults in mental crisis; chat too"
+   ],
+   [
+    "Child & youth helpline",
+    "116 111",
+    "Children and young people, anonymous"
+   ],
+   [
+    "Ombudsman for Children",
+    "800 12 12 12",
+    "Children's helpline, free"
+   ],
+   [
+    "Niebieska Linia",
+    "800 120 002",
+    "Domestic violence support"
+   ],
+   [
+    "Addiction helpline",
+    "800 199 990 (16:00-21:00)",
+    "Drug and alcohol addiction"
+   ],
+   [
+    "Emergency",
+    "{emergency.numbers}",
+    "If someone is in immediate danger"
+   ]
+  ],
+  "official_sources": [
+   [
+    "Source",
+    "For"
+   ],
+   [
+    "{radio.national} and regional radio",
+    "Live updates in any national or local emergency"
+   ],
+   [
+    "gov.pl (Safety Handbook)",
+    "Government safety advice and the Safety Handbook (Poradnik bezpieczeństwa), 2025"
+   ],
+   [
+    "{weather.service}",
+    "Weather and flood warnings"
+   ],
+   [
+    "Government Security Centre (RCB)",
+    "Alert RCB phone messages, threat information, siren signals"
+   ],
+   [
+    "Voivodeship office and gmina",
+    "Radiation advice, iodine distribution points, local alerts"
+   ],
+   [
+    "NFZ (nfz.gov.pl)",
+    "Night and holiday care, patient information line"
+   ],
+   [
+    "{local.council_cap}",
+    "Shelters, roads, flooding, local emergency centres"
+   ],
+   [
+    "Phone alerts",
+    "Alert RCB texts today; cell broadcast planned for 2027"
+   ]
+  ],
+  "v16.rainfall": [
+   [
+    "Weather station",
+    "Rain a year (mm)"
+   ],
+   [
+    "Poznań (west)",
+    "500"
+   ],
+   [
+    "Warsaw (centre)",
+    "550"
+   ],
+   [
+    "Wrocław (south-west)",
+    "550"
+   ],
+   [
+    "Gdańsk (Baltic coast)",
+    "600"
+   ],
+   [
+    "Białystok (north-east)",
+    "600"
+   ],
+   [
+    "Kraków (south)",
+    "700"
+   ],
+   [
+    "Zakopane (Tatras)",
+    "1100"
+   ]
+  ],
+  "v16.grow_calendar": [
+   [
+    "Crop",
+    "Sow or plant",
+    "Harvest"
+   ],
+   [
+    "Salad leaves",
+    "4-8",
+    "5-10"
+   ],
+   [
+    "Radishes",
+    "4-8",
+    "5-10"
+   ],
+   [
+    "Peas",
+    "4-6",
+    "6-9"
+   ],
+   [
+    "Early potatoes",
+    "4-4",
+    "7-9"
+   ],
+   [
+    "Maincrop potatoes",
+    "4-5",
+    "9-10"
+   ],
+   [
+    "Onions (sets)",
+    "4-4",
+    "7-9"
+   ],
+   [
+    "Carrots",
+    "4-6",
+    "7-11"
+   ],
+   [
+    "Kale",
+    "4-6",
+    "9-2"
+   ],
+   [
+    "Leeks",
+    "4-5",
+    "9-1"
+   ],
+   [
+    "Parsley, chives",
+    "4-6",
+    "6-10"
+   ]
+  ]
+ },
+ "blocks": {
+  "v00.training": [
+   [
+    "callout",
+    "Training worth doing",
+    [
+     "A first-aid course (Polish Red Cross, Volunteer Fire Brigades, or your workplace).",
+     "Free civil protection workshops (Red Cross and volunteer fire brigades): ask the PCK on 800 088 136 for dates.",
+     "The free Pierwszy Ratownik app alerts trained volunteers near a cardiac arrest. Learn CPR and AED use."
+    ],
+    "info"
+   ]
+  ],
+  "v02.fuel_storage": [
+   [
+    "h2",
+    "Storing fuel legally and safely"
+   ],
+   [
+    "table",
+    [
+     [
+      "Fuel",
+      "What the rules allow at home",
+      "How to keep it"
+     ],
+     [
+      "Petrol for engines (generator, mower, car)",
+      "In a garage up to 100 m²: up to 20 litres if it is attached to the house, up to 200 litres if it is freestanding and non-combustible. Larger garages: only fuel for a vehicle.",
+      "Approved fuel cans, tightly closed, away from the house and anything that sparks. Add fuel stabiliser; untreated petrol goes stale in about 6 months."
+     ],
+     [
+      "Diesel",
+      "In an attached garage up to 100 m²: up to 60 litres.",
+      "Approved diesel cans, cool and dry. Keeps about a year."
+     ],
+     [
+      "Heating oil",
+      "Own-use tank: double-walled, above ground, up to 5,000 litres, at least 10 m from dwellings.",
+      "Keep the tank above a quarter full in winter (Volume 4). Keep solid fuel dry."
+     ],
+     [
+      "Gas cylinders and cartridges",
+      "In a flat, no more than two connected cylinders of up to 11 kg and no spares indoors.",
+      "Upright, never below ground (cellar), below 35°C, 1 m from sparks, 1.5 m from stoves."
+     ]
+    ],
+    [
+     0.2,
+     0.38,
+     0.42
+    ]
+   ],
+   [
+    "small",
+    "Petrol and diesel limits: Minister of Interior fire-protection regulation of 7 June 2010 (consolidated 2023); check for later changes and ask your local fire service. Gas cylinder advice: fire-brigade guidance, not the regulation."
+   ]
+  ],
+  "v03.water_notices": [
+   [
+    "h2",
+    "Water notices from {water.op}"
+   ],
+   [
+    "table",
+    [
+     [
+      "Notice",
+      "What it means",
+      "What to do"
+     ],
+     [
+      "<b>Boil before use</b>",
+      "Water may contain germs",
+      "Boil before drinking, brushing teeth, making ice or preparing food. Fine for washing and flushing."
+     ],
+     [
+      "<b>Not fit to drink</b>",
+      "Not safe to drink, or to use for food",
+      "Use bottled water for drinking and food unless the notice says boiling is enough. Follow its advice on washing."
+     ],
+     [
+      "<b>Supply cut or low pressure</b>",
+      "Mains water stopped or weak",
+      "Use your stored water. When it returns, run the taps until clear and follow any notice."
+     ]
+    ],
+    [
+     0.22,
+     0.3,
+     0.48
+    ]
+   ],
+   [
+    "small",
+    "Notices name the exact steps, and wording varies. Check {water.url} or call {water.number} for faults in your area."
+   ]
+  ],
+  "v04.heating_system": [
+   [
+    "h2",
+    "Boilers and district heating"
+   ],
+   [
+    "h3",
+    "Boiler stopped and showing a fault"
+   ],
+   [
+    "steps",
+    [
+     "Check the obvious: is the timer on, the thermostat turned up, and is there power? Many boilers and pumps need mains electricity, so a power cut can stop them.",
+     "Look at the pressure gauge. Most boilers need about 1-1.5 bar when cold (check your manual).",
+     "Press the reset button <b>once</b>. The boiler should try to restart within a minute.",
+     "If it stops again, wait 15 minutes and try <b>one</b> more time. If it still won't run, stop and call a qualified service engineer. Don't open the casing yourself."
+    ]
+   ],
+   [
+    "h3",
+    "Radiators cold in a district-heating home"
+   ],
+   [
+    "p",
+    "Heat comes from your building's substation or the heating network, and the pumps there need power. Check the radiator valves are open, then ask your building manager or heat supplier. For a network fault, call the district-heating emergency number, 993."
+   ],
+   [
+    "callout",
+    "Coal, wood or gas: avoid a cold house",
+    [
+     "Keep fuel dry and stocked before a cold spell. Have the boiler, chimney and flue inspected and swept every year.",
+     "Fit a CO detector and test it. Never use a barbecue or gas hob to heat a room. For a gas smell, leave and call 992.",
+     "If the heating fails, gather the household in one room and use blankets and sleeping bags (Volume 4, section 4)."
+    ],
+    "tip"
+   ]
+  ],
+  "v09.radio_rules": [
+   [
+    "callout",
+    "Baofeng-type radios: what the rules actually say",
+    [
+     "Radios like the Baofeng UV-5R are amateur-type handhelds. They can tune 446 MHz, but that doesn't make them licence-free.",
+     "CB radio (26.96-27.41 MHz) is licence-free within set power limits. PMR446 walkie-talkies are likely licence-free too if type-approved with a fixed aerial; check the radio's papers.",
+     "The telecoms regulator UKE found that all seven Baofeng models it tested used frequencies contrary to the rules, so transmitting with one on PMR446 or other bands without a permit isn't lawful.",
+     "Transmitting on amateur bands needs a radio permit from UKE and an exam (a fee applies). It's a rewarding hobby and local radio clubs help you get started.",
+     "Listening is generally fine. If in doubt, ask UKE."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fire_law": [
+   [
+    "callout",
+    "Fire safety & the law",
+    [
+     "Light fires only where allowed: your own garden or a proper stove. No open fires in forests or within 100 m of a forest edge, except at places marked by the forest owner or district forester.",
+     "Clear a 2 m circle, keep water nearby, never leave it, and put it out completely: drown, stir, drown again.",
+     "Wild camping is allowed only in State Forests' 'Zanocuj w lesie' areas (up to 9 people, 2 nights). Check local rules on stoves."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fish_law": [
+   [
+    "callout",
+    "Licences and rules in Poland",
+    [
+     "<b>Rod licence</b>: to fish with a rod in Poland you generally need an angling card (karta wędkarska) from your local authority, plus a permit for the particular water. The card alone doesn't give you the right to fish a water. Rules for young anglers differ.",
+     "<b>Permits and rules</b>: most waters belong to someone or to an angling club (such as the PZW), and you need their permit. Close seasons, size and bag limits, and catch-and-release rules apply on many waters.",
+     "<b>Sea angling</b> on the Baltic coast has its own rules and limits for some species, so check before you fish.",
+     "Check with the water's owner or your local angling club for the current rules before you fish. Don't sell what you catch."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.trap_law": [
+   [
+    "callout",
+    "Traps and snares: the law in Poland",
+    [
+     "Hunting and trapping wild game in Poland is controlled by hunting and wildlife law and is generally limited to licensed hunters working through hunting clubs. Check the current rules before you set any trap or snare.",
+     "Traps and snares can catch pets, protected animals and children, and using a banned device can bring a penalty.",
+     "This book gives no snaring how-to. The lawful routes to wild game are licensed hunting or buying from a registered dealer."
+    ],
+    "danger"
+   ]
+  ],
+  "v15.nuclear": [
+   [
+    "h1",
+    "1. A nuclear or radiological incident nearby"
+   ],
+   [
+    "side",
+    "hz-radio",
+    [
+     [
+      "p",
+      "Poland has no operating nuclear power plant, but reactors operate in several neighbouring and nearby countries. The concern is an accident abroad, with radioactive material carried here by the wind."
+     ],
+     [
+      "p",
+      "Iodine tablets are not issued to homes in advance. Stocks are held at distribution points set up by gminas and voivodeship offices, and the authorities announce when to take them: ideally within 2 hours, up to 8 hours may still help. The advice mainly covers people up to 60, with doses in the leaflet."
+     ]
+    ],
+    0.3
+   ],
+   [
+    "table",
+    [
+     [
+      "What to do",
+      "Why"
+     ],
+     [
+      "Follow {radio.national}, regional radio, the RSO app and gov.pl",
+      "Official advice will say whether to shelter, and where iodine is handed out"
+     ],
+     [
+      "Take iodine only when the authorities announce it",
+      "Taking it too early doesn't protect and may harm; check the leaflet for thyroid conditions"
+     ],
+     [
+      "If told to stay in: close doors and windows, switch off ventilation",
+      "Keeps contaminated air and dust out. Cover food; avoid garden produce and uncertain water"
+     ],
+     [
+      "Keep your usual stored food and water (Volumes 3 and 11)",
+      "Useful if fresh produce or water is restricted"
+     ]
+    ],
+    [
+     0.45,
+     0.55
+    ]
+   ]
+  ],
+  "v16.grid_rules": [
+   [
+    "callout",
+    "Connecting to the house wiring",
+    [
+     "A plug-in power station that you don't wire into the house is just an appliance and needs no electrician. Anything wired into the house does.",
+     "Panels and batteries wired into the house must be fitted by {trades.electrician}, with an inverter approved for the grid. Tell {power.op} before you connect: the size limits and paperwork vary, so ask.",
+     "Most grid-tied solar systems switch off in a power cut to protect line crews. Backup during a cut needs a system designed for it, with a changeover switch that cuts the house off from the network.",
+     "Ask for the battery's certificate and the installer's sign-off, and give a copy to your insurer."
+    ],
+    "warn"
+   ]
+  ]
+ },
+ "extras": {
+  "back.after_numbers": [
+   [
+    "small",
+    "Power faults: 991 works across Poland. Your network operator is PGE, Tauron, Enea, Energa or (Warsaw) Stoen. Municipal police: 986 where a city guard exists."
+   ]
+  ],
+  "v00.after_risks": [
+   [
+    "small",
+    "Flood and storm warnings come from IMGW-PIB; flood-hazard maps are on the Hydroportal ISOK (wody.isok.gov.pl). In the mountains, rescue is 985 or TOPR/GOPR."
+   ]
+  ],
+  "v10.after_adult": [
+   [
+    "small",
+    "Knives and sprays: ordinary pocket knives and multitools need no permit in Poland, but carrying a knife in public can be an offence when the circumstances suggest you might use it to commit a crime. Pepper spray needs no permit. Keep fixed blades at home, not in a bag you carry in public."
+   ]
+  ],
+  "v12.after_foraging": [
+   [
+    "small",
+    "Picking rules: in State Forests you may pick mushrooms and berries for your own use, but not in national parks or nature reserves, and not protected species."
+   ]
+  ]
+ }
+}

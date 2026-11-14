@@ -1,0 +1,842 @@
+{
+ "meta": {
+  "code": "es",
+  "name": "Spain",
+  "name_the": "Spain",
+  "adjective": "Spanish",
+  "nations": [],
+  "language_note": "English is the handbook language. Spanish is official; Catalan, Basque, Galician are co-official regionally. Many services answer in Spanish only.",
+  "checked": "November 2026",
+  "currency": {
+   "code": "EUR",
+   "single": "€{n}",
+   "range": "€{lo}-{hi}",
+   "thousands": ",",
+   "per_eur": 1
+  }
+ },
+ "strings": {
+  "emergency.numbers": "112",
+  "emergency.slash": "112",
+  "emergency.short": "112",
+  "emergency.icon": "112",
+  "emergency.card_sub": "Any phone, free, no SIM needed",
+  "power.op": "your electricity distributor",
+  "power.op_short": "the operator",
+  "power.number": "its fault line",
+  "power.map": "your distributor's outage map",
+  "power.map_where": "distributor's site or app",
+  "gas.op": "your gas distributor",
+  "gas.number": "its 24-hour line",
+  "water.op": "your water supplier",
+  "water.op_long": "Your water supplier",
+  "water.number": "",
+  "water.url": "your supplier's website",
+  "poisons.name": "Poisons Information Service",
+  "poisons.number": "91 562 04 20",
+  "poisons.hours": "24/7",
+  "crisis.line": "the 024 helpline (24/7)",
+  "police.name": "the police",
+  "weather.service": "AEMET",
+  "radio.national": "Radio Nacional (RNE)",
+  "local.council": "your town hall",
+  "local.council_cap": "Your town hall",
+  "local.council_poss": "your town hall's",
+  "local.other_area": "another region",
+  "local.recycling": "your local recycling centre",
+  "trades.electrician": "a qualified electrician (instalador autorizado)",
+  "health.gp": "GP",
+  "health.ooh_doctor": "out-of-hours doctor",
+  "health.ooh_service": "out-of-hours urgent care",
+  "address.code": "Postcode",
+  "id.number_doc": "DNI/NIE and NSS numbers",
+  "shop.name": "Mercadona",
+  "currency.few": "a few euros",
+  "currency.coin_ref": "a €2 coin",
+  "brand.ors": "pharmacy sachets",
+  "brand.antiseptic": "ask your pharmacist",
+  "brand.milk_powder": "milk powder",
+  "brand.stock_cube": "Knorr / Avecrem",
+  "brand.gravy": "instant gravy powder",
+  "back.numbers_note": "Numbers checked November 2026. Write in {local.council}'s number above and your local numbers (GP, pharmacy, vet, neighbours) in Volume 0. Regions differ: see below.",
+  "home.fuel_shutoff": "Fuel tank/bottle",
+  "home.fuel_shutoff_short": "Fuel valve",
+  "v00.cover_risks": "Spain's most likely emergencies, ranked",
+  "v00.season_label": "Every May",
+  "v00.season_text": "Summer-ready: shade, fans and water sorted, bag by the door, wildfire plan agreed. Before autumn: gutters and drains clear for DANA storms.",
+  "v00.three_things_warmth": "<b>Light and heat.</b> Power cuts, floods and heatwaves are the likely ones. Plan for at least 3 days without power (Vols 2, 4).",
+  "v00.likely_title": "What's actually likely in Spain",
+  "v00.likely_text": "Prepare for the emergencies you're most likely to face, not the dramatic ones. On 28 April 2025 a nationwide blackout cut power across Spain, and the October 2024 DANA flash floods in Valencia showed how fast an autumn storm can cut off a town. Floods, heatwaves, wildfires and power cuts are the realistic risks. The official family guide asks for at least 3 days of water.",
+  "v00.risk_caption": "Figure 1. A rough guide for a typical household. Move the dots for your own situation (e.g. in a flash-flood area or a dry, wooded region, flooding and wildfire move up).",
+  "v00.warnings_intro": "{weather.service} issues <b>Yellow</b>, <b>Orange</b> and <b>Red</b> weather warnings (amarillo, naranja, rojo). Treat them as triggers:",
+  "v02.intro": "Storms often cause long power cuts, and a grid failure like April 2025's gives no warning. For storms, {weather.service} warns up to 72 hours ahead: enough time for this page.",
+  "v02.warning_heading": "When a Yellow or Orange warning is issued",
+  "v02.priority_register": "Ask your electricity retailer to register you as electro-dependent. It does not guarantee power in an outage.",
+  "v02.radio_bullet": "Keep a wind-up or battery FM radio (FM + DAB+ is ideal). {radio.national} gives outage and road updates.",
+  "v02.high_draw": "Kettles, heaters, ovens and the electric water heater (termo) use far too much. Use a gas ring or flasks.",
+  "v02.solar_note": "Cautious figures for a south-facing, angled panel. Cloud, dust and heat still cut output.",
+  "v02.generator_backfeed": "Never plug a generator into a wall socket or wire it to the fuse board: it can send power back to line crews. Use a changeover switch fitted by a qualified electrician. Never run it indoors, in a garage or on a balcony.",
+  "v02.gas_smell": "A smell of gas (rotten eggs) is different: leave, then call 112 or your gas distributor from outside.",
+  "v03.rural_title": "Why this matters more in rural Spain",
+  "v03.rural_text": "If your house is on a private well or a community supply with an electric pump, a power cut is also a water cut. Pressure pumps and electric water heaters stop too. Store water as if your taps will fail whenever the power does.",
+  "v03.rain_butt": "Fit a water butt to a downpipe with a diverter kit (€30-60) where local rules allow. Rain is scarce in the south and east.",
+  "v03.still_yield": "expect a few hundred millilitres a day at best, even in strong sun.",
+  "v03.cylinder_off": "Turn off the water heater and boiler first.",
+  "v03.attic_tank": "The water heater (termo) tank, and any roof tank (treat first).",
+  "v04.cover_heating": "Gas and electric heating, butane heaters, wood stoves",
+  "v04.solid_fuel_rules": "Rules on burning wood and solid fuel vary by region and town, and fire bans apply in the dry season. Buy dry, seasoned wood and check your local rules before lighting.",
+  "v04.house_cools": "Without heating, many Spanish homes cool quickly in winter, especially inland and in older buildings. It's manageable if you heat people rather than the whole home.",
+  "firstaid.course_orgs": "Cruz Roja Española (Red Cross) or your regional civil-protection school",
+  "v05.aed_where": "Find your nearest AEDs now: the Ariadna app is a shared AED map. Public buildings often have one.",
+  "v05.antibiotic_creams": "Antibiotic creams may need a prescription in Spain: ask a pharmacist. For wounds that look infected, see a pharmacist or doctor.",
+  "v06.doctor_today": "Your health centre or its out-of-hours urgent care. Problems getting worse, very painful, or in babies, the elderly and people with long-term illness.",
+  "v06.uti_help": "Burning or frequent passing of urine: pharmacist or doctor",
+  "v06.emergency_supply": "If you're running low, go to a pharmacy with your health card and electronic prescription (receta electrónica). Pharmacists may help case by case, but don't rely on an emergency supply.",
+  "v07.flood_warning": "Follow {weather.service} warnings and ES-Alert. Ask your town hall if you're in a flood-risk area.",
+  "v07.snow_fuel": "Keep a spare butane bottle or fuel in winter; deliveries can stop in bad weather.",
+  "v07.water_also_know": "The water heater (termo) valve; how to drain the system",
+  "v07.water_off_card": "Close the stopcock. If water is coming through a ceiling, also turn off the electricity at the fuse board.",
+  "v07.drain_down_card": "Open all taps and flush toilets to empty the pipes. Turn off the boiler and electric water heater.",
+  "v08.community_title": "Local volunteers",
+  "v08.community_text": "Ask your town hall about its Protección Civil volunteer group.",
+  "v08.report_text": "Suspicious activity: local police (092) or Guardia Civil (062). Crime in progress: {emergency.short}.",
+  "v08.keysafe_std": "tested security rating",
+  "v09.ladder_radio": "A battery or wind-up FM radio: {radio.national} and local radio carry official updates.",
+  "v09.alerts_note": "ES-Alert sends emergency alerts to compatible phones in the danger area, even on silent. No sign-up needed. Keep a radio too ({radio.national}, local radio) in case networks fail.",
+  "v09.mesh_region": "Set the region to <b>EU_868</b> (also used in Spain).",
+  "v10.cash_notes": "Mostly €5, €10 and €20 notes plus coins: nobody can change a €50 in an emergency.",
+  "v11.store_where": "Cool, dry and dark: a pantry, a cupboard, a spare room. Not a hot roof terrace or a damp shed.",
+  "v11.heating_fuel": "Spare butane bottle or gas cartridges; logs if you have a stove",
+  "v12.sun_by_day": "By day in Spain: the sun rises roughly east, is due south around 1-1.30 pm in winter (2-2.30 pm in summer time), and sets roughly west.",
+  "maps.paper_long": "Instituto Geográfico Nacional (IGN) MTN25 (1:25,000), MTN50 (1:50,000)",
+  "maps.paper_short": "IGN topographic maps 1:25,000 / 1:50,000",
+  "v12.foraging": "Only eat a wild plant or mushroom if you're completely sure what it is. Several poisonous plants grow in Spain and look like edible ones (e.g. hemlock). Easy, well-known options are blackberries (late summer) and young nettle tops (cooked like spinach, picked with gloves). Leave wild mushrooms to experts, and check local picking rules.",
+  "v12.shellfish_check": "Before gathering, check for shellfish toxin closures with the regional fisheries or health authority for that coast. Never gather where a closure applies.",
+  "v12.game_risk": "Tularaemia ('rabbit fever') occurs in parts of continental Europe and may occur in Spain, so wear gloves with wild hares and rabbits. They can also carry other infections, fleas and worms.",
+  "v13.kids_cards": "Card games (snap, Go Fish, brisca, escoba)",
+  "v13.adult_cards": "Card games: mus, tute, brisca, poker for matchsticks.",
+  "v14.maps_backup": "Your region, Spain, and anywhere you might travel (Section 3)",
+  "v14.maps_download": "Download your region in Organic Maps (check its size first), plus anywhere you travel.",
+  "v15.cover_nuclear": "Nuclear plants and radiation: what Spain's plans say",
+  "v15.intro": "Most emergencies in Spain are floods, heat, wildfires and power cuts (Volumes 2-4). This volume covers the less likely ones calmly and briefly, so you know where to look and what advice to expect.",
+  "v15.heat_intro": "Heatwaves are a serious and growing risk in Spain. Older people, babies and people with heart or lung conditions feel it most. The national heat plan runs 16 May to 30 September.",
+  "v15.fuel_check": "Fuel: spare butane bottle or gas cartridges, logs or briquettes",
+  "v15.cut_off_help": "If someone needs medical help and roads are closed, call {emergency.short}: the emergency services and civil-protection teams have vehicles for these conditions.",
+  "v01.potatoes": "Agria Potatoes",
+  "v16.official_local": "Spain's official family guide (<i>Guía para las familias</i>, Civil Protection and Education Ministry, 2025) asks for water for 3 days at 1.5 litres per person a day.",
+  "v16.latitude": "about 36-44°N",
+  "v16.rain_source": "Approximate long-term averages, rounded. The north-west is wet; the south-east and the interior are dry.",
+  "v16.rain_example_place": "a house near Madrid",
+  "v16.rain_example_mm": "430",
+  "v16.dry_spells": "Rain is seasonal: much of the interior and south gets little from June to September, and droughts can last years. Size the tank to carry you through the dry months, not through an average week.",
+  "v16.well_testing": "A private well is not treated or checked by a supplier, so you are responsible for it. Have it tested for germs once a year, after floods, and at once if the taste, smell or colour changes. {local.council} or your regional health authority can point you to a lab.",
+  "v16.main_heating": "Heating varies a lot: electricity and gas are common, with butane heaters and wood stoves in many homes. Electric heaters and boiler controls stop in a power cut (Volume 2), so plan a heat source that needs no mains power.",
+  "v16.lpg_cyl": "12.5 kg",
+  "v16.lpg_rules": "Butane bottles (bombonas) are common. No simple household limit is confirmed here, so ask your supplier or insurer. Keep them upright, outdoors or in a ventilated place, never in a cellar, basement or bedroom. Two spare bottles is a sensible ceiling for a home.",
+  "v16.petrol_limit": "30",
+  "v16.petrol_law": "Spanish rules limit fuel stores at home, so keep a small stock in approved cans, about 30 litres at most (Volume 2, section 5)",
+  "v16.solar_jun": "6.0",
+  "v16.solar_dec": "2.5",
+  "v16.solar_winter": "At Spanish latitudes ({v16.latitude}) a south-facing panel makes roughly two-fifths of its June output in December in the south and centre, and less in the north or on a run of grey days.",
+  "v16.rx_rules": "Repeat prescriptions are usually on the electronic system (receta electrónica). Ask your doctor how long yours lasts and how much a pharmacy hands out at once.",
+  "v16.vitamin_d": "Ask your doctor or pharmacist about vitamin D, especially for older people, babies, and anyone who spends most of the winter indoors.",
+  "v16.grow_intro": "Spain's climate ranges from mild coasts to hot, dry inland summers. Tomatoes, peppers, courgettes, beans, onions, garlic and winter greens do well. Frost reaches inland into April, and water is the main limit.",
+  "v16.seed_orgs": "Local seed swaps, community garden (huerto urbano) groups and seed libraries share seed suited to your area.",
+  "v16.septic": "Many rural homes have a septic tank (fosa séptica). A gravity-fed tank keeps working in a power cut; one with a pump or a treatment unit needs electricity. On mains drains, pumping stations can fail in a long outage.",
+  "v16.waste_burning": "Burning household rubbish gives off toxic smoke and is banned in many places. Never burn plastic, packaging or nappies.",
+  "v16.money_help": "If income stops, contact your lender or landlord early. Your town hall's social services (servicios sociales) and Cruz Roja can advise on help with essential costs; ask which schemes apply in your region.",
+  "v16.community_groups": "Neighbours' associations, parishes, village and sports clubs, Cruz Roja groups and civil-protection volunteers already link neighbours together. A long emergency is when that matters most.",
+  "ref.language": "Spanish (castellano) nationwide; co-official Catalan/Valencian, Basque, Galician and Aranese in their regions. 016 answers in 53 languages.",
+  "ref.address_system": "Street address, municipality, province, 5-digit postcode (first two digits = province). AML sends a mobile caller's position (press, Aug 2026: live in all regional 112). UNVERIFIED: official AML page; what3words not used.",
+  "ref.emergency_numbers": "112 (free, any phone, no SIM; 19 regional centres). 061 health (varies), 062 Guardia Civil, 091 Policía Nacional, 092 Policía Local, 080/085 fire (varies), sea rescue 900 202 202 or 112 (VHF 16). UNVERIFIED: mountain rescue, regional police codes.",
+  "ref.emergency_text": "No national 112 text or video service; regional apps (Castilla-La Mancha, Catalonia '112 Accesible'). 024 has sign-language video (SVIsual); 016 is accessible. UNVERIFIED: other regions.",
+  "ref.health_line": "No national health advice line. Salud Responde 955 54 50 60 (Andalusia), CatSalut Respon 061 (Catalonia), 061 (Galicia). UNVERIFIED: other regions' out-of-hours lines.",
+  "ref.poisons": "Servicio de Información Toxicológica 91 562 04 20 (public), 24 h, 365 days. Doctors only: 91 411 26 76.",
+  "ref.crisis_lines": "024 suicide-behaviour line (24/7, free, chat, sign-language video); 016 violence against women (24/7); 017 cybersecurity (INCIBE, 08:00-23:00, advisory only).",
+  "ref.child_line": "ANAR 900 20 20 10 or 116 111 (24/7); families 91 726 01 01; missing children 116 000. Numbers from the ANAR annual report, not re-fetched.",
+  "ref.power": "No national number. i-DE 900 171 171 and e-distribución 900 878 212 (own pages). UFD 900 333 999, E-Redes 900 907 001, Viesgo 900 101 051: UNVERIFIED (OCU Feb 2026 only). Distributor is named on the bill.",
+  "ref.gas": "Nedgia 900 750 750, Redexis 900 924 622, Madrileña Red de Gas 900 601 010 (own pages). UNVERIFIED: Nortegas 900 400 523, Gas Extremadura 900 649 416, butane suppliers' numbers.",
+  "ref.water": "No national water number or notice wording. RD 3/2023: regional health authority assesses, operator or town hall informs consumers, incidents logged in SINAC. UNVERIFIED: standard boil-water wording.",
+  "ref.weather": "AEMET (aemet.es, El Tiempo de AEMET app): Amarillo, Naranja, Rojo avisos up to 72 h ahead. 060 is NOT AEMET (paid state information line).",
+  "ref.public_alerts": "ES-Alert (cell broadcast): no app or sign-up, sounds on silent; sent by regional centres and CENEM. No national test calendar. Sirens only in places (nuclear Zone I); UNVERIFIED: dams, chemical sites.",
+  "ref.broadcaster": "RNE Radio Nacional (RTVE) on FM; medium wave being closed (date UNVERIFIED, press only); DAB+ expanding. Regional public broadcasters relay regional messages; frequencies UNVERIFIED.",
+  "ref.booklet_title": "Guía para las familias: Prevención y autoprotección ante riesgos en el entorno (2025, Spanish only; no national household booklet)",
+  "ref.booklet_url": "https://recursosemergencias.educacionfpydeportes.gob.es/dam/jcr:53d2439d-69e5-4606-a79f-3fe1610638cd/esp-guiafamiliar.pdf",
+  "ref.booklet_pdf": "https://recursosemergencias.educacionfpydeportes.gob.es/dam/jcr:53d2439d-69e5-4606-a79f-3fe1610638cd/esp-guiafamiliar.pdf",
+  "ref.civil_protection": "Sistema Nacional de Protección Civil (Ley 17/2015); DGPCE (Interior) with CENEM; regions run 112 and plans; municipal Protección Civil volunteers; REMER radio volunteers; Cruz Roja ERIE.",
+  "ref.firstaid_orgs": "Cruz Roja Española; regional civil-protection schools. UNVERIFIED: course names and costs.",
+  "ref.aed_apps": "Ariadna app (shared AED map; Cruz Roja, Spanish Society of Cardiology, Fundación Española del Corazón); Galicia 061 'Acude y Ayuda'. No national AED registry. UNVERIFIED: AED law by region.",
+  "ref.pharmacy_rules": "UNVERIFIED: no pharmacist emergency-supply right found; RD 1718/2010 not read. Ibuprofen 600 mg and paracetamol 1 g need a prescription. Antibiotic cream status not checked.",
+  "ref.fuel_storage_law": "ITC MI-IP03 (RD 1427/1997). UNVERIFIED vs BOE, press only: petrol indoors 50-300 L documents, over 300 L project; outdoors 100-500 L / over 500 L. BOE: indoor Class B max 3 m3. Printed text gives no limit.",
+  "ref.generator_rules": "UNVERIFIED: no Spanish rule found on back-feed or changeover switches. Printed advice is generic. Taboadela CO deaths (28 April 2025) suspected generator, under investigation (press).",
+  "ref.radio_rules": "PMR446 licence-free (446.0-446.2 MHz, 500 mW ERP, integral antenna). CB-27 licence-free (ch. 9 emergency, 4 W FM). Amateur needs exam and Ministry authorisation. UNVERIFIED: official Baofeng statement, fees.",
+  "ref.knife_law": "UNVERIFIED vs BOE (art. 146, LO 4/2015): carrying blades without good reason can be fined (reported 601-30,000 EUR). Banned: automatic knives, double-edged daggers under 11 cm. Only Ministry-approved sprays, sold in armerías.",
+  "ref.outdoor_rules": "High wildfire season typically 15 June-15 Oct, set per region (Madrid 16 May-31 Oct); barbecues and bonfires need authorisation. Wild camping banned almost everywhere. UNVERIFIED: foraging permits.",
+  "ref.fishing_law": "UNVERIFIED: not researched. Printed text only says freshwater licences, seasons and limits are set by each autonomous community, and that sea angling is regulated; no species limits given.",
+  "ref.shellfish": "UNVERIFIED: not researched. Printed text says to check closures with the regional authority; no public toxin map named.",
+  "ref.trapping_law": "UNVERIFIED: not researched. Printed text says snares and non-selective traps are banned or heavily restricted and gives no how-to. Check Ley 42/2007 and regional hunting law.",
+  "ref.nuclear_policy": "Plants: Almaraz (to 8 June 2030), Ascó, Cofrentes, Vandellós II, Trillo. PEN plan per site; Zone I 10 km, Zone II 30 km; shelter, iodine, evacuation as ordered. UNVERIFIED: iodine pre-distribution, leaflets.",
+  "ref.hazards": "Floods and DANA flash floods; heatwaves; wildfires; storms; the 28 April 2025 blackout; earthquakes; volcanic risk (Canaries). UNVERIFIED: no official national risk ranking.",
+  "ref.mapping": "Instituto Geográfico Nacional (IGN), sold by CNIG: MTN25 and MTN50; free 'Mapa a la carta' PDFs; app Mapas de España (offline; Android confirmed, iOS UNVERIFIED).",
+  "ref.heating": "Old data (IDAE, 2011): electricity 46%, natural gas 32%, heating oil 14%, butane 4.5%. Butane bottles (bombonas) widespread. UNVERIFIED: current mix.",
+  "ref.community": "Municipal Agrupaciones de Voluntarios de Protección Civil (via the town hall); REMER; Cruz Roja. No national neighbourhood-watch scheme or vulnerable-neighbour register found.",
+  "v16.ref_official": "Family guide 2025 (DGPCE + Education Ministry): water at least 1.5 L per person per day for 3 days, review every 6 months. Catalonia 72-hour kit campaign (Dec 2025). No national household booklet.",
+  "v16.ref_rainfall": "UNVERIFIED: approximate long-term averages written from general knowledge, rounded (Almería 200 ... Santiago 1,700), not checked against AEMET normals.",
+  "v16.ref_lpg": "UNVERIFIED: 12.5 kg butane bottle assumed (not in research); no household cylinder limit found. Printed advice is generic: upright, ventilated, never below ground.",
+  "v16.ref_rx": "UNVERIFIED: RD 1718/2010 not read. Electronic prescriptions reported to cover chronic treatment up to a year; no pharmacist emergency-supply right found.",
+  "v16.ref_grid": "UNVERIFIED: self-consumption rules, installer registration and size limit not researched; printed advice is generic. Solar yields 6.0 (June) and 2.5 (Dec) kWh/kW are estimates, also UNVERIFIED.",
+  "v16.ref_well": "UNVERIFIED: no Spanish private-well testing guidance found. Printed advice (yearly germ test, after floods) is generic.",
+  "v16.ref_vitd": "UNVERIFIED: not researched. Printed text only suggests asking a doctor or pharmacist.",
+  "v16.ref_money": "UNVERIFIED: not researched. Printed text points to town hall social services and Cruz Roja; no numbers or schemes named."
+ },
+ "rows": {
+  "emergency_rows": [
+   [
+    "Service",
+    "Number",
+    "Use it for"
+   ],
+   [
+    "<b>Emergency services</b>",
+    "<b>{emergency.numbers}</b>",
+    "Ambulance, police, fire, rescue. Free, any phone."
+   ],
+   [
+    "Electricity distributor",
+    "",
+    "Power cuts, fallen lines (24/7). Number on bill"
+   ],
+   [
+    "Gas distributor",
+    "",
+    "Smell of gas (24/7). Call from outside"
+   ],
+   [
+    "{water.op_long}",
+    "",
+    "Outages, burst mains, notices (see your bill)"
+   ],
+   [
+    "Regional health line",
+    "",
+    "061 in some regions; see your health card"
+   ],
+   [
+    "Poisons Information Service",
+    "91 562 04 20",
+    "Swallowed or touched something harmful (24/7)"
+   ],
+   [
+    "Suicide line",
+    "024",
+    "Anyone struggling to cope (24/7)"
+   ],
+   [
+    "ANAR helpline",
+    "900 20 20 10",
+    "Children and young people, free (24/7)"
+   ],
+   [
+    "Violence against women",
+    "016",
+    "Free, 24/7; hidden from the phone bill"
+   ],
+   [
+    "{local.council_cap}",
+    "",
+    "Roads, flooding, local emergency centres"
+   ],
+   [
+    "{weather.service}",
+    "aemet.es or app",
+    "Weather warnings (El Tiempo de AEMET app)"
+   ]
+  ],
+  "household_card": [
+   [
+    "Service",
+    "Number"
+   ],
+   [
+    "Electricity distributor",
+    ""
+   ],
+   [
+    "Gas distributor",
+    ""
+   ],
+   [
+    "{water.op_long}",
+    ""
+   ],
+   [
+    "Regional health line",
+    ""
+   ],
+   [
+    "Poisons service",
+    "91 562 04 20"
+   ],
+   [
+    "{local.council_cap}",
+    ""
+   ]
+  ],
+  "risk_matrix": [
+   [
+    "House fire",
+    0,
+    2
+   ],
+   [
+    "Flooding (flood-risk area)",
+    1,
+    2
+   ],
+   [
+    "Wildfire (dry regions)",
+    1,
+    2
+   ],
+   [
+    "Long outage 1-2 weeks",
+    0,
+    2
+   ],
+   [
+    "Serious injury at home",
+    1,
+    2
+   ],
+   [
+    "Heatwave",
+    2,
+    1
+   ],
+   [
+    "Power cut 1-3 days",
+    2,
+    1
+   ],
+   [
+    "Boil-water notice",
+    1,
+    0
+   ],
+   [
+    "Flu / tummy bug at home",
+    2,
+    0
+   ]
+  ],
+  "warning_levels": [
+   [
+    "YELLOW",
+    "#D9A441",
+    "Be aware. Check the forecast, charge everything, fill water containers, bring in loose garden items."
+   ],
+   [
+    "ORANGE",
+    "#E07B39",
+    "Be prepared. Fill containers, move the car away from trees and dry riverbeds, check on neighbours, plan to stay in, get cash."
+   ],
+   [
+    "RED",
+    "#B3261E",
+    "Take action. Stay indoors. Don't travel unless it is essential. Follow instructions from the emergency services and civil protection."
+   ]
+  ],
+  "shutoff_heating_rows": [],
+  "info_sources": [
+   [
+    "Source",
+    "What you get",
+    "How"
+   ],
+   [
+    "{radio.national} (FM)",
+    "National news, warnings, travel",
+    "Battery, wind-up or car radio"
+   ],
+   [
+    "Regional radio (e.g. Canal Sur, Catalunya Ràdio)",
+    "Local roads, power, water, closures, help",
+    "FM: note your station's frequency"
+   ],
+   [
+    "{weather.service}",
+    "Weather warnings",
+    "aemet.es, app, radio bulletins"
+   ],
+   [
+    "{power.map}",
+    "Outage areas and restoration times",
+    "{power.map_where}"
+   ],
+   [
+    "{water.op}",
+    "Water outages and notices",
+    "{water.url}, or the number on your bill"
+   ],
+   [
+    "{local.council_cap}",
+    "Flooding, roads, emergency rest centres",
+    "Website, social media, local radio"
+   ]
+  ],
+  "support_lines": [
+   [
+    "Service",
+    "Contact",
+    "For"
+   ],
+   [
+    "Suicide line (024)",
+    "024 (24/7)",
+    "Suicidal thoughts, for you or someone close"
+   ],
+   [
+    "Violence against women (016)",
+    "016 or WhatsApp 600 000 016",
+    "Free, 24/7; hidden from the phone bill"
+   ],
+   [
+    "ANAR children and teens",
+    "900 20 20 10 or 116 111 (24/7)",
+    "Free, confidential support for under-18s"
+   ],
+   [
+    "ANAR families and schools",
+    "91 726 01 01 (24/7)",
+    "Advice for adults about children and teens"
+   ],
+   [
+    "Missing children",
+    "116 000 (24/7)",
+    "Run by ANAR"
+   ],
+   [
+    "Emergency",
+    "{emergency.numbers}",
+    "If someone is in immediate danger"
+   ]
+  ],
+  "official_sources": [
+   [
+    "Source",
+    "For"
+   ],
+   [
+    "{radio.national} and regional radio",
+    "Live updates in any national or regional emergency"
+   ],
+   [
+    "Protección Civil (proteccioncivil.es)",
+    "Civil-protection advice and how ES-Alert works"
+   ],
+   [
+    "{weather.service} (aemet.es)",
+    "Weather warnings"
+   ],
+   [
+    "Nuclear Safety Council (csn.es)",
+    "Nuclear plant emergency plans and radiation information"
+   ],
+   [
+    "Ministry of Health (sanidad.gob.es)",
+    "Health advice, heat plan and outbreaks"
+   ],
+   [
+    "{local.council_cap}",
+    "Roads, flooding, local emergency centres"
+   ],
+   [
+    "ES-Alert",
+    "Emergency alerts to phones in a danger area, even on silent"
+   ]
+  ],
+  "v16.rainfall": [
+   [
+    "Weather station",
+    "Rain a year (mm)"
+   ],
+   [
+    "Almería (south-east)",
+    "200"
+   ],
+   [
+    "Zaragoza (Aragon)",
+    "320"
+   ],
+   [
+    "Madrid (centre)",
+    "430"
+   ],
+   [
+    "Valencia (east coast)",
+    "450"
+   ],
+   [
+    "Barcelona (Catalonia)",
+    "600"
+   ],
+   [
+    "Bilbao (Basque Country)",
+    "1100"
+   ],
+   [
+    "Santiago (Galicia)",
+    "1700"
+   ]
+  ],
+  "v16.grow_calendar": [
+   [
+    "Crop",
+    "Sow or plant",
+    "Harvest"
+   ],
+   [
+    "Salad leaves",
+    "2-9",
+    "3-10"
+   ],
+   [
+    "Radishes",
+    "2-9",
+    "3-10"
+   ],
+   [
+    "Peas",
+    "10-3",
+    "3-6"
+   ],
+   [
+    "Early potatoes",
+    "1-3",
+    "4-6"
+   ],
+   [
+    "Maincrop potatoes",
+    "3-5",
+    "7-10"
+   ],
+   [
+    "Onions (sets)",
+    "10-3",
+    "5-8"
+   ],
+   [
+    "Carrots",
+    "2-8",
+    "5-12"
+   ],
+   [
+    "Chard",
+    "3-9",
+    "5-2"
+   ],
+   [
+    "Kale",
+    "6-9",
+    "10-4"
+   ],
+   [
+    "Leeks",
+    "4-7",
+    "10-3"
+   ],
+   [
+    "Parsley, chives",
+    "2-6",
+    "4-11"
+   ]
+  ]
+ },
+ "blocks": {
+  "v00.training": [
+   [
+    "callout",
+    "Training worth doing",
+    [
+     "A first-aid or CPR course (Cruz Roja Española runs workshops, or ask your workplace).",
+     "Install the Ariadna app to see nearby defibrillators (AEDs).",
+     "Ask your town hall about its civil-protection (Protección Civil) volunteer group."
+    ],
+    "info"
+   ]
+  ],
+  "v02.fuel_storage": [
+   [
+    "h2",
+    "Storing fuel legally and safely"
+   ],
+   [
+    "table",
+    [
+     [
+      "Fuel",
+      "What the rules allow at home",
+      "How to keep it"
+     ],
+     [
+      "Petrol for engines (generator, mower, car)",
+      "Small household amounts are not usually a problem, but larger stocks fall under fuel-store rules and can need documents or a certificate. Ask your regional industry office before storing more than a few cans.",
+      "Approved petrol cans, in a ventilated shed or garage away from the living space, the boiler and anything that sparks. Never in a flat. Untreated petrol goes stale in about 6 months."
+     ],
+     [
+      "Diesel",
+      "Less strict (harder to ignite), but the same fuel-store rules apply to larger stocks.",
+      "Approved diesel cans, cool and dry. Keeps about a year."
+     ],
+     [
+      "Heating oil",
+      "Your own tank, if you have one.",
+      "Keep the tank above a quarter full in winter (Volume 4)."
+     ],
+     [
+      "Butane bottles and gas cartridges",
+      "No simple household limit confirmed here. Ask your supplier or insurer.",
+      "Upright, outdoors or in a ventilated place, out of the sun. Never in a cellar."
+     ]
+    ],
+    [
+     0.2,
+     0.38,
+     0.42
+    ]
+   ],
+   [
+    "small",
+    "Fuel-store rules: ITC MI-IP03 (Real Decreto 1427/1997). Exact litre limits are not given here: check them with your regional industry department."
+   ]
+  ],
+  "v03.water_notices": [
+   [
+    "h2",
+    "Water notices from {water.op}"
+   ],
+   [
+    "table",
+    [
+     [
+      "Notice",
+      "What it means",
+      "What to do"
+     ],
+     [
+      "<b>Not fit to drink</b> (agua no apta para el consumo)",
+      "Water may be unsafe to drink",
+      "Use bottled water for drinking, cooking and brushing teeth, unless the notice says boiling is enough."
+     ],
+     [
+      "<b>Restricted use</b>",
+      "Allowed only for some uses, such as flushing",
+      "Follow the notice exactly. Ask your town hall if unsure."
+     ],
+     [
+      "<b>Supply cut or treated</b>",
+      "Water is off or being treated",
+      "Use stored water. Your town hall will say where to get more."
+     ]
+    ],
+    [
+     0.22,
+     0.3,
+     0.48
+    ]
+   ],
+   [
+    "small",
+    "Wording varies by town and region. Your town hall or water company must tell affected households. Check {water.url} or the number on your bill."
+   ]
+  ],
+  "v04.heating_system": [
+   [
+    "h2",
+    "Gas boilers, electric heaters and butane heaters"
+   ],
+   [
+    "side",
+    "ht-heater",
+    [
+     [
+      "h3",
+      "Butane and gas heaters"
+     ],
+     [
+      "bullets",
+      [
+       "Use them only in a room with some ventilation, never in a sealed room and never while sleeping.",
+       "Change a bottle away from flames and switch the heater off first. Keep spare bottles upright and outside.",
+       "Never dry clothes on a heater or place it near curtains or furniture.",
+       "Fit a carbon monoxide alarm. Headache, dizziness or nausea: get everyone into fresh air and call 112."
+      ]
+     ]
+    ],
+    0.32
+   ],
+   [
+    "h3",
+    "Gas boiler stopped or showing a fault"
+   ],
+   [
+    "steps",
+    [
+     "Check the obvious: is the timer on, the thermostat turned up, and is there power? Most boiler controls need electricity, so a power cut can stop them.",
+     "Look at the pressure gauge. Most boilers need about 1-1.5 bar when cold (check your manual).",
+     "Press the reset button <b>once</b>. The boiler should try to restart within a minute.",
+     "If it shuts down again, wait 15 minutes and try <b>one</b> more time. If it still won't run, call an authorised technician. Don't open the casing yourself."
+    ]
+   ],
+   [
+    "callout",
+    "Plan heat that needs no mains power",
+    [
+     "Move everyone into one room, close the door and heat people: layers, blankets, hot drinks.",
+     "A wood stove or butane heater works in a power cut, but only with ventilation and a CO alarm.",
+     "Never use a barbecue, brazier or generator indoors. Crack a window for fresh air."
+    ],
+    "tip"
+   ]
+  ],
+  "v09.radio_rules": [
+   [
+    "callout",
+    "Baofeng-type radios: what the rules say",
+    [
+     "Radios like the Baofeng UV-5R or UV-16 are amateur (ham) radios. They can tune 446 MHz, but that doesn't make them licence-free.",
+     "PMR446 is licence-free for compliant radios: 446.0-446.2 MHz, no more than 0.5 W, a built-in aerial, hand-held use. A Baofeng has a removable aerial and more power, so it falls outside those conditions.",
+     "Transmitting on amateur bands needs an exam and an authorisation from the Ministry for Digital Transformation. Check digital.gob.es for the steps and fees.",
+     "CB radio (27 MHz, channel 9 for emergencies) is licence-free within its power limits.",
+     "Listening is fine. Use your Baofeng to monitor PMR446, marine and amateur channels."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fire_law": [
+   [
+    "callout",
+    "Fire safety & the law",
+    [
+     "Only light fires where it's allowed and safe: a barbecue area, a proper fireplace or stove. Never in woodland, scrub or dry grass.",
+     "Clear a 2 m circle, keep water nearby, never leave it, and put it out completely: drown, stir, drown again.",
+     "The high-risk season is often 15 June-15 October but varies by region. Fires and barbecues in or near woodland need authorisation then, even on private land. Report any wildfire on 112."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.fish_law": [
+   [
+    "callout",
+    "Licences and rules in Spain",
+    [
+     "<b>Freshwater fishing</b> needs a licence from the autonomous community where you fish. Each region sets its own seasons, size and bag limits and fishing areas, and some waters are catch-and-release only. A licence alone doesn't give you the right to fish a water.",
+     "<b>Reserves and private stretches</b> can need an extra permit or the owner's or club's permission. Ask locally before you fish.",
+     "<b>Sea angling from the shore</b> is often regulated too, with licences and size or daily limits that differ between regions and between the Atlantic and the Mediterranean. Check first.",
+     "Check your region's fisheries department website for the current rules before you fish. Selling rod-caught fish is generally illegal."
+    ],
+    "warn"
+   ]
+  ],
+  "v12.trap_law": [
+   [
+    "callout",
+    "Traps and snares: the law in Spain",
+    [
+     "Snares and other non-selective traps are banned or heavily restricted under Spanish hunting and wildlife law, and using one can be a serious offence. They also catch pets, children and protected animals.",
+     "This book gives no trapping how-to. The lawful routes to wild game are licensed hunting in the open season (the licence is regional) or buying from a registered dealer."
+    ],
+    "danger"
+   ]
+  ],
+  "v15.nuclear": [
+   [
+    "h1",
+    "1. Nuclear power stations in Spain"
+   ],
+   [
+    "side",
+    "hz-radio",
+    [
+     [
+      "p",
+      "Spain has operating nuclear plants at Almaraz (Cáceres), Ascó and Vandellós II (Tarragona), Cofrentes (Valencia) and Trillo (Guadalajara). Each has an official emergency plan run with the regional government delegation. Garoña and José Cabrera are closed but keep plans."
+     ],
+     [
+      "p",
+      "The plans set a 10 km zone for urgent measures and a 30 km zone for longer-term ones. Depending on the situation, advice can include staying indoors, taking iodine tablets and evacuation, always as the authorities order."
+     ]
+    ],
+    0.3
+   ],
+   [
+    "table",
+    [
+     [
+      "What to do",
+      "Why"
+     ],
+     [
+      "If you live within about 30 km of a plant, ask your town hall for the local plan's advice",
+      "Each plant has its own plan, and the town hall is responsible for informing residents"
+     ],
+     [
+      "If told to shelter: go indoors, close doors and windows, switch off ventilation, listen to the radio",
+      "Staying inside is the main early protection"
+     ],
+     [
+      "Take iodine tablets only when told",
+      "They protect the thyroid only if taken at the right time. As far as we can confirm, tablets are given out during an emergency"
+     ],
+     [
+      "Follow {radio.national}, ES-Alert and official sources; don't leave unless told",
+      "Official advice will say what to do where you live"
+     ]
+    ],
+    [
+     0.45,
+     0.55
+    ]
+   ]
+  ],
+  "v16.grid_rules": [
+   [
+    "callout",
+    "Connecting to the house wiring",
+    [
+     "A plug-in power station with its own panels needs no permission or electrician. Anything wired into the house does.",
+     "Panels and batteries wired into the house should be fitted by {trades.electrician}, with a certified inverter. Ask your installer about the paperwork with {power.op} and your region, and which route fits your system size.",
+     "Most grid-tied solar systems switch off in a power cut to protect line crews. Backup during a cut needs a system designed for it, with a changeover switch that cuts the house off from the network.",
+     "Ask for the battery's certificate and the installer's sign-off, and give a copy to your insurer."
+    ],
+    "warn"
+   ]
+  ]
+ },
+ "extras": {
+  "back.after_numbers": [
+   [
+    "small",
+    "Police: 091 national, 062 Guardia Civil, 092 local; regional police answer via 112. Fault lines: i-DE 900 171 171, e-distribución 900 878 212, Nedgia gas 900 750 750. Others: see your bill. Regional 112 and 061 services vary."
+   ]
+  ],
+  "v00.after_risks": [
+   [
+    "small",
+    "Risks differ by region: DANA flash floods on the Mediterranean coast (autumn), wildfires in dry months, earthquakes in the south-east, volcanic risk in the Canary Islands. Heat alerts use 182 zones."
+   ]
+  ],
+  "v10.after_adult": [
+   [
+    "small",
+    "Knives and sprays: automatic knives and double-edged daggers are banned, and carrying a blade in public without a good reason can be fined. Pepper spray is a prohibited weapon unless it is a Ministry-approved model sold in gun shops. Keep blades at home, not in a bag you carry."
+   ]
+  ],
+  "v12.after_foraging": [
+   [
+    "small",
+    "Picking rules: some regions and parks require permits or ban picking. Ask the landowner, never pick protected plants, don't dig up roots, and take only small amounts."
+   ]
+  ]
+ }
+}
