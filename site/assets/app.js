@@ -185,6 +185,28 @@ route(/^read$/, async () => {
   $("#sf").addEventListener("submit", e => { e.preventDefault(); location.hash = "#/search?q=" + encodeURIComponent($("#sq").value); });
 });
 
+
+/* Animated step-by-step guides, shown beside the handbook section they illustrate. Files in /guides/ are cached the first time they are played. */
+const GUIDES = {
+  3: { "2-making-water-safe": [["water", "Making water safe"]] },
+  5: { "3-cpr-for-adults": [["cpr", "CPR for an adult"]], "4-the-recovery-position": [["recovery", "The recovery position"]],
+       "6-bleeding-and-shock": [["bleeding", "Heavy bleeding"], ["tourniquet", "Using a tourniquet"]], "7-burns-and-scalds": [["burns", "Burns and scalds"]] },
+  7: { "2-leaks-burst-pipes": [["burstpipe", "Burst pipe: first six steps"]] },
+  1: { "5-packing-sealing": [["bag", "Sealing a dehydrated meal"]] },
+  12: { "1-fire": [["teepee", "Teepee fire lay"], ["logcabin", "Log cabin fire lay"], ["ferro", "Lighting with a ferro rod"]],
+        "3-shelter": [["tarp", "Two tarp shelters"]],
+        "4-eight-useful-knots": [["bowline", "Bowline"], ["reef", "Reef (square) knot"], ["eight", "Figure-of-eight"], ["clove", "Clove hitch"]] }
+};
+function addGuides(n) {
+  const g = GUIDES[n]; if (!g) return;
+  for (const id in g) {
+    const h = document.getElementById(id); if (!h) continue;
+    const box = document.createElement("div"); box.className = "guides noprint";
+    box.innerHTML = g[id].map(([f, t]) => `<figure class="guide"><video controls playsinline preload="none" poster="/guides/${f}.jpg" src="/guides/${f}.mp4" aria-label="Animated guide: ${esc(t)}"></video><figcaption>Animated guide: ${esc(t)}. The text above is the full guidance.</figcaption></figure>`).join("");
+    const p = h.nextElementSibling; (p && p.tagName === "P" ? p : h).after(box);
+  }
+}
+
 route(/^read\/(\d+)(?:\/(.+))?$/, async m => {
   const n = +m[1], d = await vol(n), list = await vols();
   const i = list.findIndex(x => x.num === n), prev = list[i - 1], next = list[i + 1];
@@ -195,6 +217,7 @@ route(/^read\/(\d+)(?:\/(.+))?$/, async m => {
   <article class="doc" style="--vc:${d.color}">${d.html}</article>
   <div class="pager">${prev ? `<a class="btn ghost small" href="#/read/${prev.num}">‹ ${esc(prev.title)}</a>` : "<span></span>"}${next ? `<a class="btn ghost small" href="#/read/${next.num}">${esc(next.title)} ›</a>` : ""}</div>
   ${CFG.contactEmail ? `<p class="small noprint">Spotted a mistake in this volume, or have a suggestion? ${feedback("Let us know")}.</p>` : ""}`);
+  addGuides(n);
   const q = new URLSearchParams(location.hash.split("?")[1] || "").get("hl");
   if (q) highlight($(".doc"), q);
   if (m[2]) { const el = document.getElementById(m[2]); if (el) el.scrollIntoView(); }
@@ -390,6 +413,7 @@ async function openItem(id, { setUrl = false } = {}) {
     ${it.install.length ? `<h3>How to install</h3><ol class="steps">${it.install.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
     ${it.tips.length ? `<h3>Tips</h3><ul>${it.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
     ${it.links.length ? `<div class="chips">${it.links.map((l, i) => linkBtn(l, i ? "btn small ghost" : "btn small")).join("")}</div>` : ""}
+    <div class="chips"><button type="button" class="small ghost" data-pick="${esc(it.id)}" data-txt="1" aria-pressed="${!!shelf.get().items[it.id]}">${shelf.get().items[it.id] ? "On my shelf ✓" : "Add to my shelf"}</button></div>
     <p class="small">Downloads come from the official source, not from Ready at Home. Start large downloads on Wi-Fi.</p></div>`;
   dlg.querySelector("[data-close]").onclick = () => dlg.close();
   if (setUrl) { dlg.dataset.url = "#/library"; history.replaceState(null, "", "#/library/item/" + id); } else delete dlg.dataset.url;
@@ -404,39 +428,99 @@ main.addEventListener("click", e => {
 });
 
 const statBlock = (label, range, note = "") => `<div class="stat"><span class="stat-l">${esc(label)}</span><span class="stat-n">${fmtRange(range)}</span>${note ? `<span class="stat-s">${note}</span>` : ""}</div>`;
+/* ---------- my shelf: what you've picked, the size you chose and whether you have it yet. Saved on this device. ---------- */
+const CATC = { medical: "#c2453a", survival: "#c98524", education: "#3577b8", books: "#7a5cc2", faith: "#b89432", music: "#c2538f", maps: "#3d9468", ai: "#2f9aa0", apps: "#7d8790" };
+const SPACES = [8, 16, 32, 64, 128, 256];
+const shelf = {
+  get() { const s = store.get("shelf", {}); return { space: SPACES.includes(s.space) ? s.space : 32, items: s.items || {} }; },
+  set(s) { store.set("shelf", s); },
+  maxMB: it => mbRange(it.sizeMB || 0)[1],
+  toggle(it, mb) { const s = shelf.get(); if (s.items[it.id] && mb == null) delete s.items[it.id]; else s.items[it.id] = { s: mb != null ? mb : shelf.maxMB(it), g: (s.items[it.id] || {}).g || 0 }; shelf.set(s); return !!s.items[it.id]; }
+};
+let shelfRefresh = null;
+function shelfMeter(cat, s) {
+  const cap = s.space * 1000, ids = Object.keys(s.items).filter(id => cat._byId[id]);
+  const used = ids.reduce((t, id) => t + (+s.items[id].s || 0), 0), got = ids.filter(id => s.items[id].g).length, over = used > cap;
+  const scale = 100 / Math.max(cap, used);
+  const segs = cat.categories.map(c => { const mb = ids.filter(id => cat._byId[id]._cat === c.id).reduce((t, id) => t + (+s.items[id].s || 0), 0); return mb ? `<i style="width:${(mb * scale).toFixed(2)}%;background:${CATC[c.id] || "var(--accent)"}" title="${esc(c.title)}: ${fmtMB(mb)}"></i>` : ""; }).join("");
+  return `<div class="meter${over ? " over" : ""}" role="img" aria-label="${fmtMB(used)} of ${s.space} GB used">${segs}</div>
+   <p class="shelf-l">${ids.length ? `<b>${ids.length} picked</b> · ${fmtMB(used)} of ${s.space} GB${over ? ` · <span class="warn">${fmtMB(used - cap)} too much</span>` : ` · ${fmtMB(cap - used)} to spare`}${got ? ` · ${got} downloaded` : ""}` : "Nothing picked yet. Tap <b>+</b> on anything you want and watch it fill."}</p>`;
+}
+const spaceSeg = s => `<div class="seg" id="space" role="radiogroup" aria-label="Free space in gigabytes">${SPACES.map(g => `<button type="button" role="radio" aria-checked="${g === s.space}" data-g="${g}"><b>${g}</b></button>`).join("")}</div>`;
+/* + buttons anywhere (library rows, the details dialog) */
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-pick]"); if (!b) return;
+  e.preventDefault(); const cat = await catalog(), it = cat._byId[b.dataset.pick]; if (!it) return;
+  const on = shelf.toggle(it); try { navigator.vibrate && navigator.vibrate(on ? 12 : 6); } catch (err) {}
+  document.querySelectorAll(`[data-pick="${it.id}"]`).forEach(x => { x.setAttribute("aria-pressed", String(on)); if (x.dataset.txt) x.textContent = on ? "On my shelf ✓" : "Add to my shelf"; });
+  if (shelfRefresh) shelfRefresh();
+});
+
 route(/^library(?:\/item\/([\w-]+)|\/(\w+))?$/, async (m, qs) => {
   const cat = await catalog();
   const sel = m[2] || "all", q = (qs.get("q") || "").toLowerCase();
+  let s = shelf.get();
+  const sizeOf = it => it.sizeText || "";
+  const wireSpace = () => { const el = $("#space"); if (el) el.onclick = e => { const b = e.target.closest("[data-g]"); if (!b) return; s = shelf.get(); s.space = +b.dataset.g; shelf.set(s); el.querySelectorAll("[data-g]").forEach(x => x.setAttribute("aria-checked", String(x === b))); shelfRefresh(); }; };
+
+  /* ----- my shelf ----- */
+  if (sel === "mine") {
+    const draw = () => {
+      s = shelf.get(); const ids = Object.keys(s.items).filter(id => cat._byId[id]);
+      const byCat = cat.categories.map(c => [c, ids.filter(id => cat._byId[id]._cat === c.id)]).filter(x => x[1].length);
+      setPage("My shelf", `<div class="lib">
+       <section class="shelf big"><h2>How much free space do you have?</h2><p class="small">In GB. On a phone: Settings › Storage. Leave some room for photos and updates.</p>${spaceSeg(s)}<div id="meter">${shelfMeter(cat, s)}</div></section>
+       ${ids.length ? byCat.map(([c, list]) => `<h3 class="shelf-h"><i style="background:${CATC[c.id]}"></i>${esc(c.title)}</h3>${list.map(id => { const it = cat._byId[id], st = s.items[id], [a, b] = mbRange(it.sizeMB || 0);
+         return `<article class="mrow${st.g ? " got" : ""}">${pic(it)}<div class="mrow-b"><a href="#/library/item/${esc(id)}" data-item="${esc(id)}"><b>${esc(it.name)}</b></a>
+          ${a !== b ? `<div class="seg mini" data-size="${esc(id)}" role="radiogroup" aria-label="Which version"><button type="button" role="radio" aria-checked="${st.s <= a}" data-mb="${a}"><b>${fmtMB(a)}</b></button><button type="button" role="radio" aria-checked="${st.s > a}" data-mb="${b}"><b>${fmtMB(b)}</b></button></div>` : `<span class="tag">${fmtMB(b)}</span>`}
+          <div class="mrow-a">${actionBtns(it, 1)}<button type="button" class="sw" role="switch" aria-checked="${!!st.g}" data-got="${esc(id)}"><i></i><span>Downloaded</span></button></div></div>
+          <button type="button" class="ghost small x" data-pick="${esc(id)}" aria-label="Remove ${esc(it.name)}">✕</button></article>`; }).join("")}`).join("")
+        + `<div class="acts" style="margin-top:16px"><button type="button" id="share">${ico("ext")}Send this list to another device</button><button type="button" class="ghost" id="clear">Clear the shelf</button></div>
+           <p class="small">Big files are easier to download on a laptop: send yourself the list, download there, then copy to an SD card or USB drive. When it's all downloaded, switch on airplane mode and open each one to check it works.</p>`
+        : `<section class="panel"><h3>Your shelf is empty</h3><p>Pick things one at a time in the library, or start from a ready-made package and trim it to fit.</p><div class="acts"><a class="btn" href="#/library">Browse the library</a><a class="btn ghost" href="#/digital">Ready-made packages</a></div></section>`}
+       <p class="small"><a href="#/library">‹ Back to the library</a></p></div>`);
+      wireSpace();
+      main.querySelectorAll("[data-got]").forEach(b => b.onclick = () => { s = shelf.get(); const st = s.items[b.dataset.got]; st.g = st.g ? 0 : 1; shelf.set(s); b.setAttribute("aria-checked", String(!!st.g)); b.closest(".mrow").classList.toggle("got", !!st.g); shelfRefresh(); });
+      main.querySelectorAll("[data-size]").forEach(g => g.onclick = e => { const b = e.target.closest("[data-mb]"); if (!b) return; s = shelf.get(); s.items[g.dataset.size].s = +b.dataset.mb; shelf.set(s); g.querySelectorAll("[data-mb]").forEach(x => x.setAttribute("aria-checked", String(x === b))); shelfRefresh(); });
+      const sh = $("#share"); if (sh) sh.onclick = async () => { const text = "My Ready at Home offline shelf\n\n" + ids.map(id => { const it = cat._byId[id]; return `${it.name} (${fmtMB(s.items[id].s)})\n${(it.links[0] || {}).url || ""}`; }).join("\n\n");
+        try { if (navigator.share) await navigator.share({ title: "My offline shelf", text }); else { await navigator.clipboard.writeText(text); toast("List copied"); } } catch (e) {} };
+      const cl = $("#clear"); if (cl) cl.onclick = () => { if (confirm("Remove everything from your shelf?")) { shelf.set({ space: s.space, items: {} }); draw(); } };
+    };
+    shelfRefresh = () => { const before = Object.keys(s.items).length; s = shelf.get(); if (Object.keys(s.items).length !== before) draw(); else $("#meter").innerHTML = shelfMeter(cat, s); };
+    cleanup = () => { shelfRefresh = null; };
+    draw(); return;
+  }
+
+  /* ----- browse ----- */
   const cats = cat.categories.filter(c => sel === "all" || c.id === sel);
   const match = it => !q || (it.name + " " + it.what + " " + it.format).toLowerCase().includes(q);
-  const sized = cat.categories.some(c => c.items.some(it => it.sizeMB != null));
-  const catTotal = c => sumRanges(c.items.filter(it => it.sizeMB != null).map(it => it.sizeMB));
-  const all = sumRanges(cat.categories.map(catTotal)), maxCat = Math.max(1, ...cat.categories.map(c => catTotal(c)[1]));
-  const card = it => `<article class="litem">
-      <div class="litem-h">${pic(it)}<div><h3>${esc(it.name)}</h3><div class="meta">${it.sizeText ? `<span class="tag">${esc(it.sizeText)}</span>` : ""}${it.format ? `<span class="tag">${esc(it.format)}</span>` : ""}${it.licence ? `<span class="tag">${esc(it.licence)}</span>` : ""}</div></div></div>
-      <p class="desc">${esc(it.what || "")}</p>
-      ${reqLine(it.requirements) ? `<p class="small req">${reqLine(it.requirements)}</p>` : ""}
-      <div class="acts">${actionBtns(it)}${howBtn(it)}</div></article>`;
-  setPage("Offline library", `
-  <div class="pagehead"><p class="lede">${esc(cat.note)}</p></div>
-  ${sized ? `<section class="statcard">${statBlock("Everything in the library", all, "smallest to largest versions · most people pick a few")}
-    <ul class="bars">${cat.categories.map(c => { const t = catTotal(c); return t[1] ? `<li><a href="#/library/${c.id}"><span>${esc(c.title)}</span><b>${fmtRange(t)}</b><i style="--w:${Math.max(2, 100 * t[1] / maxCat)}%"></i></a></li>` : ""; }).join("")}</ul>
-    <p class="small" style="margin:0">Not sure where to start? <a href="#/digital">Pick a ready-made package</a>.</p></section>` : ""}
-  <div class="grid two">${tile("#/maps", "map", "Offline maps", "Countries and regions")}${tile("#/digital", "chip", "Digital prep", "Packages and local AI")}</div>
-  <div class="search" style="margin-top:16px"><form id="lf">${ico("search")}<input id="lq" type="search" value="${esc(q)}" placeholder="Filter the library" aria-label="Filter the library"></form></div>
-  <div class="chips"><a class="chip ${sel === "all" ? "on" : ""}" href="#/library">All</a>${cat.categories.map(c => `<a class="chip ${sel === c.id ? "on" : ""}" href="#/library/${c.id}">${esc(c.title.split(" & ")[0])}</a>`).join("")}</div>
-  ${cats.map(c => { const items = c.items.filter(match); return items.length ? `<section class="libsec"><div class="sechead">${ico(c.icon)}<div><h2>${esc(c.title)}</h2><p class="small">${esc(c.intro)}${sized && catTotal(c)[1] ? ` <span class="tag">All of it: ${fmtRange(catTotal(c))}</span>` : ""}</p></div></div>
-    <div class="lgrid">${items.map(card).join("")}</div></section>` : ""; }).join("")}
-  <p class="small">Links go to the official source of each item. Downloads come from those sites, not from Ready at Home. Licences are summarised; check the source before redistributing.</p>
-  <p class="small">Updated ${esc(cat.updated)}.</p>`);
+  const row = it => `<article class="lrow" data-id="${esc(it.id)}" data-mb="${shelf.maxMB(it)}">
+     <a class="lrow-m" href="#/library/item/${esc(it.id)}" data-item="${esc(it.id)}">${pic(it)}<span><b>${esc(it.name)}</b><small class="meta"><em>${esc(sizeOf(it))}</em>${it.format ? ` · ${esc(it.format)}` : ""}</small><small class="desc">${esc(it.what || "")}</small></span></a>
+     <button type="button" class="pick" data-pick="${esc(it.id)}" aria-pressed="${!!s.items[it.id]}" aria-label="${esc(it.name)}: add to or remove from my shelf"></button></article>`;
+  setPage("Offline library", `<div class="lib">
+  <a class="shelf" id="shelf" href="#/library/mine"><span class="shelf-t"><b>My shelf</b><span>Open ›</span></span><div id="meter">${shelfMeter(cat, s)}</div></a>
+  <div class="search"><form id="lf">${ico("search")}<input id="lq" type="search" value="${esc(q)}" placeholder="Search ${cat.categories.reduce((n, c) => n + c.items.length, 0)} free downloads" aria-label="Search the library"></form></div>
+  <div class="rail"><a class="chip ${sel === "all" ? "on" : ""}" href="#/library">All</a>${cat.categories.map(c => `<a class="chip ${sel === c.id ? "on" : ""}" href="#/library/${c.id}"><i style="background:${CATC[c.id]}"></i>${esc(c.title.split(/ & |, /)[0])}</a>`).join("")}</div>
+  ${sel === "all" ? `<div class="grid two">${tile("#/digital", "chip", "Ready-made packages", "Pick one and trim it to fit")}${tile("#/maps", "map", "Offline maps", "Countries and regions")}</div>` : ""}
+  ${cats.map(c => { const items = c.items.filter(match); return items.length ? `<section class="libsec"><div class="sechead">${ico(c.icon)}<div><h2>${esc(c.title)}</h2><p class="small">${esc(c.intro)}</p></div></div>
+    <div class="lrows">${items.map(row).join("")}</div></section>` : ""; }).join("")}
+  <p class="small" id="none" hidden>Nothing matches. Try a shorter word.</p>
+  <p class="small">${esc(cat.note)}</p>
+  <p class="small">Links go to the official source of each item. Downloads come from those sites, not from Ready at Home. Licences are summarised; check the source before redistributing. Updated ${esc(cat.updated)}.</p></div>`);
+  shelfRefresh = () => { s = shelf.get(); const cap = s.space * 1000, used = Object.values(s.items).reduce((t, x) => t + (+x.s || 0), 0);
+    $("#meter").innerHTML = shelfMeter(cat, s);
+    main.querySelectorAll(".lrow").forEach(r => r.classList.toggle("nofit", !s.items[r.dataset.id] && used + +r.dataset.mb > cap)); };
+  cleanup = () => { shelfRefresh = null; };
+  shelfRefresh();
   $("#lf").addEventListener("submit", e => e.preventDefault());
   $("#lq").addEventListener("input", e => {
-    const v = e.target.value.toLowerCase();
+    const v = e.target.value.toLowerCase(); let total = 0;
     main.querySelectorAll("section.libsec").forEach(sec => {
       let any = false;
-      sec.querySelectorAll(".litem").forEach(it => { const ok = !v || it.textContent.toLowerCase().includes(v); it.hidden = !ok; any = any || ok; });
-      sec.hidden = !any;
+      sec.querySelectorAll(".lrow").forEach(it => { const ok = !v || it.textContent.toLowerCase().includes(v); it.hidden = !ok; any = any || ok; });
+      sec.hidden = !any; total += any;
     });
+    $("#none").hidden = total > 0;
   });
   if (m[1]) openItem(m[1], { setUrl: true });
 });
@@ -562,237 +646,32 @@ route(/^digital\/([\w-]+)$/, async m => {
     <div class="meta">${chipsFor(r, dev(p.device))}${r.os ? `<span class="tag">${esc(r.os)}</span>` : ""}</div>
     ${p._total[1] ? `<div class="pc-size big"><span>Total download</span><b>${fmtRange(p._total)}</b></div>
     <p class="small">You'll need about <b>${fmtMB(p._total[1] * 1.2)}</b> free, to leave room for updates. Download on Wi-Fi, ideally overnight.</p>` : ""}</div></section>
+  <div class="acts"><button type="button" id="pkgadd">Put this package on my shelf</button><a class="btn ghost" href="#/library/mine">Open my shelf</a></div>
   <h2>Step by step</h2>
   <ol class="psteps">${(p.items || []).map((x, k) => step(x, k + 1)).join("")}</ol>
   ${(p.extras || []).length ? `<section class="panel"><h3>Also worth saving</h3><ul class="plain">${p.extras.map(x => `<li>${ico("sparkle")}<span>${extra(x)}</span></li>`).join("")}</ul></section>` : ""}
   <p class="small">When it's all downloaded, switch on airplane mode and open each one to check it works.</p>
   <div class="pager">${prev ? `<a class="btn ghost small" href="#/digital/${esc(prev.id)}">‹ ${esc(prev.title)}</a>` : `<a class="btn ghost small" href="#/digital">‹ All packages</a>`}${next ? `<a class="btn ghost small" href="#/digital/${esc(next.id)}">${esc(next.title)} ›</a>` : `<a class="btn ghost small" href="#/digital">All packages ›</a>`}</div>`);
+  $("#pkgadd").onclick = () => { let n = 0; (p.items || []).forEach(x => { const it = cat._byId[x.ref]; if (it) { shelf.toggle(it, x.sizeMB ? mbRange(x.sizeMB)[1] : shelf.maxMB(it)); n++; } }); toast(`${n} items on your shelf`); };
 });
 
 /* ---------- tools ---------- */
 route(/^tools$/, async () => {
   setPage("Tools", `<div class="grid" style="margin-top:1rem">
    ${tile("#/tools/numbers", "phone", "Emergency numbers", "Tap to call", "urgent")}
-   ${tile("#/tools/where", "pin", "My location", "Coordinates to read to 112")}
-   ${tile("#/tools/flash", "light", "Light & SOS", "Screen torch and SOS signal")}
-   ${tile("#/tools/whistle", "sound", "Whistle", "A loud tone to call for help")}
-   ${tile("#/tools/compass", "compass", "Compass", "Uses the phone's sensor")}
-   ${tile("#/tools/water", "drop", "Water calculator", "How much to store")}
+   ${tile("#/tools/where", "pin", "My location", "Coordinates to read out or send")}
+   ${tile("#/tools/flash", "light", "Light & SOS", "White or red light, SOS signal")}
+   ${tile("#/tools/whistle", "sound", "Whistle", "Hold to sound, or the distress signal")}
+   ${tile("#/tools/compass", "compass", "Compass", "Heading, level and hold-a-bearing")}
+   ${tile("#/tools/water", "drop", "Water calculator", "See how much to store")}
    ${tile("#/wellbeing", "heart", "Wellbeing", "Breathing, movement, calm")}
    ${tile("#/plan/kit", "plan", "Kit dates", "Know what needs replacing")}
   </div>`);
 });
 
-route(/^tools\/numbers$/, async () => {
-  const rows = await numbers(), em = mainLine(rows);
-  const link = num => {
-    if (/text/i.test(num)) { const m = num.match(/(\w+) to (\d+)/i); return m ? `sms:${m[2]}?&body=${m[1]}` : null; }
-    const m = num.match(/\d[\d ]{2,}\d/); return m ? "tel:" + m[0].replace(/\s/g, "") : null;
-  };
-  setPage("Emergency numbers", `
-  <div class="panel" style="text-align:center">${em.who ? `<p class="small" style="margin:0">${esc(em.who)}</p>` : ""}<div class="big-num">${esc(em.text)}</div>
-   <a class="btn" style="background:var(--danger);color:#fff" href="tel:${esc(em.call)}">${ico("phone")}Call ${esc(em.call)}</a>
-   <p class="small">Works from any phone, on any network, even without credit. Say which service, then your location.</p></div>
-  <div class="panel">${rows.slice(1).map(r => { const l = link(r[1]);
-     // rows without a number (e.g. "Your county council") are local: point to the household plan
-     if (!String(r[1] || "").trim()) return `<div class="callrow"><div class="t"><b>${esc(r[0])}</b><span>${esc(r[2] || "")}. Add the number in your <a href="#/plan">plan</a>.</span></div></div>`;
-     return `<div class="callrow"><div class="t"><b>${esc(r[0])}</b><span>${esc(r[2] || "")}</span></div>${l ? `<a class="btn small ghost" href="${l}">${esc(r[1])}</a>` : `<span class="small">${esc(r[1])}</span>`}</div>`; }).join("")}</div>
-  <p class="small">${esc(edLabel())} edition · <button type="button" class="linkish" data-pick-country>Change country</button></p>
-  <p class="small">If you can't say an address, open <a href="#/tools/where">My location</a> and read out the coordinates.</p>`);
-});
-
-route(/^tools\/where$/, async () => {
-  setPage("My location", `<div class="panel" style="text-align:center" id="loc"><p>Uses your phone's GPS, which works without mobile signal. Stand outside or by a window for the best fix.</p><button id="go">${ico("pin")}Find my location</button></div>`);
-  const dms = (v, p, n) => { const a = Math.abs(v), d = Math.floor(a), m = Math.floor((a - d) * 60), s = ((a - d - m / 60) * 3600).toFixed(1); return `${d}° ${m}′ ${s}″ ${v >= 0 ? p : n}`; };
-  let watch = null; cleanup = () => watch !== null && navigator.geolocation.clearWatch(watch);
-  $("#go").onclick = () => {
-    if (!navigator.geolocation) { $("#loc").innerHTML = "<p>This device doesn't offer location.</p>"; return; }
-    $("#loc").innerHTML = '<p class="muted">Getting a fix… this can take a minute outdoors.</p>';
-    watch = navigator.geolocation.watchPosition(p => {
-      const { latitude: la, longitude: lo, accuracy: ac } = p.coords;
-      $("#loc").innerHTML = `<p class="small">Latitude, longitude</p><div class="big-num" style="font-size:1.9rem">${la.toFixed(5)}, ${lo.toFixed(5)}</div>
-       <p>${dms(la, "N", "S")}<br>${dms(lo, "E", "W")}</p><p class="small">Accurate to about ${Math.round(ac)} m · updated ${new Date().toLocaleTimeString()}</p>
-       <p class="small">Read the numbers to the call-taker slowly, including the minus sign if there is one (most of Ireland's longitude is negative, meaning West).</p>
-       <button class="small ghost" id="cp">Copy</button>`;
-      $("#cp").onclick = () => navigator.clipboard && navigator.clipboard.writeText(`${la.toFixed(5)}, ${lo.toFixed(5)}`).then(() => toast("Copied"));
-    }, e => {
-      const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
-      const how = ios ? "On iPhone: Settings › Privacy &amp; Security › Location Services › turn it on, then Safari Websites › <b>While Using the App</b>. Then reload this page."
-        : "On Android: tap the icon to the left of the web address (or ⋮ › Settings › Site settings), open <b>Permissions</b> › <b>Location</b> › <b>Allow</b>, and make sure Location is on in the phone's quick settings. Then reload this page.";
-      const why = e.code === 1 ? "<b>Location isn't allowed for this site.</b>" : e.code === 3 ? "<b>No GPS fix yet.</b> Move outside or near a window and try again." : "<b>Location isn't available right now.</b> Check that Location is switched on.";
-      $("#loc").innerHTML = `<aside class="callout warn" style="text-align:left"><p>${why}</p><p>${how}</p></aside><button id="go2">Try again</button>`;
-      $("#go2").onclick = () => render();
-    }, { enableHighAccuracy: true, maximumAge: 5000, timeout: 120000 });
-  };
-});
-
 async function wakeLock() { try { return navigator.wakeLock ? await navigator.wakeLock.request("screen") : null; } catch (e) { return null; } }
-route(/^tools\/flash$/, async () => {
-  setPage("Light & SOS", `<div class="panel"><p>Turns the whole screen into a light. For the brightest light, turn your screen brightness up first.</p>
-   <div class="chips"><button id="steady">${ico("light")}Steady light</button><button id="sos" class="ghost">SOS signal</button></div>
-   <p class="small">SOS is three short, three long, three short flashes (··· ––– ···), repeated. It's understood worldwide. Your phone's own torch is brighter: use it too if you can.</p></div>`);
-  let timer = null, lock = null;
-  const ov = document.createElement("div"); ov.className = "flash";
-  const stop = () => { clearTimeout(timer); ov.remove(); lock && lock.release && lock.release(); lock = null; };
-  ov.innerHTML = '<button>Tap to stop</button>'; ov.addEventListener("click", stop);
-  cleanup = stop;
-  $("#steady").onclick = async () => { document.body.appendChild(ov); ov.classList.add("on"); lock = await wakeLock(); };
-  $("#sos").onclick = async () => {
-    document.body.appendChild(ov); lock = await wakeLock();
-    const u = 250, seq = [];
-    const add = (on, off) => seq.push([1, on], [0, off]);
-    [1, 1, 1].forEach(() => add(u, u)); seq[seq.length - 1][1] = 3 * u;
-    [1, 1, 1].forEach(() => add(3 * u, u)); seq[seq.length - 1][1] = 3 * u;
-    [1, 1, 1].forEach(() => add(u, u)); seq[seq.length - 1][1] = 7 * u;
-    let i = 0; const step = () => { const [on, d] = seq[i++ % seq.length]; ov.classList.toggle("on", !!on); timer = setTimeout(step, d); }; step();
-  };
-});
-
-route(/^tools\/whistle$/, async () => {
-  setPage("Whistle", `<div class="panel" style="text-align:center"><p>Plays a loud, high tone through the speaker. A real whistle carries further and never runs out of battery: keep one in every grab bag.</p>
-   <div class="chips" style="justify-content:center"><button id="hold">${ico("sound")}Hold to sound</button><button id="dist" class="ghost">Distress pattern</button><button id="off" class="ghost">Stop</button></div>
-   <p class="small">The distress pattern is six blasts, then a minute's pause, repeated. Three blasts is the reply.</p></div>`);
-  let ctx = null, osc = null, t = null;
-  const on = () => { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if (osc) return; osc = ctx.createOscillator(); const g = ctx.createGain(); osc.type = "square"; osc.frequency.value = 3150; g.gain.value = .9; osc.connect(g).connect(ctx.destination); osc.start(); };
-  const offT = () => { if (osc) { osc.stop(); osc = null; } };
-  const stopAll = () => { clearTimeout(t); offT(); };
-  cleanup = stopAll;
-  const h = $("#hold");
-  ["pointerdown"].forEach(e => h.addEventListener(e, ev => { ev.preventDefault(); on(); }));
-  ["pointerup", "pointerleave", "pointercancel"].forEach(e => h.addEventListener(e, offT));
-  $("#off").onclick = stopAll;
-  $("#dist").onclick = () => { stopAll(); let n = 0; const step = () => { if (n < 12) { (n % 2 ? offT : on)(); n++; t = setTimeout(step, n % 2 ? 1500 : 1000); } else { offT(); n = 0; t = setTimeout(step, 60000); } }; step(); };
-});
-
-route(/^tools\/compass$/, async () => {
-  setPage("Compass", `<div class="panel" style="text-align:center"><div class="compass"><svg class="dial" id="dial" viewBox="0 0 200 200">
-   <circle cx="100" cy="100" r="96" fill="var(--card)" stroke="var(--line)" stroke-width="3"/>
-   ${[...Array(36)].map((_, i) => `<line x1="100" y1="8" x2="100" y2="${i % 9 ? 16 : 24}" stroke="var(--muted)" stroke-width="${i % 9 ? 1.5 : 3}" transform="rotate(${i * 10} 100 100)"/>`).join("")}
-   <text x="100" y="44" text-anchor="middle" font-size="22" font-weight="800" fill="var(--danger)">N</text>
-   <text x="160" y="107" text-anchor="middle" font-size="18" font-weight="700" fill="var(--ink)">E</text>
-   <text x="100" y="170" text-anchor="middle" font-size="18" font-weight="700" fill="var(--ink)">S</text>
-   <text x="40" y="107" text-anchor="middle" font-size="18" font-weight="700" fill="var(--ink)">W</text></svg>
-   <svg viewBox="0 0 200 200" style="position:absolute;inset:0"><path d="M100 30l10 70h-20z" fill="var(--danger)"/><circle cx="100" cy="100" r="6" fill="var(--ink)"/></svg></div>
-   <div class="big-num" id="hd">–</div><button id="start">${ico("compass")}Start compass</button>
-   <aside class="callout warn" id="cmsg" hidden style="text-align:left"></aside>
-   <p class="small">Hold the phone flat, away from metal and magnets. If it seems wrong, move the phone in a figure-of-eight to recalibrate. This shows magnetic north, which in Ireland is within a few degrees of true north. A real button compass doesn't need a battery.</p></div>`);
-  const show = h => {
-    h = (h + 360) % 360; $("#dial").style.transform = `rotate(${-h}deg)`;
-    const d = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"][Math.round(h / 45) % 8]; $("#hd").textContent = `${Math.round(h)}° ${d}`;
-    got = true;
-  };
-  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  const help = ios
-    ? "On iPhone: tap <b>Start compass</b> and choose <b>Allow</b>. If you said no before, close Safari fully (swipe it away), reopen this page and tap Start again. Check Settings › Privacy &amp; Security › Location Services › System Services › Compass Calibration is on."
-    : "On Android: tap the icon to the left of the web address (or ⋮ › Settings › Site settings), open <b>Permissions</b> and set <b>Motion sensors</b> to <b>Allow</b>, then reload this page. In the installed app: long-press the app icon › App info › Permissions.";
-  const msg = html => { const m = $("#cmsg"); if (m) { m.innerHTML = html; m.hidden = false; } };
-  let got = false, sensor = null, timer = null;
-  const handler = e => {
-    const h = e.webkitCompassHeading != null ? e.webkitCompassHeading : (e.absolute || e.type === "deviceorientationabsolute") && e.alpha != null ? 360 - e.alpha : null;
-    if (h != null) show(h);
-  };
-  cleanup = () => { removeEventListener("deviceorientationabsolute", handler); removeEventListener("deviceorientation", handler); if (sensor) try { sensor.stop(); } catch (e) {} clearTimeout(timer); };
-  // Say up front if the browser has already been told to block motion sensors
-  (async () => { try { if (navigator.permissions) { const st = await Promise.all(["magnetometer", "accelerometer", "gyroscope"].map(n => navigator.permissions.query({ name: n }).then(r => r.state).catch(() => "unknown")));
-    if (st.includes("denied")) msg(`<b>Motion sensors are blocked for this site.</b> ${help}`); } } catch (e) {} })();
-  const useEvents = () => { if ("ondeviceorientationabsolute" in window) addEventListener("deviceorientationabsolute", handler); else addEventListener("deviceorientation", handler); };
-  $("#start").onclick = async () => {
-    $("#cmsg").hidden = true;
-    // iPhone/iPad: Safari only shows its permission prompt from a button tap like this one
-    if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission === "function") {
-      let r = "denied"; try { r = await DeviceOrientationEvent.requestPermission(); } catch (e) {}
-      if (r !== "granted") { msg(`<b>Compass access wasn't allowed.</b> ${help}`); return; }
-      useEvents();
-    } else if ("AbsoluteOrientationSensor" in window) {
-      // Chrome/Android: the sensor API asks for (or reports blocked) motion-sensor permission
-      try {
-        sensor = new AbsoluteOrientationSensor({ frequency: 20, referenceFrame: "device" });
-        sensor.addEventListener("reading", () => { const [x, y, z, w] = sensor.quaternion; const a = Math.atan2(2 * (w * z + x * y), 1 - 2 * (y * y + z * z)) * 180 / Math.PI; show(360 - a); });
-        sensor.addEventListener("error", ev => { sensor = null; if (ev.error && ev.error.name === "NotAllowedError") msg(`<b>Motion sensors are blocked for this site.</b> ${help}`); else useEvents(); });
-        sensor.start();
-      } catch (e) { sensor = null; if (e && e.name === "SecurityError") msg(`<b>Motion sensors are blocked for this site.</b> ${help}`); else useEvents(); }
-    } else useEvents();
-    $("#start").textContent = "Starting…";
-    timer = setTimeout(() => { const b = $("#start"); if (!b) return;
-      if (got) { b.hidden = true; return; }
-      b.textContent = "Try again"; $("#hd").textContent = "–";
-      if ($("#cmsg").hidden) msg(`<b>No compass reading yet.</b> This needs a phone or tablet with a compass sensor (most have one; laptops don't). ${help}`);
-    }, 3000);
-  };
-});
-
-route(/^tools\/water$/, async () => {
-  const s = store.get("water", { p: 2, d: 3 });
-  setPage("Water calculator", `<div class="panel"><p>Plan on at least <b>3 litres per person per day</b> for drinking and food (Volume 3), plus extra for washing and flushing.</p>
-   <label for="wp">People in the house</label><input id="wp" type="number" min="1" max="30" value="${s.p}" inputmode="numeric">
-   <label for="wd">Days to cover</label><input id="wd" type="number" min="1" max="60" value="${s.d}" inputmode="numeric">
-   <div id="wr" style="margin-top:1rem"></div></div>
-   <p class="small">Store tap water in clean food-grade containers and replace it every six months. If you're on a well, store more: the pump stops when the power does. <a href="#/read/3">Read Volume 3</a>.</p>`);
-  const calc = () => { const p = Math.max(1, +$("#wp").value || 1), d = Math.max(1, +$("#wd").value || 1), l = p * d * 3; store.set("water", { p, d });
-    $("#wr").innerHTML = `<div class="big-num">${l} litres</div><p>for drinking and food. That's about <b>${Math.ceil(l / 20)}</b> × 20-litre containers, or <b>${Math.ceil(l / 2)}</b> × 2-litre bottles.</p>`; };
-  $("#wp").oninput = $("#wd").oninput = calc; calc();
-});
-
-/* ---------- wellbeing ---------- */
-const EX = [["ex-march", "March on the spot", "Lift knees, swing arms."], ["ex-squat", "Sit-to-stand", "Stand up from a chair and sit back down slowly."],
-  ["ex-wallpush", "Wall press-ups", "Hands on the wall at shoulder height, bend elbows, push back."], ["ex-lunge", "Supported lunges", "Hold a chair, step forward and bend both knees a little. Swap sides halfway."],
-  ["ex-plank", "Plank", "On forearms and knees (or toes), body straight. Rest if you need to."], ["ex-hamstring", "Hamstring stretch", "Sit, one leg straight, reach towards your toes. Swap halfway."],
-  ["ex-catcow", "Cat-cow", "On hands and knees, slowly round then arch your back with each breath."], ["ex-chest", "Doorway chest stretch", "Forearms on the door frame, lean gently through."]];
-route(/^wellbeing$/, async () => {
-  setPage("Wellbeing", `<p class="muted" style="margin-top:1rem">Small daily habits keep a household steady through a long outage, and through ordinary weeks too.</p>
-   <div class="grid">${tile("#/wellbeing/breathe", "wind", "Box breathing", "4 minutes to settle your body")}${tile("#/wellbeing/move", "run", "10-minute movement", "Eight gentle exercises, timed")}${tile("#/wellbeing/calm", "leaf", "Calm practices", "Grounding, body scan, sleep")}</div>
-   <section class="panel"><h3>Talk to someone</h3><div class="callrow"><div class="t"><b>Samaritans</b><span>Any time, free, confidential</span></div><a class="btn small ghost" href="tel:116123">116 123</a></div>
-   <div class="callrow"><div class="t"><b>Text About It</b><span>Text HELLO, any time</span></div><a class="btn small ghost" href="sms:50808?&body=HELLO">50808</a></div>
-   <div class="callrow"><div class="t"><b>Childline</b><span>For under-18s</span></div><a class="btn small ghost" href="tel:1800666666">1800 66 66 66</a></div></section>
-   <p class="small">Games, routines and keeping children's spirits up: <a href="#/read/13">Volume 13</a>.</p>`);
-});
-route(/^wellbeing\/breathe$/, async () => {
-  setPage("Box breathing", `<div class="panel timer"><p>Breathe in for 4, hold for 4, out for 4, hold for 4. Follow the circle. Four minutes is plenty.</p>
-   <div class="breath" id="b">Ready</div><div class="small" id="bc">&nbsp;</div><button id="go">Start</button></div>
-   <p class="small">If you feel light-headed, stop and breathe normally. Slow breathing is a quick way to calm a racing heart before you deal with a problem, or to help a child settle.</p>`);
-  let t = null, run = false, lock = null; const b = $("#b");
-  const stop = () => { clearTimeout(t); run = false; lock && lock.release && lock.release(); };
-  cleanup = stop;
-  $("#go").onclick = async () => {
-    if (run) { stop(); $("#go").textContent = "Start"; b.textContent = "Ready"; b.style.transform = "scale(.6)"; return; }
-    run = true; $("#go").textContent = "Stop"; lock = await wakeLock();
-    const phases = [["Breathe in", "scale(1)"], ["Hold", "scale(1)"], ["Breathe out", "scale(.6)"], ["Hold", "scale(.6)"]];
-    let i = 0; const end = Date.now() + 4 * 60000;
-    const step = () => { if (!run) return; if (Date.now() > end) { stop(); b.textContent = "Well done"; $("#go").textContent = "Start"; return; }
-      const [w, tr] = phases[i++ % 4]; b.textContent = w; b.style.transform = tr; $("#bc").textContent = `${Math.ceil((end - Date.now()) / 60000)} min left`; t = setTimeout(step, 4000); };
-    step();
-  };
-});
-route(/^wellbeing\/move$/, async () => {
-  const WORK = 50, REST = 20;
-  setPage("10-minute movement", `<div class="panel timer" id="tm"><p>Eight gentle exercises, ${WORK} seconds each with ${REST} seconds' rest. Go at your own pace; it's fine to sit some out.</p>
-   <button id="go">${ico("run")}Start</button></div>
-   <div class="cards">${EX.map(([im, t, d]) => `<div class="card"><img src="/img/${im}.jpg" alt=""><h5>${t}</h5><p>${d}</p></div>`).join("")}</div>
-   <p class="small">Stop if anything hurts, and check with your GP before starting new exercise if you have a heart or joint condition.</p>`);
-  let t = null, lock = null; cleanup = () => { clearInterval(t); lock && lock.release && lock.release(); };
-  const beep = () => { try { const c = new (window.AudioContext || window.webkitAudioContext)(), o = c.createOscillator(); o.frequency.value = 880; o.connect(c.destination); o.start(); o.stop(c.currentTime + .15); } catch (e) {} };
-  $("#go").onclick = async () => {
-    lock = await wakeLock();
-    const plan = []; EX.forEach((e, i) => { plan.push(["work", e, WORK]); if (i < EX.length - 1) plan.push(["rest", EX[i + 1], REST]); });
-    let i = 0, left = plan[0][2];
-    const draw = () => { const [k, e] = plan[i]; $("#tm").innerHTML = `<p class="small">${k === "work" ? `Exercise ${EX.indexOf(e) + 1} of 8` : "Rest · next up"}</p><img src="/img/${e[0]}.jpg" alt=""><h3 style="margin:.3em 0">${e[1]}</h3><p class="small">${e[2]}</p>
-       <div class="count">${left}</div><div class="bar"><i style="width:${100 * (1 - left / plan[i][2])}%"></i></div><button class="ghost small" id="sk" style="margin-top:10px">Skip</button>`;
-      $("#sk").onclick = () => { left = 0; tick(); }; };
-    const tick = () => { if (left <= 0) { i++; beep(); if (i >= plan.length) { clearInterval(t); $("#tm").innerHTML = '<h3>All done</h3><p>Ten minutes of movement. Same time tomorrow?</p><a class="btn" href="#/wellbeing">Back</a>'; return; } left = plan[i][2]; } draw(); left--; };
-    beep(); tick(); t = setInterval(tick, 1000);
-  };
-});
-route(/^wellbeing\/calm$/, async () => {
-  const P2 = [["5-4-3-2-1 grounding", "When worry is running away with you. Name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell and 1 you can taste. Works well with children too."],
-    ["Three-minute body scan", "Sit or lie down. Move your attention slowly from your toes to the top of your head, noticing tension and letting each part soften as you breathe out."],
-    ["Worry time", "Write worries down as they come, then deal with them all in one 15-minute slot each day. Outside that slot, tell yourself: it's on the list."],
-    ["Mindful cuppa", "Make a hot drink and give it your full attention: the warmth of the mug, the smell, the taste. A small reset in a long day."],
-    ["Three good things", "Each evening, everyone in the house names three things that went well or that they're grateful for. Keeps morale up in a long outage."],
-    ["Sleep in a power cut", "Keep a routine: same bedtime, warm layers, a hat in a cold room. Get daylight in the morning, and keep screens out of the bedroom so phones stay charged."],
-    ["Get outside", "A short walk in daylight lifts mood and helps sleep. Check on a neighbour on the way."]];
-  setPage("Calm practices", `<div style="margin-top:1rem">${P2.map(([t, d]) => `<section class="panel"><h3>${t}</h3><p>${d}</p></section>`).join("")}</div>
-   <p class="small">If you or someone at home is struggling, talk to your GP, or call Samaritans on <a href="tel:116123">116 123</a> any time.</p>`);
-});
+/* Whistle, compass, water calculator and the wellbeing tools live in assets/instruments.js (loaded before this file). */
+if (window.RAH_EXT) window.RAH_EXT({ route, setPage, store, $, ico, esc, tile, toast, wakeLock, render, numbers, mainLine, edLabel, setCleanup: fn => { cleanup = fn; } });
 
 /* ---------- plan: household trackers, stored on this device only ---------- */
 /* Each tracker keeps one object in localStorage (via store): household, neighbours, pantry, waterlog, homelog, outage, kit.
@@ -1323,28 +1202,43 @@ route(/^plan\/outage$/, async () => {
 });
 
 /* -------- kit dates -------- */
+const KIT_PLACES = ["Hall press", "Kitchen", "Under the stairs", "Bedroom", "Car", "Shed", "Grab bag"];
 route(/^plan\/kit$/, async () => {
-  const kb = k => { const d = daysTo(k.d); return badge(dueCls(d, 60), d == null ? "" : d < 0 ? `${plural(-d, "day")} overdue` : d <= 60 ? dueTxt(d) : `${fmtD(k.d)}`); };
+  const kb = k => { const d = daysTo(k.d); return badge(dueCls(d, 60), d == null ? "No date yet" : d < 0 ? `${plural(-d, "day")} overdue` : d <= 60 ? dueTxt(d) : "OK"); };
+  const every = m => m ? (m === 12 ? "every year" : m === 1 ? "every month" : `every ${m} months`) : "";
   planPage({
     key: "kit", title: "Kit dates", wb: "Form 12",
-    lede: "When each thing needs checking, charging or replacing. Dates within two months are highlighted.",
-    tpl: { kit: () => ({ n: "", d: "", w: "", c: "" }) },
-    body: kit => { const over = kit.filter(k => { const d = daysTo(k.d); return d != null && d < 0; }).length, soon = kit.filter(k => { const d = daysTo(k.d); return d != null && d >= 0 && d <= 60; }).length;
+    lede: "When each thing needs checking, charging or replacing. Tap <b>Checked today</b> and the next date sets itself.",
+    tpl: { kit: () => ({ n: "", d: "", w: "", c: "", m: 0 }) },
+    body: (kit, ctx) => { const info = kit.map((k, i) => ({ k, i, dd: daysTo(k.d) }));
+      const isOver = x => x.dd != null && x.dd < 0, isSoon = x => x.dd != null && x.dd >= 0 && x.dd <= 60;
+      const over = info.filter(isOver).length, soon = info.filter(isSoon).length, f = ctx.ui.f || "all";
+      const list = info.filter(x => f === "all" || (f === "over" ? isOver(x) : isSoon(x))).sort((a, b) => (a.dd == null ? 1e6 : a.dd) - (b.dd == null ? 1e6 : b.dd) || a.i - b.i);
       const have = new Set(kit.map(k => k.n)), sugg = [...KIT, ...KIT_MORE].filter(n => !have.has(n));
-      return `<p class="pstats" id="kstats">${over || soon ? `<b>${over} overdue · ${soon} due in the next two months</b>` : "Nothing due in the next two months."}</p>
-      <div class="acts noprint" style="margin-bottom:.6rem"><button type="button" class="small ghost" data-act="sort">Sort by date</button></div>
-      ${kit.map((k, i) => `<section class="panel rec mini kit ${dueCls(daysTo(k.d), 60)}" id="ki-${i}"><div class="fgrid kitgrid">${fld(`${i}.n`, "Item", k.n, { cls: "wide" })}${fld(`${i}.w`, "Kept where", k.w)}
-        ${fld(`${i}.d`, "Check / replace by", k.d, { type: "date" })}${fld(`${i}.c`, "Last checked", k.c, { type: "date" })}</div>
-        <div class="rec-f"><span id="kb-${i}">${kb(k)}</span><button type="button" class="small ghost noprint" data-act="checked" data-i="${i}">Checked today</button><button type="button" class="ghost small noprint del" data-act="kdel" data-i="${i}" aria-label="Remove ${esc(k.n)}">Remove</button></div></section>`).join("")}
-      <div class="addrow"><button type="button" class="small ghost noprint" data-act="kadd">+ Add an item</button></div>
+      const card = ({ k, i, dd }) => { const open = ctx.ui.open === i;
+        return `<section class="panel rec mini kit kcard ${dueCls(dd, 60)}" id="ki-${i}">
+         <div class="k-top"><div class="k-t"><b>${esc(k.n || "New item")}</b><small>${[k.w, k.d ? `check by ${fmtD(k.d)}` : "", every(k.m), k.c ? `last checked ${fmtD(k.c)}` : ""].filter(Boolean).map(esc).join(" · ")}</small></div><span id="kb-${i}">${kb(k)}</span></div>
+         <div class="k-acts noprint"><button type="button" class="small" data-act="checked" data-i="${i}">Checked today</button><button type="button" class="small ghost" data-act="open" data-i="${i}" aria-expanded="${open}">${open ? "Done" : "Change"}</button></div>
+         ${open ? `<div class="k-edit noprint">${fld(`${i}.n`, "Item", k.n)}
+          <p class="sublabel">Check it</p><div class="chips">${[[1, "Every month"], [3, "Every 3 months"], [6, "Every 6 months"], [12, "Every year"]].map(([m, t]) => `<button type="button" class="chip${k.m === m ? " on" : ""}" data-act="every" data-i="${i}" data-m="${m}">${t}</button>`).join("")}</div>
+          ${fld(`${i}.d`, "Or pick the next date", k.d, { type: "date" })}
+          <p class="sublabel">Kept where</p><div class="chips">${KIT_PLACES.map(w => `<button type="button" class="chip${k.w === w ? " on" : ""}" data-act="where" data-i="${i}" data-w="${esc(w)}">${esc(w)}</button>`).join("")}</div>
+          ${fld(`${i}.w`, "Somewhere else", KIT_PLACES.includes(k.w) ? "" : k.w)}
+          <div class="rec-f"><button type="button" class="ghost small del" data-act="kdel" data-i="${i}" aria-label="Remove ${esc(k.n)}">Remove</button></div></div>` : ""}</section>`; };
+      return `<div class="seg kitseg noprint" role="radiogroup" aria-label="Show">${[["all", "All", kit.length], ["soon", "Due soon", soon], ["over", "Overdue", over]].map(([v, t, n]) => `<button type="button" role="radio" aria-checked="${f === v}" data-act="kf" data-f="${v}"><b>${t}</b><small>${n}</small></button>`).join("")}</div>
+      ${list.map(card).join("") || `<p class="pstats">${f === "over" ? "Nothing overdue." : f === "soon" ? "Nothing due in the next two months." : "No items yet."}</p>`}
+      <div class="addrow"><button type="button" class="small ghost noprint" data-act="kadd">+ Add your own</button></div>
       ${sugg.length ? `<div class="noprint"><p class="sublabel">Ideas to add</p><div class="chips">${sugg.map(n => `<button type="button" class="chip" data-act="kadd" data-n="${esc(n)}">+ ${esc(n)}</button>`).join("")}</div></div>` : ""}
       <aside class="callout tip"><strong>A simple rhythm</strong><p>Monthly: test alarms and charge power banks. At the clock changes: refresh stored water, check grab bags and medicines, and practise the fire plan.</p></aside>`; },
-    live(ctx, t) { const m = t.dataset.p.match(/^(\d+)\.d$/); if (m) { const k = ctx.st[+m[1]]; $(`#kb-${m[1]}`).innerHTML = kb(k); $(`#ki-${m[1]}`).className = `panel rec mini kit ${dueCls(daysTo(k.d), 60)}`; } },
+    live(ctx, t) { const m = t.dataset.p.match(/^(\d+)\.d$/); if (m) { const k = ctx.st[+m[1]]; k.m = 0; ctx.save(); $(`#kb-${m[1]}`).innerHTML = kb(k); $(`#ki-${m[1]}`).className = `panel rec mini kit kcard ${dueCls(daysTo(k.d), 60)}`; } },
     act: {
-      checked(ctx, b) { ctx.st[+b.dataset.i].c = isoDay(); toast("Noted: checked today"); },
-      sort(ctx) { ctx.st.sort((a, b) => (a.d || "9999") < (b.d || "9999") ? -1 : (a.d || "9999") > (b.d || "9999") ? 1 : 0); },
-      kadd(ctx, b) { ctx.st.push({ n: b.dataset.n || "", d: "", w: "", c: "" }); setTimeout(() => { const f = $(`[data-p="${ctx.st.length - 1}.${b.dataset.n ? "d" : "n"}"]`); if (f) { f.focus(); f.scrollIntoView({ block: "center" }); } }, 0); },
-      kdel(ctx, b) { const k = ctx.st[+b.dataset.i]; if ((k.n || k.d) && !confirm(`Remove "${k.n || "this item"}"?`)) return "none"; ctx.st.splice(+b.dataset.i, 1); }
+      checked(ctx, b) { const k = ctx.st[+b.dataset.i]; k.c = isoDay(); if (k.m) k.d = addMonths(k.c, k.m); toast(k.m ? `Checked. Next: ${fmtD(k.d)}` : "Noted: checked today"); },
+      every(ctx, b) { const k = ctx.st[+b.dataset.i]; k.m = +b.dataset.m; k.d = addMonths(k.c || isoDay(), k.m); },
+      where(ctx, b) { const k = ctx.st[+b.dataset.i]; k.w = k.w === b.dataset.w ? "" : b.dataset.w; },
+      open(ctx, b) { ctx.ui.open = ctx.ui.open === +b.dataset.i ? null : +b.dataset.i; },
+      kf(ctx, b) { ctx.ui.f = b.dataset.f; ctx.ui.open = null; },
+      kadd(ctx, b) { ctx.st.push({ n: b.dataset.n || "", d: "", w: "", c: "", m: 0 }); ctx.ui.f = "all"; ctx.ui.open = ctx.st.length - 1; setTimeout(() => { const c = $(`#ki-${ctx.st.length - 1}`); if (c) { c.scrollIntoView({ block: "center" }); if (!b.dataset.n) { const f = c.querySelector("input"); f && f.focus(); } } }, 0); },
+      kdel(ctx, b) { const k = ctx.st[+b.dataset.i]; if ((k.n || k.d) && !confirm(`Remove "${k.n || "this item"}"?`)) return "none"; ctx.st.splice(+b.dataset.i, 1); ctx.ui.open = null; }
     }
   });
 });
@@ -1365,6 +1259,7 @@ route(/^about$/, async (m, qs) => {
     <button type="button" class="small ghost" data-pick-country>Change country</button></section>
    <section class="panel"><h3>Privacy</h3><p>No accounts, no cookies, no ads. Your household plan, kit dates, settings and country choice stay on this device and are never sent anywhere.</p><a class="btn small ghost" href="/privacy">Read the privacy notice</a></section>
    ${CFG.contactEmail ? `<section class="panel"><h3>Contact &amp; feedback</h3><p>Questions, or found a mistake? Email <a href="mailto:${esc(CFG.contactEmail)}">${esc(CFG.contactEmail)}</a>. We'd love to hear from you.</p>${feedback("Report a mistake or suggest something", "btn small ghost")}</section>` : ""}
+   <section class="panel"><h3>Run it yourself</h3><p>Prefer to host it on your own computer or home server? The open-source local edition has everything, plus helper tools and Claude skills.</p><a class="btn small ghost" href="https://github.com/tlennon-ie/ready-at-home-local" target="_blank" rel="noopener">View on GitHub</a></section>
    <section class="panel"><h3>Offline</h3><p>The handbook, pictures and tools are saved the first time you open the app. ${navigator.serviceWorker && navigator.serviceWorker.controller ? "<b>This device is ready to work offline.</b>" : "Reload once while online to finish saving."}</p><p class="small">${est}</p>
    <a class="btn small ghost" href="#/pdf">Save the PDFs too</a></section>
    <section class="panel"><h3>Appearance</h3><div class="chips">${["auto", "light", "dark"].map(t => `<button class="small ${theme === t ? "" : "ghost"}" data-t="${t}">${t[0].toUpperCase() + t.slice(1)}</button>`).join("")}</div></section>

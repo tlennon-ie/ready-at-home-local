@@ -152,9 +152,13 @@ def export_country(cc):
     index, docs = [], {}
     for num, title, sub, col, icon in S.SERIES:
         if num == 1:
-            entry = dict(num=num, title=title, sub=sub, color=col, pdfOnly=True)
-            doc = dict(entry, sections=[], html="<p>This volume is a recipe book with detailed tables. Open the PDF to "
-                                                 "read it.</p>")
+            import tempfile
+            os.environ["RAH_OUT"] = tempfile.mkdtemp()          # vol01 builds its PDF on import; keep that out of the way
+            m = importlib.import_module("vol01")
+            import web_vol1
+            h, secs = web_vol1.convert(m.story, svg)
+            entry = dict(num=num, title=title, sub=sub, color=col)
+            doc = dict(entry, sections=secs, html=h)
             pdf = "RAH-01-Just-Add-Water.pdf"
         else:
             m = importlib.import_module(f"vol{num:02d}")
@@ -279,8 +283,8 @@ for root, _, fns in os.walk(OUT):
     if rel.startswith("data/") and rel.split("/")[1] in S.COUNTRIES:
         continue                    # per-country data: not precached until the app reads it
     for fn in sorted(fns):
-        if fn in ("sw.js", "precache.json") or fn.startswith("."):
-            continue
+        if fn in ("sw.js", "precache.json") or fn.startswith(".") or fn.endswith(".mp4"):
+            continue                # guide videos are cached the first time they are played (see sw.js)
         if rel == "data" and fn == "countries.json":
             continue                # likewise, until the app has a country picker
         path = "/" + (fn if rel == "." else rel + "/" + fn)

@@ -1,8 +1,9 @@
 /* Ready at Home service worker. VERSION is rewritten by handbook/export_web.py on every export. */
-const VERSION = "47fe0d5ca8";
+const VERSION = "0d134770ce";
 const CORE = "rah-core-" + VERSION;
 const RUNTIME = "rah-runtime";
 const PDF = "rah-pdf";
+const GUIDES = "rah-guides";
 /* The Irish edition is precached. export_web.py lists its handbook data at the legacy paths (/data/volumes.json,
    /data/vol/NN.json, /data/numbers.json); the app reads /data/ie/..., so those entries are precached at their
    /data/ie/ path instead. Other editions are cached at runtime, the first time they're used. */
@@ -46,6 +47,23 @@ self.addEventListener("fetch", e => {
   }
   if (url.origin !== location.origin) return;
   if (url.pathname.startsWith("/api/")) return;     // country check etc.: network only, never cached
+  // Animated guides (/guides/*.mp4): cache on first play, and answer Range requests from the cached file (Safari needs this)
+  if (url.pathname.startsWith("/guides/") && url.pathname.endsWith(".mp4")) {
+    e.respondWith((async () => {
+      const c = await caches.open(GUIDES);
+      let full = await c.match(url.pathname);
+      if (!full) {
+        try { const r = await fetch(url.pathname); if (!r.ok) return r; await c.put(url.pathname, r.clone()); full = r; }
+        catch (err) { return new Response("Offline", { status: 503 }); }
+      }
+      const range = req.headers.get("range");
+      if (!range) return full;
+      const buf = await full.arrayBuffer(), m = /bytes=(\d*)-(\d*)/.exec(range);
+      const start = m && m[1] ? +m[1] : 0, end = m && m[2] ? Math.min(+m[2], buf.byteLength - 1) : buf.byteLength - 1;
+      return new Response(buf.slice(start, end + 1), { status: 206, headers: { "Content-Type": "video/mp4", "Content-Length": end - start + 1, "Content-Range": `bytes ${start}-${end}/${buf.byteLength}` } });
+    })());
+    return;
+  }
   // PDFs (any edition): cache on first view or download, serve from cache after that
   if (url.pathname.startsWith("/pdf/")) {
     e.respondWith((async () => {

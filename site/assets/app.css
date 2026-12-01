@@ -532,3 +532,10 @@ button.linkish { background: none; border: 0; padding: 0; min-height: 0; color: 
 body > .ednote { width: calc(100% - 32px); }
 .edline { margin-top: .4em; }
 .ccbtn[hidden] { display: none; }
+
+/* animated guides */
+.guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 1.2em 0; max-width: 760px; }
+figure.guide { margin: 0; }
+figure.guide video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0e3038; border-radius: 12px; }
+figure.guide figcaption { font-size: .82rem; color: var(--muted, #667); margin-top: 6px; }
+@media print { .guides { display: none !important; } }
