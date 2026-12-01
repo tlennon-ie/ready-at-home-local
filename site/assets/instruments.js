@@ -277,7 +277,7 @@ route(/^tools\/compass$/, async () => {
   const C = { h: 0, target: null, vel: 0, bearing: null, tilt: [0, 0], bt: [0, 0], calib: -10, practice: false, drag: null };
   setPage("Compass", `<div class="ins compass2">
    <section class="stagehead"><p class="readout" aria-live="off"><b id="hd">–</b><span id="hc"></span></p><p class="sub" id="guide">Tap Start, then hold the phone flat.</p></section>
-   ${glass("ccv", 330, `<div class="hud tl" id="cmode">Standby</div><div class="hud tr" id="clock">No bearing held</div>`, "square")}
+   ${glass("ccv", 330, `<div class="hud bl" id="cmode">Standby</div><div class="hud br" id="clock">No bearing held</div>`, "square")}
    <section class="ctl btns">
     <button type="button" id="start">${ico("compass")}Start compass</button>
     <button type="button" id="lock" hidden>Hold this bearing</button>
@@ -305,7 +305,7 @@ route(/^tools\/compass$/, async () => {
     if (C.target != null) { const d = diff(C.target, C.h); if (reduced()) { C.h = C.target; } else { C.vel += (d * 45 - C.vel * 11) * dt; C.h = ((C.h + C.vel * dt) % 360 + 360) % 360; } }   // needle floating in damping fluid
     const lim = v => clamp(v / 30, -1, 1) * 14, k = 1 - Math.exp(-dt * 9); C.bt[0] += (lim(C.tilt[0]) - C.bt[0]) * k; C.bt[1] += (lim(C.tilt[1]) - C.bt[1]) * k;
     readout();
-    const cx = w / 2, cy = h / 2, r = Math.min(w, h) * .44, hr = -C.h * Math.PI / 180, calib = t - C.calib < 3.8;
+    const cx = w / 2, cy = h / 2 - 6, r = Math.min(w, h) * .4, hr = -C.h * Math.PI / 180, calib = t - C.calib < 3.8;
     const bg = ctx.createRadialGradient(cx, cy - r * .3, r * .1, cx, cy, r); bg.addColorStop(0, "#1b232a"); bg.addColorStop(1, "#11161a");
     ctx.beginPath(); ctx.arc(cx, cy, r, 0, TAU); ctx.fillStyle = bg; ctx.fill(); ctx.strokeStyle = calib ? css(PAL.terra) : rgba(PAL.sage, .55); ctx.lineWidth = 2; ctx.stroke();
     ctx.save(); ctx.translate(cx, cy); ctx.rotate(hr);
