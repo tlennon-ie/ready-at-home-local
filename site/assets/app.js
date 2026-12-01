@@ -1225,11 +1225,12 @@ route(/^plan\/kit$/, async () => {
           <p class="sublabel">Kept where</p><div class="chips">${KIT_PLACES.map(w => `<button type="button" class="chip${k.w === w ? " on" : ""}" data-act="where" data-i="${i}" data-w="${esc(w)}">${esc(w)}</button>`).join("")}</div>
           ${fld(`${i}.w`, "Somewhere else", KIT_PLACES.includes(k.w) ? "" : k.w)}
           <div class="rec-f"><button type="button" class="ghost small del" data-act="kdel" data-i="${i}" aria-label="Remove ${esc(k.n)}">Remove</button></div></div>` : ""}</section>`; };
-      return `<div class="seg kitseg noprint" role="radiogroup" aria-label="Show">${[["all", "All", kit.length], ["soon", "Due soon", soon], ["over", "Overdue", over]].map(([v, t, n]) => `<button type="button" role="radio" aria-checked="${f === v}" data-act="kf" data-f="${v}"><b>${t}</b><small>${n}</small></button>`).join("")}</div>
+      return `<div class="glass kitorb noprint" style="height:240px"><canvas id="kitorb" aria-hidden="true"></canvas><div class="hud tl">${kit.length} looked after</div><div class="hud bl br">Closer to the centre = due sooner</div></div><div class="seg kitseg noprint" role="radiogroup" aria-label="Show">${[["all", "All", kit.length], ["soon", "Due soon", soon], ["over", "Overdue", over]].map(([v, t, n]) => `<button type="button" role="radio" aria-checked="${f === v}" data-act="kf" data-f="${v}"><b>${t}</b><small>${n}</small></button>`).join("")}</div>
       ${list.map(card).join("") || `<p class="pstats">${f === "over" ? "Nothing overdue." : f === "soon" ? "Nothing due in the next two months." : "No items yet."}</p>`}
       <div class="addrow"><button type="button" class="small ghost noprint" data-act="kadd">+ Add your own</button></div>
       ${sugg.length ? `<div class="noprint"><p class="sublabel">Ideas to add</p><div class="chips">${sugg.map(n => `<button type="button" class="chip" data-act="kadd" data-n="${esc(n)}">+ ${esc(n)}</button>`).join("")}</div></div>` : ""}
       <aside class="callout tip"><strong>A simple rhythm</strong><p>Monthly: test alarms and charge power banks. At the clock changes: refresh stored water, check grab bags and medicines, and practise the fire plan.</p></aside>`; },
+    after(ctx) { if (window.RAH_KIT) window.RAH_KIT($("#kitorb"), ctx.st); },
     live(ctx, t) { const m = t.dataset.p.match(/^(\d+)\.d$/); if (m) { const k = ctx.st[+m[1]]; k.m = 0; ctx.save(); $(`#kb-${m[1]}`).innerHTML = kb(k); $(`#ki-${m[1]}`).className = `panel rec mini kit kcard ${dueCls(daysTo(k.d), 60)}`; } },
     act: {
       checked(ctx, b) { const k = ctx.st[+b.dataset.i]; k.c = isoDay(); if (k.m) k.d = addMonths(k.c, k.m); toast(k.m ? `Checked. Next: ${fmtD(k.d)}` : "Noted: checked today"); },

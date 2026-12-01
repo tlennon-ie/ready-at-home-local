@@ -5,7 +5,7 @@
 **An open, offline-first extension to Europe's household emergency leaflets.**
 17 short handbooks · 10 country editions · works with no signal · free to run on your own machine
 
-[**readyathome.info**](https://readyathome.info) &nbsp;·&nbsp; [Free PDF](https://readyathome.info/pdf/Ready-at-Home-Complete-Binder.pdf) &nbsp;·&nbsp; [Paperback](https://www.amazon.com/dp/B0HRK7X4DX) &nbsp;·&nbsp; [Kindle eBook](https://www.amazon.com/dp/B0HRJFDN77)
+[**readyathome.info**](https://readyathome.info) &nbsp;·&nbsp; [Free PDF](https://readyathome.info/pdf/Ready-at-Home-Complete-Binder.pdf) &nbsp;·&nbsp; [Paperback](https://www.amazon.com/dp/B0HRK7X4DX) &nbsp;·&nbsp; [Kindle eBook](https://www.amazon.co.uk/dp/B0HRJFDN77?th=1)
 
 <a href="https://readyathome.info"><img src="docs/img/banner.jpg" alt="Ready at Home: the book cover and the offline app on a phone" width="900"></a>
 
@@ -29,13 +29,13 @@ government's own household guidance, never instead of it.
 | 📄 **Free PDF (online)** | The whole series as one printable binder | [Complete binder (PDF)](https://readyathome.info/pdf/Ready-at-Home-Complete-Binder.pdf) |
 | 💻 **Run it locally (this repo)** | Everything on your own machine, no internet needed | [Quick start](#quick-start) · [`site/pdf/ie/`](site/pdf/ie/Ready-at-Home-Complete-Binder.pdf) (Ireland) |
 | 📘 **Paperback** (optional) | A4 colour, 244 pages, the international edition | [Amazon](https://www.amazon.com/dp/B0HRK7X4DX) |
-| 📱 **Kindle eBook** (optional) | The same book for your Kindle or phone | [Amazon](https://www.amazon.com/dp/B0HRJFDN77) |
+| 📱 **Kindle eBook** (optional) | The same book for your Kindle or phone | [Amazon](https://www.amazon.co.uk/dp/B0HRJFDN77?th=1) |
 
 The paperback and eBook are optional and help cover costs. The free handbook is complete without them.
 
 <table>
 <tr>
-<td align="center" width="25%"><a href="https://www.amazon.com/dp/B0HRK7X4DX"><img src="docs/img/book-cover.jpg" alt="Ready at Home book cover" width="190"></a><br><sub><b>The book</b><br><a href="https://www.amazon.com/dp/B0HRK7X4DX">Paperback</a> · <a href="https://www.amazon.com/dp/B0HRJFDN77">Kindle</a></sub></td>
+<td align="center" width="25%"><a href="https://www.amazon.com/dp/B0HRK7X4DX"><img src="docs/img/book-cover.jpg" alt="Ready at Home book cover" width="190"></a><br><sub><b>The book</b><br><a href="https://www.amazon.com/dp/B0HRK7X4DX">Paperback</a> · <a href="https://www.amazon.co.uk/dp/B0HRJFDN77?th=1">Kindle</a></sub></td>
 <td align="center" width="25%"><a href="site/pdf/ie/RAH-05-First-Aid.pdf"><img src="docs/img/page-first-aid.jpg" alt="A first aid page from the handbook" width="190"></a><br><sub><b>Local PDF</b><br>First aid, Vol 5</sub></td>
 <td align="center" width="25%"><a href="site/pdf/ie/RAH-12-Outdoor-Skills.pdf"><img src="docs/img/page-outdoor.jpg" alt="An outdoor skills page" width="190"></a><br><sub><b>Local PDF</b><br>Outdoor skills, Vol 12</sub></td>
 <td align="center" width="25%"><a href="site/pdf/ie/RAH-00-Start-Here.pdf"><img src="docs/img/page-start.jpg" alt="The Start Here page" width="190"></a><br><sub><b>Local PDF</b><br>Start here, Vol 0</sub></td>
@@ -55,7 +55,7 @@ The paperback and eBook are optional and help cover costs. The free handbook is 
 [Sweden](https://www.amazon.se/dp/B0HRK7X4DX) ·
 [Belgium](https://www.amazon.com.be/dp/B0HRK7X4DX) ·
 [Canada](https://www.amazon.ca/dp/B0HRK7X4DX)
-&nbsp;·&nbsp; eBook: [`B0HRJFDN77`](https://www.amazon.com/dp/B0HRJFDN77)
+&nbsp;·&nbsp; eBook: [`B0HRJFDN77`](https://www.amazon.co.uk/dp/B0HRJFDN77?th=1)
 
 ---
 
