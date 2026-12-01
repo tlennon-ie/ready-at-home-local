@@ -1,5 +1,5 @@
 /* Ready at Home service worker. VERSION is rewritten by handbook/export_web.py on every export. */
-const VERSION = "b27ef3149b";
+const VERSION = "8e635bd313";
 const CORE = "rah-core-" + VERSION;
 const RUNTIME = "rah-runtime";
 const PDF = "rah-pdf";

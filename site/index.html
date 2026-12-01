@@ -108,9 +108,9 @@
     <div class="opt free"><small>Free</small><h3>Download the PDF</h3><p>The complete binder for <span data-ed-name>Ireland</span> as a PDF. Print it at home, save it to your phone, share it.</p>
       <div><a class="btn" href="/pdf/Ready-at-Home-Complete-Binder.pdf" download data-ico="dl">Download the binder (PDF)</a></div></div>
     <div class="opt"><small>Printed copy</small><h3>Paperback</h3><p>A4, full colour, 244 pages. The Europe edition: every volume and the Country Guide for Ireland, the UK, France, Germany, Poland, Austria, Switzerland, the Netherlands, Spain and Portugal.</p>
-      <div><a class="btn" id="buy-paperback" href="https://www.amazon.com/dp/B0HRK7X4DX" target="_blank" rel="noopener" data-ico="book">Buy on Amazon</a></div></div>
+      <div><a class="btn" id="buy-paperback" href="https://www.amazon.co.uk/dp/B0HRK7X4DX" target="_blank" rel="noopener" data-ico="book">Buy on Amazon</a></div></div>
     <div class="opt"><small>eBook</small><h3>Kindle edition</h3><p>The same Europe edition for Kindle, phone or tablet. Searchable, with the checklists and country numbers in one file.</p>
-      <div><a class="btn" id="buy-ebook" href="https://www.amazon.co.uk/dp/B0HRJFDN77?th=1" target="_blank" rel="noopener" data-ico="phone">Buy on Amazon</a></div></div>
+      <div><a class="btn" id="buy-ebook" href="https://www.amazon.co.uk/dp/B0HRJFDN77" target="_blank" rel="noopener" data-ico="phone">Buy on Amazon</a></div></div>
   </div>
   <p class="note" id="stores">Other Amazon stores (paperback links): <a data-asin="B0HRK7X4DX" data-tld="com" href="https://www.amazon.com/dp/B0HRK7X4DX" target="_blank" rel="noopener">USA</a>, <a data-asin="B0HRK7X4DX" data-tld="co.uk" href="https://www.amazon.co.uk/dp/B0HRK7X4DX" target="_blank" rel="noopener">UK</a>, <a data-asin="B0HRK7X4DX" data-tld="ie" href="https://www.amazon.ie/dp/B0HRK7X4DX" target="_blank" rel="noopener">Ireland</a>, <a data-asin="B0HRK7X4DX" data-tld="de" href="https://www.amazon.de/dp/B0HRK7X4DX" target="_blank" rel="noopener">Germany</a>, <a data-asin="B0HRK7X4DX" data-tld="fr" href="https://www.amazon.fr/dp/B0HRK7X4DX" target="_blank" rel="noopener">France</a>, <a data-asin="B0HRK7X4DX" data-tld="es" href="https://www.amazon.es/dp/B0HRK7X4DX" target="_blank" rel="noopener">Spain</a>, <a data-asin="B0HRK7X4DX" data-tld="it" href="https://www.amazon.it/dp/B0HRK7X4DX" target="_blank" rel="noopener">Italy</a>, <a data-asin="B0HRK7X4DX" data-tld="nl" href="https://www.amazon.nl/dp/B0HRK7X4DX" target="_blank" rel="noopener">Netherlands</a>, <a data-asin="B0HRK7X4DX" data-tld="pl" href="https://www.amazon.pl/dp/B0HRK7X4DX" target="_blank" rel="noopener">Poland</a>, <a data-asin="B0HRK7X4DX" data-tld="se" href="https://www.amazon.se/dp/B0HRK7X4DX" target="_blank" rel="noopener">Sweden</a>, <a data-asin="B0HRK7X4DX" data-tld="com.be" href="https://www.amazon.com.be/dp/B0HRK7X4DX" target="_blank" rel="noopener">Belgium</a>, <a data-asin="B0HRK7X4DX" data-tld="ca" href="https://www.amazon.ca/dp/B0HRK7X4DX" target="_blank" rel="noopener">Canada</a>, <a data-asin="B0HRK7X4DX" data-tld="com.au" href="https://www.amazon.com.au/dp/B0HRK7X4DX" target="_blank" rel="noopener">Australia</a>. The eBook is sold in the same stores. Buying the book helps keep the free version free. The free PDFs stay free either way.</p>
 </div></section>
@@ -193,9 +193,7 @@
   var STORE = { ie: "ie", gb: "co.uk", fr: "fr", de: "de", at: "de", ch: "de", nl: "nl", es: "es", pt: "es", pl: "pl" };
   var setStore = function (code) {
     var tld = STORE[code] || "com";
-    var a = document.getElementById("buy-paperback"); if (a) a.href = "https://www." + "amazon." + tld + "/dp/B0HRK7X4DX";
-    /* Kindle: the UK store unless the edition has its own Kindle store (Amazon Ireland doesn't sell Kindle books) */
-    var kt = !STORE[code] || code === "ie" ? "co.uk" : tld, b = document.getElementById("buy-ebook"); if (b) b.href = "https://www." + "amazon." + kt + "/dp/B0HRJFDN77?th=1";
+    /* the two Buy buttons always go to Amazon UK; the list under them has the other stores */
   };
   var ED = window.RAH_EDITION;
   if (ED) {
